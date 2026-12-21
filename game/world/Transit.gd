@@ -15,6 +15,13 @@ const CLIMB_TIME := 8.0
 const DESCEND_TIME := 8.0
 const CRUISE_CLEARANCE := 38.0
 const DECK := Vector3(5.0, 0.3, 9.0)
+## How far the Meshy shuttle sits below the deck's collision floor, so its painted deck
+## (measured at 1.92 m above the fitted model's base) lines up with the 0.3 m floor players
+## stand on. Its thruster pods hang about 1.6 m below the deck.
+const SHUTTLE_MODEL_DROP := -1.63
+## With the Meshy shuttle, docking sits this much higher so the pods don't vanish into the
+## ground; the deck top is then ~1.2 m up, still within a plain jump (~1.38 m).
+const SHUTTLE_DOCK_LIFT := 0.8
 const PAD_RANGE := 1.5
 const PAD_LAUNCH := 27.0
 const PAD_LIFETIME := 600.0       # placed pads last ten minutes
@@ -91,12 +98,17 @@ func _build_stops() -> void:
 		for dx in [-3.0, 0.0, 3.0]:
 			for dz in [-5.0, 0.0, 5.0]:
 				top = maxf(top, b.ground(s.pos.x + dx, s.pos.z + dz))
-		s.dock_y = top + 0.1
+		s.dock_y = top + 0.1 + (SHUTTLE_DOCK_LIFT if _meshy_shuttle() else 0.0)
 		_build_stop_props(s)
 		# Every stop has a permanent glider pad.
 		var pad_pos: Vector3 = s.pos + Vector3(9.0, 0, 0)
 		pad_pos.y = b.ground(pad_pos.x, pad_pos.z)
 		_add_pad(i + 1, pad_pos, 0, 0.0)
+
+
+## Same answer on every client and the server (same build), so dock heights stay in sync.
+func _meshy_shuttle() -> bool:
+	return Models.use_meshy and ResourceLoader.exists(Models.MESHY_PATH % ["vehicles", "shuttle"])
 
 
 func _flat_spot(rng: RandomNumberGenerator, center: Vector3, rmin: float, rmax: float) -> Vector3:
@@ -258,16 +270,25 @@ func _build_shuttle() -> void:
 	glow.emission_enabled = true
 	glow.emission = Color(0.45, 0.8, 1.0)
 	glow.emission_energy_multiplier = 3.0
-	_shuttle_part(DECK, Vector3(0, DECK.y * 0.5, 0), deck_mat, true)
+	# Meshy barge (cab at +X in its side view, so a quarter turn puts it at -Z). The boxes
+	# below still give the deck, rails and cab their collision; with the model they're hidden.
+	var model := Models.meshy_fit("vehicles", "shuttle", Vector3(DECK.x + 1.8, 0.0, DECK.z + 0.4),
+		Basis(Vector3.UP, PI * 0.5))
+	if model:
+		model.position.y = SHUTTLE_MODEL_DROP
+		shuttle.add_child(model)
+	var show := model == null
+	_shuttle_part(DECK, Vector3(0, DECK.y * 0.5, 0), deck_mat, true, show)
 	# Low rails on the sides (jump over them to bail out), a cab at the front.
 	for x in [-DECK.x * 0.5 + 0.08, DECK.x * 0.5 - 0.08]:
-		_shuttle_part(Vector3(0.12, 0.6, DECK.z - 2.4), Vector3(x, 0.6, 1.0), hull, true)
-	_shuttle_part(Vector3(DECK.x, 2.0, 1.8), Vector3(0, 1.3, -DECK.z * 0.5 + 0.9), hull, true)
-	_shuttle_part(Vector3(DECK.x - 0.6, 0.6, 0.05), Vector3(0, 1.7, -DECK.z * 0.5 - 0.02), glow, false)
-	for x in [-DECK.x * 0.5 - 0.5, DECK.x * 0.5 + 0.5]:
-		for z in [-3.0, 3.0]:
-			_shuttle_part(Vector3(0.8, 0.6, 1.4), Vector3(x, 0.1, z), hull, false)
-			_shuttle_part(Vector3(0.6, 0.12, 1.0), Vector3(x, -0.25, z), glow, false)
+		_shuttle_part(Vector3(0.12, 0.6, DECK.z - 2.4), Vector3(x, 0.6, 1.0), hull, true, show)
+	_shuttle_part(Vector3(DECK.x, 2.0, 1.8), Vector3(0, 1.3, -DECK.z * 0.5 + 0.9), hull, true, show)
+	if show:
+		_shuttle_part(Vector3(DECK.x - 0.6, 0.6, 0.05), Vector3(0, 1.7, -DECK.z * 0.5 - 0.02), glow, false)
+		for x in [-DECK.x * 0.5 - 0.5, DECK.x * 0.5 + 0.5]:
+			for z in [-3.0, 3.0]:
+				_shuttle_part(Vector3(0.8, 0.6, 1.4), Vector3(x, 0.1, z), hull, false)
+				_shuttle_part(Vector3(0.6, 0.12, 1.0), Vector3(x, -0.25, z), glow, false)
 	var light := OmniLight3D.new()
 	light.light_color = Color(0.5, 0.85, 1.0)
 	light.light_energy = 2.0
@@ -288,14 +309,15 @@ func _build_shuttle() -> void:
 	shuttle.rotation.y = s[1]
 
 
-func _shuttle_part(size: Vector3, pos: Vector3, mat: Material, solid: bool) -> void:
-	var mi := MeshInstance3D.new()
-	var bm := BoxMesh.new()
-	bm.size = size
-	mi.mesh = bm
-	mi.material_override = mat
-	mi.position = pos
-	shuttle.add_child(mi)
+func _shuttle_part(size: Vector3, pos: Vector3, mat: Material, solid: bool, show := true) -> void:
+	if show:
+		var mi := MeshInstance3D.new()
+		var bm := BoxMesh.new()
+		bm.size = size
+		mi.mesh = bm
+		mi.material_override = mat
+		mi.position = pos
+		shuttle.add_child(mi)
 	if solid:
 		var cs := CollisionShape3D.new()
 		var box := BoxShape3D.new()

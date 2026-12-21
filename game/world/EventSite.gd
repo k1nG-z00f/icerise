@@ -221,6 +221,18 @@ func _build_drill() -> void:
 	var steel := _mat(Color(0.42, 0.38, 0.33))
 	_hit_mat = _mat(Color(0.5, 0.45, 0.38))
 	_solid(self, Vector3(3.0, 0.5, 3.0), Vector3(0, 0.25, 0), _hit_mat)
+	var model := Models.meshy_fit("world", "drill_rig", Vector3(3.4, 6.2, 3.4))
+	if model:
+		# The Meshy rig has its own derrick, bit, engine and tank; the base slab keeps the
+		# collision and the hit flash, the hot bore keeps glowing, and _bit stays (empty) so
+		# the spin code has a node to turn.
+		model.position.y = 0.45
+		add_child(model)
+		_bit = Node3D.new()
+		add_child(_bit)
+		_cyl_mesh(self, 0.8, 0.9, 0.08, Vector3(0, 0.52, 0), _mat(Color(1.0, 0.45, 0.12), 2.5))  # hot bore
+		_ring = null
+		return
 	for i in 4:
 		var a := PI * 0.25 + i * PI * 0.5
 		var leg := _cyl_mesh(self, 0.08, 0.14, 5.6, Vector3(cos(a) * 0.9, 3.0, sin(a) * 0.9), steel)

@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-641c-7360-9774-c0901ac1e88c",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3461751222,
+  "prompt": "flying cargo shuttle platform, flat open passenger deck with safety railings, four downward thruster pods at the corners, small pilot cabin at the front, hovering transport barge. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825391577,
+  "progress": 100,
+  "started_at": 1797825391586,
+  "finished_at": 1797825446222,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-641c-7360-9774-c0901ac1e88c/output/model.glb?Expires=4951411200&Signature=VkLJp4KZF7ykGEHL6k1HQmz8FjdDyHE80Y3A5YbyR2gRowmtJrRsy7jB0cSRk61ENM0wkjZEMr-yORoTny2vA592LT-cmlFHaSwtbLOeCIl5bDC~1WwRFU81tpHMHe1UntDaiVTO5MmECi3ojtDrVzJmoh6uqU1eghwV~UBA96kKm2if2~GtSx484mT1v8T7MW9WpPdp8EdgiR6gEWOZwKTuLjmWPffBGb~wC-IBM03G86Dbgc08yP7gLcuENb4wS4ky04I9FcB2hC-O~~K78-W5wHi0tvTL8zrBprdiKs8hboiU9hhnMxxclqkqeY6elCi9KAwXVUculOAvBfuAWA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-641c-7360-9774-c0901ac1e88c/output/preview.png?Expires=4951411200&Signature=AjZSAmJuNiyT-JEv7IJPvWBEg2YWit411jDggZf-A0ebaXsBmUXBIIx0tCqxl2dJWR-~fv~2Z7n32GkPfsJuBpT17O4ZGDq3~C57vtqNt70e4C5ItRi6NCH04VwYXCOBk~iKA5lh9SQT~azahLwNcvnQcTAl9Fr-25RQUHLonKB5sxc--7ka8Wq1PYTWzTZ36RM0Osu7ah1jY-8LhyZwATqd6LMPaA6QOp04Jk~x~-z-vZBetHZVaceJB0j6zwZYakYncGWDBKIrg5JKJsviX21uHTtvCEO1pwO4kHnV0nrqyjztxoWHi5tYs~Aprho3SOwPvLvctjg5q6Pg5lhLfA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "flying cargo shuttle platform, flat open passenger deck with safety railings, four downward thruster pods at the corners, small pilot cabin at the front, hovering transport barge. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 3461751222,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-641c-7360-9774-c0901ac1e88c/output/model.glb?Expires=4951411200&Signature=VkLJp4KZF7ykGEHL6k1HQmz8FjdDyHE80Y3A5YbyR2gRowmtJrRsy7jB0cSRk61ENM0wkjZEMr-yORoTny2vA592LT-cmlFHaSwtbLOeCIl5bDC~1WwRFU81tpHMHe1UntDaiVTO5MmECi3ojtDrVzJmoh6uqU1eghwV~UBA96kKm2if2~GtSx484mT1v8T7MW9WpPdp8EdgiR6gEWOZwKTuLjmWPffBGb~wC-IBM03G86Dbgc08yP7gLcuENb4wS4ky04I9FcB2hC-O~~K78-W5wHi0tvTL8zrBprdiKs8hboiU9hhnMxxclqkqeY6elCi9KAwXVUculOAvBfuAWA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-641c-7360-9774-c0901ac1e88c/output/preview.png?Expires=4951411200&Signature=AjZSAmJuNiyT-JEv7IJPvWBEg2YWit411jDggZf-A0ebaXsBmUXBIIx0tCqxl2dJWR-~fv~2Z7n32GkPfsJuBpT17O4ZGDq3~C57vtqNt70e4C5ItRi6NCH04VwYXCOBk~iKA5lh9SQT~azahLwNcvnQcTAl9Fr-25RQUHLonKB5sxc--7ka8Wq1PYTWzTZ36RM0Osu7ah1jY-8LhyZwATqd6LMPaA6QOp04Jk~x~-z-vZBetHZVaceJB0j6zwZYakYncGWDBKIrg5JKJsviX21uHTtvCEO1pwO4kHnV0nrqyjztxoWHi5tYs~Aprho3SOwPvLvctjg5q6Pg5lhLfA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 1949984
+  }
+}

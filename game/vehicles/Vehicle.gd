@@ -112,7 +112,20 @@ func _box(size: Vector3, pos: Vector3, mat: Material, rot := Vector3.ZERO) -> Me
 	return mi
 
 
+## Meshy body for this vehicle, fitted to its collision box. Meshy vehicles come front-left
+## (-X) in their side view; ours drive along -Z. False when the model is missing.
+func _meshy_body(model: String, fit: Vector3) -> bool:
+	var m := Models.meshy_fit("vehicles", model, fit, Basis(Vector3.UP, -PI * 0.5))
+	if m == null:
+		return false
+	_body.add_child(m)
+	return true
+
+
 func _build_bike() -> void:
+	if _meshy_body("snow_bike", Vector3(0.9, 1.1, 2.4)):
+		_add_lamp(Vector3(0, 0.6, -1.1), 9.0)
+		return
 	var paint := _mat(Color(0.85, 0.4, 0.15))
 	var dark := _mat(Color(0.18, 0.18, 0.2))
 	_box(Vector3(0.6, 0.35, 1.7), Vector3(0, 0.45, 0.1), paint)          # body
@@ -122,14 +135,21 @@ func _build_bike() -> void:
 	_box(Vector3(0.12, 0.06, 1.1), Vector3(0.3, 0.06, -0.75), dark, Vector3(0.15, 0, 0))
 	_box(Vector3(0.7, 0.06, 0.06), Vector3(0, 0.95, -0.45), dark)        # handlebar
 	_box(Vector3(0.35, 0.25, 0.1), Vector3(0, 0.8, -0.55), _mat(Color(0.7, 0.85, 1.0), 0.3))  # screen
+	_add_lamp(Vector3(0, 0.6, -1.1), 9.0)
+
+
+func _add_lamp(pos: Vector3, reach: float) -> void:
 	_lamp = OmniLight3D.new()
 	_lamp.light_color = Color(1.0, 0.9, 0.7)
-	_lamp.omni_range = 9.0
-	_lamp.position = Vector3(0, 0.6, -1.1)
+	_lamp.omni_range = reach
+	_lamp.position = pos
 	_body.add_child(_lamp)
 
 
 func _build_crawler() -> void:
+	if _meshy_body("crawler", Vector3(2.4, 2.2, 4.0)):
+		_add_lamp(Vector3(0, 1.0, -2.2), 12.0)
+		return
 	var paint := _mat(Color(0.3, 0.45, 0.55))
 	var dark := _mat(Color(0.16, 0.16, 0.18))
 	for x in [-1.05, 1.05]:
@@ -140,11 +160,7 @@ func _build_crawler() -> void:
 	for x in [-0.92, 0.92]:
 		_box(Vector3(0.06, 0.4, 2.4), Vector3(x, 1.15, 0.6), dark)       # rails
 	_box(Vector3(1.6, 0.15, 0.5), Vector3(0, 1.0, 1.0), dark)             # rear bench
-	_lamp = OmniLight3D.new()
-	_lamp.light_color = Color(1.0, 0.9, 0.7)
-	_lamp.omni_range = 12.0
-	_lamp.position = Vector3(0, 1.0, -2.2)
-	_body.add_child(_lamp)
+	_add_lamp(Vector3(0, 1.0, -2.2), 12.0)
 
 
 # ---------------------------------------------------------------- seats

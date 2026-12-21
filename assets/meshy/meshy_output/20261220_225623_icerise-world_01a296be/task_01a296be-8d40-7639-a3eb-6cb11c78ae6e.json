@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-8d40-7639-a3eb-6cb11c78ae6e",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2289382975,
+  "prompt": "pair of fold-out mechanical glider wings for a jetpack, swept-back metal frame with taut fabric panels, central mounting bracket, wings fully spread, top view. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825402094,
+  "progress": 100,
+  "started_at": 1797825402108,
+  "finished_at": 1797825438470,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-8d40-7639-a3eb-6cb11c78ae6e/output/model.glb?Expires=4951411200&Signature=XBhAT1S5zPkHqi5aVmFhVYuBnbQ0eU6jtegTSULBDPW8oXkir4WzHKmoyDmoXFY-bYP8kW3TVpNC1Vl7rqyz67jmWRGjKRunaMI6qDCEYeKZs6OPNBQWy8MUrlWYH3Lr95wQU~iigHDEyA~~OatzH3F5~si6ZuJtf7lB4jM9J1M2O7v9x--BnyXkWy9AT9SNy8p6DyopQyKmZshlwo8uBMJdF87JnfmPn~0ZVS65kBXxNckyF1ccwSdl1u9AePTWZetbldyKdO3qA2cg~cY0RSBYCpxECKihJU3lSY5lasFwMuDxwnhqmajKOlb5dx6ECYgw1LGORTAobGShnzWsqg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-8d40-7639-a3eb-6cb11c78ae6e/output/preview.png?Expires=4951411200&Signature=HpYpk76wXgcHTpt2hDkzc4TXQuowZG7hTRqd5J6UmtG6vnRt21N1meiT6WiENuAaTzcnTT6bDvsyjJSCBHzLetha6yajtEb5zFTV5WVd2gGQfbwxfpX2lwel-Xn~fcRNtHaNFtoH4bONglCCUC30hkLGrT7oCsOg2WeFGdA8ZaBj2oJZfxIvrJMo0P36mSSgmgBz3RkCqsikoiEo3yA7xCr~s7ZZjcUeRZO8MU82M1d9P2iPb9Rytivahl5XiQkNs6L1cO4aaHlkktINwnc6gZdc64QrLSvoAXGp5c8mWoeD0TSlruzPNL0MT7ivM1ZQfR6~cfojAB-8VjuaG8WxxQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "pair of fold-out mechanical glider wings for a jetpack, swept-back metal frame with taut fabric panels, central mounting bracket, wings fully spread, top view. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 2289382975,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-8d40-7639-a3eb-6cb11c78ae6e/output/model.glb?Expires=4951411200&Signature=XBhAT1S5zPkHqi5aVmFhVYuBnbQ0eU6jtegTSULBDPW8oXkir4WzHKmoyDmoXFY-bYP8kW3TVpNC1Vl7rqyz67jmWRGjKRunaMI6qDCEYeKZs6OPNBQWy8MUrlWYH3Lr95wQU~iigHDEyA~~OatzH3F5~si6ZuJtf7lB4jM9J1M2O7v9x--BnyXkWy9AT9SNy8p6DyopQyKmZshlwo8uBMJdF87JnfmPn~0ZVS65kBXxNckyF1ccwSdl1u9AePTWZetbldyKdO3qA2cg~cY0RSBYCpxECKihJU3lSY5lasFwMuDxwnhqmajKOlb5dx6ECYgw1LGORTAobGShnzWsqg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-8d40-7639-a3eb-6cb11c78ae6e/output/preview.png?Expires=4951411200&Signature=HpYpk76wXgcHTpt2hDkzc4TXQuowZG7hTRqd5J6UmtG6vnRt21N1meiT6WiENuAaTzcnTT6bDvsyjJSCBHzLetha6yajtEb5zFTV5WVd2gGQfbwxfpX2lwel-Xn~fcRNtHaNFtoH4bONglCCUC30hkLGrT7oCsOg2WeFGdA8ZaBj2oJZfxIvrJMo0P36mSSgmgBz3RkCqsikoiEo3yA7xCr~s7ZZjcUeRZO8MU82M1d9P2iPb9Rytivahl5XiQkNs6L1cO4aaHlkktINwnc6gZdc64QrLSvoAXGp5c8mWoeD0TSlruzPNL0MT7ivM1ZQfR6~cfojAB-8VjuaG8WxxQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 726860
+  }
+}

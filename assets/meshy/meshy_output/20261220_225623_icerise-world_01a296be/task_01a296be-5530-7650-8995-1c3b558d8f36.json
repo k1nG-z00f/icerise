@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-5530-7650-8995-1c3b558d8f36",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3161815633,
+  "prompt": "tracked snow crawler transport vehicle, two wide tank tracks, enclosed front cab with windscreen, open rear deck with railings and a bench for passengers, blue-grey painted hull, headlights. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825388064,
+  "progress": 100,
+  "started_at": 1797825388079,
+  "finished_at": 1797825451146,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-5530-7650-8995-1c3b558d8f36/output/model.glb?Expires=4951411200&Signature=pqrJkK3EnyWWt~LPaqdh2myGl9MnIOp36XhBpIiGHnV8CX0hFKQ4EKJk-QiO1nHRXgS~ZbPEqNyQWkwpSjKoOj4i8C7yD0aMoIXKpKSSf8zmHPRv8xtTJpKoNebrgrwWouWtDuXS927zdUKvuM~TsC-I1xEvisHvacX-r0wUTY7S9KZoG5pNKYUZiCLVz~~ghkY7azUpn7HR4HnrXRbaCd8FIG5lwq0Qb1yl6eSBUdjilePjm~QrczWKmi1JT-jeg2~NApQtVuSGFJqoqfUwnK9FFtrmzKnftMrc5UqxYKNjOR4H0~qrU5q7C-2InPP6udfenTnAvneIF4xJnaLaPw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-5530-7650-8995-1c3b558d8f36/output/preview.png?Expires=4951411200&Signature=LW85lq6vULNtUB2CtJP8zPgywn8RUy5xUrXZUrS37mwH0wGxXdDZrXT6oQCBnjiX7aSCg5h3m521wLSdwD4x~3WBONy25FBZnpAtXtLf5xvxJ2CbEIYLttvTRmP53bJHBzQPc6svtHQjtkY8GyI1GYYLcCIYkRjcM~Hmp7p-ASv17UWba1HgOT1gjc~VTI807-kUlG2ZNg6vPUvVSF7hRCrjzL0CkAVAKW7vbnBQK-kGitbUaE54ss7DLBkFMc~QeBrwfxEULYuJjx2pO45jdzWP5sJf16wMWt09V4XBq4irXW1RlVdYsFBMFxLrkCWGPKi6kHrvR9xlqRuvUhNaYg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "tracked snow crawler transport vehicle, two wide tank tracks, enclosed front cab with windscreen, open rear deck with railings and a bench for passengers, blue-grey painted hull, headlights. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 3161815633,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-5530-7650-8995-1c3b558d8f36/output/model.glb?Expires=4951411200&Signature=pqrJkK3EnyWWt~LPaqdh2myGl9MnIOp36XhBpIiGHnV8CX0hFKQ4EKJk-QiO1nHRXgS~ZbPEqNyQWkwpSjKoOj4i8C7yD0aMoIXKpKSSf8zmHPRv8xtTJpKoNebrgrwWouWtDuXS927zdUKvuM~TsC-I1xEvisHvacX-r0wUTY7S9KZoG5pNKYUZiCLVz~~ghkY7azUpn7HR4HnrXRbaCd8FIG5lwq0Qb1yl6eSBUdjilePjm~QrczWKmi1JT-jeg2~NApQtVuSGFJqoqfUwnK9FFtrmzKnftMrc5UqxYKNjOR4H0~qrU5q7C-2InPP6udfenTnAvneIF4xJnaLaPw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-5530-7650-8995-1c3b558d8f36/output/preview.png?Expires=4951411200&Signature=LW85lq6vULNtUB2CtJP8zPgywn8RUy5xUrXZUrS37mwH0wGxXdDZrXT6oQCBnjiX7aSCg5h3m521wLSdwD4x~3WBONy25FBZnpAtXtLf5xvxJ2CbEIYLttvTRmP53bJHBzQPc6svtHQjtkY8GyI1GYYLcCIYkRjcM~Hmp7p-ASv17UWba1HgOT1gjc~VTI807-kUlG2ZNg6vPUvVSF7hRCrjzL0CkAVAKW7vbnBQK-kGitbUaE54ss7DLBkFMc~QeBrwfxEULYuJjx2pO45jdzWP5sJf16wMWt09V4XBq4irXW1RlVdYsFBMFxLrkCWGPKi6kHrvR9xlqRuvUhNaYg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 6169850
+  }
+}

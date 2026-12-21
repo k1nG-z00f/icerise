@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "project_name": "icerise-world",
+  "folder": "20261220_225623_icerise-world_01a296be",
+  "root_task_id": "01a296be-42c3-7400-a882-c74b141bc65c",
+  "created_at": "2026-12-21T03:56:23.933Z",
+  "updated_at": "2026-12-21T04:01:18.800Z",
+  "tasks": [
+    {
+      "task_id": "01a296be-5530-7650-8995-1c3b558d8f36",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "crawler-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-5530-7650-8995-1c3b558d8f36.json",
+      "operation_id": "557c0a19-aadf-4309-9b45-0468c038f95c",
+      "created_at": "2026-12-21T03:56:27.764Z",
+      "updated_at": "2026-12-21T03:57:34.860Z"
+    },
+    {
+      "task_id": "01a296be-641c-7360-9774-c0901ac1e88c",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "shuttle-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-641c-7360-9774-c0901ac1e88c.json",
+      "operation_id": "f3cadff9-a9a5-491b-a4a3-0df21b9ff9c8",
+      "created_at": "2026-12-21T03:56:31.259Z",
+      "updated_at": "2026-12-21T03:57:37.795Z"
+    },
+    {
+      "task_id": "01a296be-71b3-709e-8e77-1b4287f4fd3c",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "heat_vent-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-71b3-709e-8e77-1b4287f4fd3c.json",
+      "operation_id": "6d1e2715-6a8b-4a75-a745-c6dcf4c9fc56",
+      "created_at": "2026-12-21T03:56:34.720Z",
+      "updated_at": "2026-12-21T03:57:40.976Z"
+    },
+    {
+      "task_id": "01a296be-7f33-7592-ade4-feda85843968",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "drill_rig-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-7f33-7592-ade4-feda85843968.json",
+      "operation_id": "05030a64-0126-4991-9711-9a89279afac5",
+      "created_at": "2026-12-21T03:56:38.299Z",
+      "updated_at": "2026-12-21T03:57:44.131Z"
+    },
+    {
+      "task_id": "01a296be-8d40-7639-a3eb-6cb11c78ae6e",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "glider-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-8d40-7639-a3eb-6cb11c78ae6e.json",
+      "operation_id": "70f943ad-436f-46a1-a92f-68809378db07",
+      "created_at": "2026-12-21T03:56:41.801Z",
+      "updated_at": "2026-12-21T03:57:47.283Z"
+    },
+    {
+      "task_id": "01a296be-9ad0-73e9-b2a5-f774f44abbb1",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "drop_beacon-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-9ad0-73e9-b2a5-f774f44abbb1.json",
+      "operation_id": "87e31c85-a219-44c4-b940-293412776e61",
+      "created_at": "2026-12-21T03:56:45.436Z",
+      "updated_at": "2026-12-21T03:57:50.280Z"
+    },
+    {
+      "task_id": "01a296be-a92d-7758-8792-5439672bd3c4",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "anomaly_core-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-a92d-7758-8792-5439672bd3c4.json",
+      "operation_id": "a15bf03e-113d-403d-bd75-15e6d559bb01",
+      "created_at": "2026-12-21T03:56:48.739Z",
+      "updated_at": "2026-12-21T03:57:53.365Z"
+    },
+    {
+      "task_id": "01a296be-42c3-7400-a882-c74b141bc65c",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "snow_bike-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a296be-42c3-7400-a882-c74b141bc65c.json",
+      "operation_id": null,
+      "created_at": "2026-12-21T03:57:24.009Z",
+      "updated_at": "2026-12-21T03:57:24.009Z"
+    },
+    {
+      "task_id": "01a296bf-3f81-75d6-80b6-a883e2519a26",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "snow_bike-refine",
+      "parent_task_id": "01a296be-42c3-7400-a882-c74b141bc65c",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_snow_bike.png"
+      ],
+      "task_json": "task_01a296bf-3f81-75d6-80b6-a883e2519a26.json",
+      "operation_id": "7c92ecee-d3ed-4665-96cc-474fcd37c0e0",
+      "created_at": "2026-12-21T03:57:25.492Z",
+      "updated_at": "2026-12-21T04:00:01.319Z"
+    },
+    {
+      "task_id": "01a296bf-69ef-7768-97f2-1efd1df8d9d6",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "crawler-refine",
+      "parent_task_id": "01a296be-5530-7650-8995-1c3b558d8f36",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_crawler.png"
+      ],
+      "task_json": "task_01a296bf-69ef-7768-97f2-1efd1df8d9d6.json",
+      "operation_id": "78dec57e-526a-4200-bdd9-1a326aca0b3e",
+      "created_at": "2026-12-21T03:57:36.337Z",
+      "updated_at": "2026-12-21T04:00:21.461Z"
+    },
+    {
+      "task_id": "01a296bf-7587-72a3-b5de-425745eff95c",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "shuttle-refine",
+      "parent_task_id": "01a296be-641c-7360-9774-c0901ac1e88c",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_shuttle.png"
+      ],
+      "task_json": "task_01a296bf-7587-72a3-b5de-425745eff95c.json",
+      "operation_id": "8efcf213-1e6f-48e4-bb3f-51a8b08370fd",
+      "created_at": "2026-12-21T03:57:39.306Z",
+      "updated_at": "2026-12-21T04:00:30.706Z"
+    },
+    {
+      "task_id": "01a296bf-823a-7688-abd4-91d90229039a",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "heat_vent-refine",
+      "parent_task_id": "01a296be-71b3-709e-8e77-1b4287f4fd3c",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_heat_vent.png"
+      ],
+      "task_json": "task_01a296bf-823a-7688-abd4-91d90229039a.json",
+      "operation_id": "48df2c98-b057-409a-a971-084d81dfbc7d",
+      "created_at": "2026-12-21T03:57:42.567Z",
+      "updated_at": "2026-12-21T04:00:45.085Z"
+    },
+    {
+      "task_id": "01a296bf-8ead-77e6-b59d-7ebb10fed8c8",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "drill_rig-refine",
+      "parent_task_id": "01a296be-7f33-7592-ade4-feda85843968",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_drill_rig.png"
+      ],
+      "task_json": "task_01a296bf-8ead-77e6-b59d-7ebb10fed8c8.json",
+      "operation_id": "8e827069-44a0-4076-8644-64053e63b44e",
+      "created_at": "2026-12-21T03:57:45.730Z",
+      "updated_at": "2026-12-21T04:00:56.160Z"
+    },
+    {
+      "task_id": "01a296bf-9aae-70fa-a35b-f6e2b96efff6",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "glider-refine",
+      "parent_task_id": "01a296be-8d40-7639-a3eb-6cb11c78ae6e",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_glider.png"
+      ],
+      "task_json": "task_01a296bf-9aae-70fa-a35b-f6e2b96efff6.json",
+      "operation_id": "b9770ab8-921c-40e7-aeaf-7d6c6429fcba",
+      "created_at": "2026-12-21T03:57:48.818Z",
+      "updated_at": "2026-12-21T04:01:02.251Z"
+    },
+    {
+      "task_id": "01a296bf-a645-7510-a23b-cb23801c2582",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "drop_beacon-refine",
+      "parent_task_id": "01a296be-9ad0-73e9-b2a5-f774f44abbb1",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_drop_beacon.png"
+      ],
+      "task_json": "task_01a296bf-a645-7510-a23b-cb23801c2582.json",
+      "operation_id": "173f3bcb-9068-4ad5-834f-e7d87938ed9b",
+      "created_at": "2026-12-21T03:57:51.850Z",
+      "updated_at": "2026-12-21T04:01:08.366Z"
+    },
+    {
+      "task_id": "01a296bf-b242-7546-9346-3e97de9f67ec",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "anomaly_core-refine",
+      "parent_task_id": "01a296be-a92d-7758-8792-5439672bd3c4",
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_anomaly_core.png"
+      ],
+      "task_json": "task_01a296bf-b242-7546-9346-3e97de9f67ec.json",
+      "operation_id": "607f9f56-eb9d-4771-98cb-02c6c9ee557a",
+      "created_at": "2026-12-21T03:57:54.860Z",
+      "updated_at": "2026-12-21T04:01:18.800Z"
+    }
+  ]
+}

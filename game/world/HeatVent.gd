@@ -30,12 +30,17 @@ func _ready() -> void:
 	rust.albedo_color = Color(0.38, 0.28, 0.22)
 	rust.metallic = 0.5
 	rust.roughness = 0.8
-	# Housing: a squat cylinder split open, with two fins.
-	_mesh(_cyl(1.1, 1.3, 1.2), rust, Vector3(0, 0.55, 0))
-	_mesh(_cyl(0.9, 1.1, 0.12), rust, Vector3(0, 1.2, 0))
-	for a in [0.4, 2.3, 4.1]:
-		var fin := _mesh(_box(Vector3(0.15, 1.6, 0.9)), rust, Vector3(cos(a) * 1.25, 0.8, sin(a) * 1.25))
-		fin.rotation.y = -a
+	# Housing: the Meshy wrecked heat-pump, or a squat cylinder split open with fins.
+	var model := Models.meshy_fit("world", "heat_vent", Vector3(2.7, 1.9, 2.7))
+	if model:
+		model.rotation.y = float(vent_id) * 2.39   # vary the facing from vent to vent
+		add_child(model)
+	else:
+		_mesh(_cyl(1.1, 1.3, 1.2), rust, Vector3(0, 0.55, 0))
+		_mesh(_cyl(0.9, 1.1, 0.12), rust, Vector3(0, 1.2, 0))
+		for a in [0.4, 2.3, 4.1]:
+			var fin := _mesh(_box(Vector3(0.15, 1.6, 0.9)), rust, Vector3(cos(a) * 1.25, 0.8, sin(a) * 1.25))
+			fin.rotation.y = -a
 	var body := StaticBody3D.new()
 	var cs := CollisionShape3D.new()
 	var shape := CylinderShape3D.new()
@@ -54,7 +59,10 @@ func _ready() -> void:
 	var sphere := SphereMesh.new()
 	sphere.radius = 0.42
 	sphere.height = 0.84
-	_core = _mesh(sphere, _core_mat, Vector3(0, 1.65, 0))
+	# Over the Meshy housing it floats just above the roof as the "tappable" marker.
+	_core = _mesh(sphere, _core_mat, Vector3(0, 2.35 if model else 1.65, 0))
+	if model:
+		_core.scale = Vector3.ONE * 0.6
 	_light = OmniLight3D.new()
 	_light.light_color = Color(1.0, 0.5, 0.2)
 	_light.light_energy = 2.0

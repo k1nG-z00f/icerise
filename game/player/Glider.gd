@@ -33,6 +33,13 @@ func _build() -> void:
 	_wings = Node3D.new()
 	_wings.visible = false
 	add_child(_wings)
+	# Meshy wings are modelled upright, facing the camera (span on X, chord on Y): tip them
+	# flat so the mounting bracket leads (-Z), then sit them on the jet rig.
+	var model := Models.meshy_fit("gear", "glider", Vector3(3.4, 0.0, 0.0), Basis(Vector3.RIGHT, -PI * 0.5))
+	if model:
+		model.position = Vector3(0, 1.25, 0.1)
+		_wings.add_child(model)
+		return
 	var cloth := StandardMaterial3D.new()
 	cloth.albedo_color = Color(0.85, 0.88, 0.92)
 	cloth.cull_mode = BaseMaterial3D.CULL_DISABLED

@@ -18,6 +18,15 @@
       "created_at": "2026-12-17T06:53:51.937Z",
       "updated_at": "2026-12-17T07:03:36.553Z",
       "task_count": 117
+    },
+    {
+      "folder": "20261220_225623_icerise-world_01a296be",
+      "prompt": "icerise-world",
+      "task_type": "text-to-3d-preview",
+      "root_task_id": "01a296be-42c3-7400-a882-c74b141bc65c",
+      "created_at": "2026-12-21T03:56:23.933Z",
+      "updated_at": "2026-12-21T04:01:18.800Z",
+      "task_count": 16
     }
   ]
 }

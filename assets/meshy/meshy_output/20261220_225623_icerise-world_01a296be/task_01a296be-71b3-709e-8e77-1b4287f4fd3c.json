@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-71b3-709e-8e77-1b4287f4fd3c",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 831052777,
+  "prompt": "wrecked industrial heat-pump machine half buried in snow, cracked metal housing with an exposed glowing orange heat core crystal, broken pipes and steam vents. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825395043,
+  "progress": 100,
+  "started_at": 1797825395050,
+  "finished_at": 1797825453344,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-71b3-709e-8e77-1b4287f4fd3c/output/model.glb?Expires=4951411200&Signature=UGxAknovoQVkLaLfmIPxdWMJJHuqpTS9KHrv7~yRAmCRqqlJjJHkwvusd~D12aRwqB3Kqbpsx~SdZjKQ99eMJobppj1PTwHzBql4x5YytoBM3n9YQFiaO8p4CtB6X7ePTbmd8wkSV2Qzq-Wg66rHqCwXZd81LdBmXFhh4nywxXlcZPLMqDAxidmHTMieAsBr61ymMNxFqYOYnvWkRvJsYO25L6xSPxMdGdtVlVymoOMuJ90fDl0Sud854lv8ZlTaBRc40pwL-WzCQ3Jfwn3SwYHGqrIqxdVtc0f9Zq0Q7WkpJjUKapzwHdXgcWzUrvfH1vJNIrAFRPmE3ATtLy4bmQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-71b3-709e-8e77-1b4287f4fd3c/output/preview.png?Expires=4951411200&Signature=T~RPWme~gYqwKiiMRHuBQT23jh-u1cJ7dC9xtgX2pcWEm3mf9Q9Evtvt3G7eeo2Aq1LSUq-bonPs3Vc0QMtzJnazPtv1IC1NXc4mzIBIMvUY23JkKh9EqjCccD~sY2SIkXj8M~FzLWCy~don17egdxTOlznxZD~yLNgy6zVQsVP~-jM78JbkeofN~9NnOT7e-0JumlAzADYcNjyxR4nSx~NP~Iix77M0HuAKxIqdC3jwxXLZF3SgqGC0IjKX~n2pYQp-NwTiwwWCJ2izInNzL2V01tu4d-aomZgDYS4g7AZg7VrZmlM5DO4Ccx1ehKyo-lYjoe1Bqu4AWrYrwK55Xw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "wrecked industrial heat-pump machine half buried in snow, cracked metal housing with an exposed glowing orange heat core crystal, broken pipes and steam vents. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 831052777,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-71b3-709e-8e77-1b4287f4fd3c/output/model.glb?Expires=4951411200&Signature=UGxAknovoQVkLaLfmIPxdWMJJHuqpTS9KHrv7~yRAmCRqqlJjJHkwvusd~D12aRwqB3Kqbpsx~SdZjKQ99eMJobppj1PTwHzBql4x5YytoBM3n9YQFiaO8p4CtB6X7ePTbmd8wkSV2Qzq-Wg66rHqCwXZd81LdBmXFhh4nywxXlcZPLMqDAxidmHTMieAsBr61ymMNxFqYOYnvWkRvJsYO25L6xSPxMdGdtVlVymoOMuJ90fDl0Sud854lv8ZlTaBRc40pwL-WzCQ3Jfwn3SwYHGqrIqxdVtc0f9Zq0Q7WkpJjUKapzwHdXgcWzUrvfH1vJNIrAFRPmE3ATtLy4bmQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-71b3-709e-8e77-1b4287f4fd3c/output/preview.png?Expires=4951411200&Signature=T~RPWme~gYqwKiiMRHuBQT23jh-u1cJ7dC9xtgX2pcWEm3mf9Q9Evtvt3G7eeo2Aq1LSUq-bonPs3Vc0QMtzJnazPtv1IC1NXc4mzIBIMvUY23JkKh9EqjCccD~sY2SIkXj8M~FzLWCy~don17egdxTOlznxZD~yLNgy6zVQsVP~-jM78JbkeofN~9NnOT7e-0JumlAzADYcNjyxR4nSx~NP~Iix77M0HuAKxIqdC3jwxXLZF3SgqGC0IjKX~n2pYQp-NwTiwwWCJ2izInNzL2V01tu4d-aomZgDYS4g7AZg7VrZmlM5DO4Ccx1ehKyo-lYjoe1Bqu4AWrYrwK55Xw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 4024488
+  }
+}

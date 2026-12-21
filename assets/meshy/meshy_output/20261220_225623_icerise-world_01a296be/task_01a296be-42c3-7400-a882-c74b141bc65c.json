@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-42c3-7400-a882-c74b141bc65c",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2408438206,
+  "prompt": "single-seat sci-fi snowmobile, front skis, rear track, orange painted body, low windscreen and handlebars, headlight, side view facing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825383015,
+  "progress": 100,
+  "started_at": 1797825383037,
+  "finished_at": 1797825441091,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-42c3-7400-a882-c74b141bc65c/output/model.glb?Expires=4951411200&Signature=iiGbyPomf33TtozOR8FmMtT~WFHVdGeVC5w3iUQsqIH6E~vjK~4VbvhQn9~agegiyndBb5Zwq59xiuS4O9ZgGBTSAp4J6dMlcTOX4M0CQfOiOQjrF4zAc5TmvZdSPvtXOhCRBPFT5R9AqOgjZSlGahAPsJCO0hEfNQ9Twolr1dEvI0j35C13yCGSDrvQM~jQBhXKNgyaOaNa1coU3ro4IQ-Kp2XLsr3VTVXQ8~PFDq9wAg4GCb9TqbobxFOA0cLxwGOYJMkRtCAkJimxdvQkmGKhWrwfJHklzIwISeZyA1AC-mI33YS92f~eXnJk4TOT5U6ngB2Rmj57ZmTPmykDYQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-42c3-7400-a882-c74b141bc65c/output/preview.png?Expires=4951411200&Signature=qWJtsmxahWpD1k9gB2QjbK4f68Mx22kyJwvMKO68EV9vyTf37Bp2Zf5YhepntAomGtFI1DppHVKhJyNsUXkb9-kQ7SJPXChKyzuaf8YuRhiJfXXC05OblWKGOwAWevn3lCftzu8fbsoZbYZBEY~GJnXnqS8-wb2ilZdptDQ3xVfWzyoFmexVG15NPlnbY4y0cUMwTSbyTf0R8PHYJjaY3pvQSdkC8fTBco3pfjH4zc9Dfeoc5ijA3vIVbPjceWy~rNlMgaxqVGT7kwh28EmFBAiF~9ed1sfOKoCPm81DphXvJW69QRZKjz-Sv4GIxob38BELrXtvOh2V5ETRFmkMbw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "single-seat sci-fi snowmobile, front skis, rear track, orange painted body, low windscreen and handlebars, headlight, side view facing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 2408438206,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-42c3-7400-a882-c74b141bc65c/output/model.glb?Expires=4951411200&Signature=iiGbyPomf33TtozOR8FmMtT~WFHVdGeVC5w3iUQsqIH6E~vjK~4VbvhQn9~agegiyndBb5Zwq59xiuS4O9ZgGBTSAp4J6dMlcTOX4M0CQfOiOQjrF4zAc5TmvZdSPvtXOhCRBPFT5R9AqOgjZSlGahAPsJCO0hEfNQ9Twolr1dEvI0j35C13yCGSDrvQM~jQBhXKNgyaOaNa1coU3ro4IQ-Kp2XLsr3VTVXQ8~PFDq9wAg4GCb9TqbobxFOA0cLxwGOYJMkRtCAkJimxdvQkmGKhWrwfJHklzIwISeZyA1AC-mI33YS92f~eXnJk4TOT5U6ngB2Rmj57ZmTPmykDYQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-42c3-7400-a882-c74b141bc65c/output/preview.png?Expires=4951411200&Signature=qWJtsmxahWpD1k9gB2QjbK4f68Mx22kyJwvMKO68EV9vyTf37Bp2Zf5YhepntAomGtFI1DppHVKhJyNsUXkb9-kQ7SJPXChKyzuaf8YuRhiJfXXC05OblWKGOwAWevn3lCftzu8fbsoZbYZBEY~GJnXnqS8-wb2ilZdptDQ3xVfWzyoFmexVG15NPlnbY4y0cUMwTSbyTf0R8PHYJjaY3pvQSdkC8fTBco3pfjH4zc9Dfeoc5ijA3vIVbPjceWy~rNlMgaxqVGT7kwh28EmFBAiF~9ed1sfOKoCPm81DphXvJW69QRZKjz-Sv4GIxob38BELrXtvOh2V5ETRFmkMbw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 2832752
+  }
+}

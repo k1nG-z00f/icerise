@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-a92d-7758-8792-5439672bd3c4",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1409776536,
+  "prompt": "floating anomaly core, a tangled knot of jagged ice crystals around a glowing white-blue energy heart, magical frost artifact. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825409049,
+  "progress": 100,
+  "started_at": 1797825409061,
+  "finished_at": 1797825459698,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-a92d-7758-8792-5439672bd3c4/output/model.glb?Expires=4951411200&Signature=WFNlRRluZnCkQceHjvOWYCXNxhHKokKGylDZOb39bzaDpx6248kFEe0kZfgaS-GE3QU6fAmiAELXZ44FZvZefJXJOR3E4lJLrqwJiWMQ1Wl2vtXIND91hU-LjgzsUir7Eags-QwZ9ITe1RxU1Jux~0JHdgtV8-M7Tspx5g91e9SM1XdOjVZByI3irjY88r6dB6FUiec1zqbtrOlR9wDifWMdUqVYj2UetTlzK9KelIxOVc7e1vv3q1QKe-shLifiYKKtgebC2FTTXzh4VfAc2CA20Smf1WF0QymHuSOIP386HfjhNtGjuwFZIAYCAxeooyBFJ-YmM-pE7Ifd59lUXg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-a92d-7758-8792-5439672bd3c4/output/preview.png?Expires=4951411200&Signature=LrwSyu9MIiM6tykNGDyNXRX5sJbEi4Ji~oGSURFYMUuPdAgleCyDaeIrhqObg0M6a~YJZ0xdVUnuycG4CvBKRBVISemFmxf4Lr4DJ2Dj6zcRktEmW1NTLTnWXG2sjBSshxxFsgpDDzPys5KFQ2U2357UrNRs0-51bOEGD3BDueRHU48Jm9B1PeZZNGq8II3HLSkiJOwO2FTKfXW2bzhonac6dcccgjNYj5XUTywFrdRmvDzsKVikbdqLOAXhwag2QrkuimkW2sBt27y9rjg65cICDGw7JouFMfqwVk~DPtdxZi9L2aqCVxBFb-IMGPq67gRrlomAA7qf2w9X0SQ-og__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "floating anomaly core, a tangled knot of jagged ice crystals around a glowing white-blue energy heart, magical frost artifact. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 1409776536,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-a92d-7758-8792-5439672bd3c4/output/model.glb?Expires=4951411200&Signature=WFNlRRluZnCkQceHjvOWYCXNxhHKokKGylDZOb39bzaDpx6248kFEe0kZfgaS-GE3QU6fAmiAELXZ44FZvZefJXJOR3E4lJLrqwJiWMQ1Wl2vtXIND91hU-LjgzsUir7Eags-QwZ9ITe1RxU1Jux~0JHdgtV8-M7Tspx5g91e9SM1XdOjVZByI3irjY88r6dB6FUiec1zqbtrOlR9wDifWMdUqVYj2UetTlzK9KelIxOVc7e1vv3q1QKe-shLifiYKKtgebC2FTTXzh4VfAc2CA20Smf1WF0QymHuSOIP386HfjhNtGjuwFZIAYCAxeooyBFJ-YmM-pE7Ifd59lUXg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-a92d-7758-8792-5439672bd3c4/output/preview.png?Expires=4951411200&Signature=LrwSyu9MIiM6tykNGDyNXRX5sJbEi4Ji~oGSURFYMUuPdAgleCyDaeIrhqObg0M6a~YJZ0xdVUnuycG4CvBKRBVISemFmxf4Lr4DJ2Dj6zcRktEmW1NTLTnWXG2sjBSshxxFsgpDDzPys5KFQ2U2357UrNRs0-51bOEGD3BDueRHU48Jm9B1PeZZNGq8II3HLSkiJOwO2FTKfXW2bzhonac6dcccgjNYj5XUTywFrdRmvDzsKVikbdqLOAXhwag2QrkuimkW2sBt27y9rjg65cICDGw7JouFMfqwVk~DPtdxZi9L2aqCVxBFb-IMGPq67gRrlomAA7qf2w9X0SQ-og__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 2538050
+  }
+}

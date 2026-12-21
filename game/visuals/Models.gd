@@ -72,6 +72,34 @@ static func _meshy_instance(category: String, model: String, ref: PackedScene, m
 	return root
 
 
+## A Meshy model with no Blender reference (vehicles, world machines, the glider): turned by
+## `rot`, scaled uniformly to fit inside `fit` (metres; an axis of 0 is ignored), centred on
+## X/Z and stood on y = 0. Null when the file is missing or use_meshy is off, so callers can
+## keep building their primitives.
+static func meshy_fit(category: String, model: String, fit: Vector3, rot := Basis.IDENTITY) -> Node3D:
+	if not use_meshy:
+		return null
+	var ps := _scene(MESHY_PATH % [category, model])
+	if ps == null:
+		return null
+	var root := Node3D.new()
+	root.name = model
+	var m := ps.instantiate() as Node3D
+	root.add_child(m)
+	m.transform = Transform3D(rot, Vector3.ZERO)
+	var b := bounds(root)
+	var s := INF
+	for i in 3:
+		if fit[i] > 0.0 and b.size[i] > 0.0001:
+			s = minf(s, fit[i] / b.size[i])
+	if s == INF:
+		s = 1.0
+	m.transform = Transform3D(rot.scaled(Vector3.ONE * s), Vector3.ZERO)
+	b = bounds(root)
+	m.position = Vector3(-b.get_center().x, -b.position.y, -b.get_center().z)
+	return root
+
+
 ## Works out once per model how to place the Meshy mesh onto the Blender reference.
 static func _measure(key: String, ref: PackedScene, root: Node3D, m: Node3D) -> Dictionary:
 	var r := ref.instantiate() as Node3D

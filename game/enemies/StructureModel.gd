@@ -91,6 +91,27 @@ func _add(parent: Node3D, mesh: Mesh, mat: Material, pos: Vector3) -> MeshInstan
 
 ## Raider drop beacon: a dropped cargo spike with a blinking red lamp and antenna.
 func _build_beacon() -> void:
+	var model := Models.meshy_fit("world", "drop_beacon", Vector3(2.0, 4.8, 2.0))
+	if model:
+		# Meshy spike; the blinking lamp (which also flashes on hits) sits on its red light,
+		# about four-fifths of the way up, and the spinning stripe circles the waist.
+		add_child(model)
+		var top := Models.bounds(model).size.y
+		_glow = _mat(Color(1.0, 0.2, 0.15), 3.0)
+		var bulb := SphereMesh.new()
+		bulb.radius = 0.2
+		bulb.height = 0.4
+		_add(_spin, bulb, _glow, Vector3(0, top * 0.8, 0))
+		var band := BoxMesh.new()
+		band.size = Vector3(1.0, 0.1, 0.16)
+		_add(_spin, band, _glow, Vector3(0, top * 0.35, 0))
+		_light = OmniLight3D.new()
+		_light.light_color = Color(1.0, 0.25, 0.2)
+		_light.light_energy = 2.5
+		_light.omni_range = 10.0
+		_light.position.y = top * 0.8
+		add_child(_light)
+		return
 	var metal := _mat(Color(0.3, 0.3, 0.32))
 	var base := CylinderMesh.new()
 	base.top_radius = 0.55
@@ -147,7 +168,21 @@ func _build_core() -> void:
 	var heart := SphereMesh.new()
 	heart.radius = 0.7
 	heart.height = 1.4
-	_add(_spin, heart, _glow, Vector3(0, 1.6, 0))
+	var heart_mi := _add(_spin, heart, _glow, Vector3(0, 1.6, 0))
+	var model := Models.meshy_fit("world", "anomaly_core", Vector3(3.2, 3.2, 3.2))
+	if model:
+		# The Meshy ice knot turns with _spin around the glowing heart (shrunk to fit inside).
+		model.position.y += 1.6 - Models.bounds(model).size.y * 0.5
+		_spin.add_child(model)
+		heart_mi.scale = Vector3.ONE * 0.6
+		var cl := OmniLight3D.new()
+		_light = cl
+		cl.light_color = Color(0.6, 0.85, 1.0)
+		cl.light_energy = 3.0
+		cl.omni_range = 16.0
+		cl.position.y = 1.8
+		add_child(cl)
+		return
 	var ice := _mat(Color(0.8, 0.92, 1.0), 0.4, 0.55)
 	for i in 6:
 		var b := BoxMesh.new()

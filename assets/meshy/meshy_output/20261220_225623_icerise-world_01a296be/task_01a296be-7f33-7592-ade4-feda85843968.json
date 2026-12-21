@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-7f33-7592-ade4-feda85843968",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3128661102,
+  "prompt": "portable geothermal drill rig, tripod derrick tower with a drill bit going into the ground, fuel tank and pressure gauges on the base, glowing orange heat tank. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825398586,
+  "progress": 100,
+  "started_at": 1797825398600,
+  "finished_at": 1797825452316,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-7f33-7592-ade4-feda85843968/output/model.glb?Expires=4951411200&Signature=FxTk7hp1vXvjeAGFXi4LrK9A00b3wAK1sha9AlL3xnAgkINCarIjdxs3T87u3Ll0uk8vLyJzj00hKfpRhfCrGBpkWGsRnBk-pZ681jvR-MvNqwgXE9TAeV-S2PzXQVl16eI311uGvhWGX9pCBYHl3nirDTFAeyJeBmrmcPWrySMMP~0MqP8gO4wClBJe5GryRQCY6OT1sIF-T6AxJwkaxHHQpxKB7SERNjObzP481l-90AwlDDhc77RlYpQ6Mi-yCqhA12sKnsYHqKmsdxTJy~ieKcX7C~Mv3ud5mW73KaKBhlnxGbUljjlYPA~Ut6iLAUBk~2D9KL1GQyZrolvEBQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-7f33-7592-ade4-feda85843968/output/preview.png?Expires=4951411200&Signature=YLTu9uJ1hJj~0Wxl2tJBjsLUuB7nPQFCV2D-1degAiZVUUBS-IoM7zgL896~EiV9Sow1AYeos2fvdlTn20B6MtXt~cABwjMWJe4R~m7g7~FTDoyh8mKCtvRhgZ7cgAWFOC43Td-3XMKXPHG9gkXxlWq~G3zfGBV6eCYGjKQq7JbJESaTueqeJTErpc7KXN~H-QPp~OnolJZGu7teaU1GMt0NyAMXbaBT5kWkO1oyZEQIo~ip9hHrjCGNPA-2P0rpV6goVS8OeIYY4JhTD1y~5kRLnWEc8IhPyScmPeQaTYB1ruOtCzU2KjmBOf5Oz~pLEqjNIcNAMKppCxJ7HY~VAg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "portable geothermal drill rig, tripod derrick tower with a drill bit going into the ground, fuel tank and pressure gauges on the base, glowing orange heat tank. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 3128661102,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-7f33-7592-ade4-feda85843968/output/model.glb?Expires=4951411200&Signature=FxTk7hp1vXvjeAGFXi4LrK9A00b3wAK1sha9AlL3xnAgkINCarIjdxs3T87u3Ll0uk8vLyJzj00hKfpRhfCrGBpkWGsRnBk-pZ681jvR-MvNqwgXE9TAeV-S2PzXQVl16eI311uGvhWGX9pCBYHl3nirDTFAeyJeBmrmcPWrySMMP~0MqP8gO4wClBJe5GryRQCY6OT1sIF-T6AxJwkaxHHQpxKB7SERNjObzP481l-90AwlDDhc77RlYpQ6Mi-yCqhA12sKnsYHqKmsdxTJy~ieKcX7C~Mv3ud5mW73KaKBhlnxGbUljjlYPA~Ut6iLAUBk~2D9KL1GQyZrolvEBQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-7f33-7592-ade4-feda85843968/output/preview.png?Expires=4951411200&Signature=YLTu9uJ1hJj~0Wxl2tJBjsLUuB7nPQFCV2D-1degAiZVUUBS-IoM7zgL896~EiV9Sow1AYeos2fvdlTn20B6MtXt~cABwjMWJe4R~m7g7~FTDoyh8mKCtvRhgZ7cgAWFOC43Td-3XMKXPHG9gkXxlWq~G3zfGBV6eCYGjKQq7JbJESaTueqeJTErpc7KXN~H-QPp~OnolJZGu7teaU1GMt0NyAMXbaBT5kWkO1oyZEQIo~ip9hHrjCGNPA-2P0rpV6goVS8OeIYY4JhTD1y~5kRLnWEc8IhPyScmPeQaTYB1ruOtCzU2KjmBOf5Oz~pLEqjNIcNAMKppCxJ7HY~VAg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 2609416
+  }
+}

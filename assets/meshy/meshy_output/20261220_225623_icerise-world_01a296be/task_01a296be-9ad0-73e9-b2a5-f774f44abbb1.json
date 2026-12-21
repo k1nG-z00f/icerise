@@ -1,0 +1,41 @@
+{
+  "id": "01a296be-9ad0-73e9-b2a5-f774f44abbb1",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 263221397,
+  "prompt": "raider drop beacon, tall metal cargo spike stabbed into the ground with fins, blinking red warning lamp on top, antenna mast, hazard stripes, hostile military look. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797825405745,
+  "progress": 100,
+  "started_at": 1797825405757,
+  "finished_at": 1797825450662,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-9ad0-73e9-b2a5-f774f44abbb1/output/model.glb?Expires=4951411200&Signature=U8d0CF7arFetZDeCD7796H03Zz1rki5VCXs6ZRerw4CbBCnqOWN7KtHJaz5AgDxeKeHL9BNHNwBCjpdJOKuhs3HdeF5RwI7rS7o0hiekOsJiPQ2esK9N1pGuuFzUvN4ynHnonOHHAW6D7~mPDTJ5v2hgZ~L~n2cj~TDW16zTZZw9F8HFnrGs1pw8A7T3KWf0LXnelGXSlI-f8oJzpxhlTU7tQ6WFBJYu6aJmQOQFeadsu60MgISQz35scpNGH2WYdCl8gUIXaX8QwAkBeqR4G-~oAAi2hSrf-1k0GMvbTC47R1e4f7I5rDPPjoNbKrg58iU9kzeg20JSEmr-9v76ww__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-9ad0-73e9-b2a5-f774f44abbb1/output/preview.png?Expires=4951411200&Signature=COzqwFjlA0PwSpZhqBfuf9TUmJgVnYeWznRLfpLfqtt7n6mXLRMtpCB3JkOfJY3B7u7r7-L9dac58mDOT7vOsU-x955~PvzSTBCgv-H60-3KvSqk0EoBabpivNhda8GK1-7toUuLUL0ch5iSvHykucBnDMMYxXDxFf4UxD-8Zzsd3O6tjel8MyfL8zIuCFL7Gd5yeN3KrvfAYaFqLw1OJgxx1aFVHnpIs7muvfME~l8-I~VEXwMSQgx79XZPL-77n5z3~Vx~yM-LAotV-kDtm-OCEzgOQ-ioKmb3moBL5zLN4P6zgRfRuEQ3TaWSvHvcPPKvTeYuLRdUn6hNEl5B0A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": null,
+  "input": {
+    "mode": "preview",
+    "prompt": "raider drop beacon, tall metal cargo spike stabbed into the ground with fins, blinking red warning lamp on top, antenna mast, hazard stripes, hostile military look. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "output": {
+    "seed": 263221397,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-9ad0-73e9-b2a5-f774f44abbb1/output/model.glb?Expires=4951411200&Signature=U8d0CF7arFetZDeCD7796H03Zz1rki5VCXs6ZRerw4CbBCnqOWN7KtHJaz5AgDxeKeHL9BNHNwBCjpdJOKuhs3HdeF5RwI7rS7o0hiekOsJiPQ2esK9N1pGuuFzUvN4ynHnonOHHAW6D7~mPDTJ5v2hgZ~L~n2cj~TDW16zTZZw9F8HFnrGs1pw8A7T3KWf0LXnelGXSlI-f8oJzpxhlTU7tQ6WFBJYu6aJmQOQFeadsu60MgISQz35scpNGH2WYdCl8gUIXaX8QwAkBeqR4G-~oAAi2hSrf-1k0GMvbTC47R1e4f7I5rDPPjoNbKrg58iU9kzeg20JSEmr-9v76ww__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a296be-9ad0-73e9-b2a5-f774f44abbb1/output/preview.png?Expires=4951411200&Signature=COzqwFjlA0PwSpZhqBfuf9TUmJgVnYeWznRLfpLfqtt7n6mXLRMtpCB3JkOfJY3B7u7r7-L9dac58mDOT7vOsU-x955~PvzSTBCgv-H60-3KvSqk0EoBabpivNhda8GK1-7toUuLUL0ch5iSvHykucBnDMMYxXDxFf4UxD-8Zzsd3O6tjel8MyfL8zIuCFL7Gd5yeN3KrvfAYaFqLw1OJgxx1aFVHnpIs7muvfME~l8-I~VEXwMSQgx79XZPL-77n5z3~Vx~yM-LAotV-kDtm-OCEzgOQ-ioKmb3moBL5zLN4P6zgRfRuEQ3TaWSvHvcPPKvTeYuLRdUn6hNEl5B0A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 703632
+  }
+}
