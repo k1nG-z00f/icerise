@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b41j8ipgd1wx3"
-path="res://.godot/imported/shuttle_1.png-1fb5b7676382a8304a27b81bd82782c3.ctex"
+path.s3tc="res://.godot/imported/shuttle_1.png-1fb5b7676382a8304a27b81bd82782c3.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "cfa66de998e595236aef4704a607fa38"
@@ -14,17 +15,17 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/meshy/vehicles/shuttle_1.png"
-dest_files=["res://.godot/imported/shuttle_1.png-1fb5b7676382a8304a27b81bd82782c3.ctex"]
+dest_files=["res://.godot/imported/shuttle_1.png-1fb5b7676382a8304a27b81bd82782c3.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=2
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
