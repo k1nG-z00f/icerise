@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-9473-730e-bf65-e4813ad0b52a",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2436811774,
+  "prompt": "high-tech metal supply container, ribbed sides, glowing status panel, carry handles. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490515353,
+  "progress": 100,
+  "started_at": 1797490515364,
+  "finished_at": 1797490550405,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-9473-730e-bf65-e4813ad0b52a/output/model.glb?Expires=1797749750&Signature=e7rOROzHlQGDwrdUTmGBySzm-eHAsK9ICswRwOUMBlH4PzN95WZixaNl4EU-S7KVstGYvgmkEqwr--JO~3B4sWm0OGJIzUqxAZJMFiaWkyglMW42W2TzWyZsgmpkIqM9FUqRftUJDa4GMMgwcNVtjUK7gUcro28lHc1MMYYFZ52Dqfy9cu~Nh7LCdGVzu~QauRwVAyGVBz3e6inZts~Gb8fBFg7qGbS-mGQteo0z~gmzvI8BAVelza5X7G-IHo-cSuODPh6fdvXx6l55-wxFIac-Z~7VLHv7i-Wjbq34jO314azA630PrzX82lulacfdvSu-u~~lNNTRMwJQo6jirQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-9473-730e-bf65-e4813ad0b52a/output/preview.png?Expires=1797749750&Signature=H-xJmehR7rbIv3uQGLF~CT9YoOjMwzPsXV3xKC1P4f07yv2FZAPnFReghgxnI2Xy8yFhQ3kGbq-zwri7m~NrTczYW03l2Eq-Ff0mke7i4VsrsL6Dn8~6Y6TBiPYZc2UKH9gUO9ZGaVWt0G4Sl9vUGnQ3msbA1vnE7bXbH7Yxq52zpaMkuI9FGJZlu4q~Ncbd7GRTCxZ1GfOzrtTKs3AnnOz5WEh3rz9hFByz1dai6WcVRVojdcsW2-1uTaHawx8FBhOv6iHODFOKT8pGeFjIUFstWywyGO7oq27hy~mLahU2WxzRMuUYc0FVdBlj280fe-pcKqeRgjb8dlBwxW7qhw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749750405,
+  "input": {
+    "mode": "preview",
+    "prompt": "high-tech metal supply container, ribbed sides, glowing status panel, carry handles. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 4000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2436811774,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-9473-730e-bf65-e4813ad0b52a/output/model.glb?Expires=1797749750&Signature=e7rOROzHlQGDwrdUTmGBySzm-eHAsK9ICswRwOUMBlH4PzN95WZixaNl4EU-S7KVstGYvgmkEqwr--JO~3B4sWm0OGJIzUqxAZJMFiaWkyglMW42W2TzWyZsgmpkIqM9FUqRftUJDa4GMMgwcNVtjUK7gUcro28lHc1MMYYFZ52Dqfy9cu~Nh7LCdGVzu~QauRwVAyGVBz3e6inZts~Gb8fBFg7qGbS-mGQteo0z~gmzvI8BAVelza5X7G-IHo-cSuODPh6fdvXx6l55-wxFIac-Z~7VLHv7i-Wjbq34jO314azA630PrzX82lulacfdvSu-u~~lNNTRMwJQo6jirQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-9473-730e-bf65-e4813ad0b52a/output/preview.png?Expires=1797749750&Signature=H-xJmehR7rbIv3uQGLF~CT9YoOjMwzPsXV3xKC1P4f07yv2FZAPnFReghgxnI2Xy8yFhQ3kGbq-zwri7m~NrTczYW03l2Eq-Ff0mke7i4VsrsL6Dn8~6Y6TBiPYZc2UKH9gUO9ZGaVWt0G4Sl9vUGnQ3msbA1vnE7bXbH7Yxq52zpaMkuI9FGJZlu4q~Ncbd7GRTCxZ1GfOzrtTKs3AnnOz5WEh3rz9hFByz1dai6WcVRVojdcsW2-1uTaHawx8FBhOv6iHODFOKT8pGeFjIUFstWywyGO7oq27hy~mLahU2WxzRMuUYc0FVdBlj280fe-pcKqeRgjb8dlBwxW7qhw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 4000
+  }
+}

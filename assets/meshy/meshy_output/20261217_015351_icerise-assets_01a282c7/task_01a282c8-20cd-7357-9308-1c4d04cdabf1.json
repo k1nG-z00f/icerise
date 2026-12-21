@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-20cd-7357-9308-1c4d04cdabf1",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1979560964,
+  "prompt": "deployable energy shield emitter, short tripod base with a glowing projector dish on top. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490485394,
+  "progress": 100,
+  "started_at": 1797490485404,
+  "finished_at": 1797490520223,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-20cd-7357-9308-1c4d04cdabf1/output/model.glb?Expires=1797749720&Signature=QcR6~N~z3mytDM-qYRHhP7vxAtbqITJ6lmIgfYcn8WcxjUkZw8Ol9~LLBdGj3ZjMzplEHpCROigDxKvOnRmIWu0MsfquUJ3TcMfMfXKeH~blHkvK7-30negz9c3v8nzVYMwhNds8ditKFy97-PObHdM7n5N8yPm80~oIF2olB5KOymDk-ykyUovPFQcS3O7VwbpzH5wgHYqz1Q404hXm4In3ZfslhH9b~9yIQjTG9CX2K7pm0i-rX5t9-KvCOyP3IHixoM4ZzjcLSyBH~Y0MBaN8jLAMgAf2lJASocVwUdkWRVbOApR~-7edg3NaiNyLCivgFDiDOK7WUWhpSDpmXg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-20cd-7357-9308-1c4d04cdabf1/output/preview.png?Expires=1797749720&Signature=qBZCn7fX-n4Zlsmh7qnQBTLGYgVbS22cWbRMV4xtjtIN7bjLkmn-Q7VM46G2VJuWXoZXecWH4lt1NyR-bvOIiIshgasYYRi803o8i9cjduuk4pOzG1jIUtm1orLiMrRW3IwpTd2PAGWidvdRf7Cj0YmmZxA2wzKjgFjxmmutZRwsMRIqpYKZE55Gm5vJSMvjwujlPdGpCGNiTAVrzgHzTi6WD4uJL1ecnjWJXxky14Tp8ce5Yw3pYimH98oNn-YPt0iEsIMe6jAabo136w~pqQhYsuD3Ib7P~7ueKcFXFUNw8qLKARwOGlUFl8q868GIuv0Uj0YxyI8tinB7DK5xNw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749720223,
+  "input": {
+    "mode": "preview",
+    "prompt": "deployable energy shield emitter, short tripod base with a glowing projector dish on top. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1979560964,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-20cd-7357-9308-1c4d04cdabf1/output/model.glb?Expires=1797749720&Signature=QcR6~N~z3mytDM-qYRHhP7vxAtbqITJ6lmIgfYcn8WcxjUkZw8Ol9~LLBdGj3ZjMzplEHpCROigDxKvOnRmIWu0MsfquUJ3TcMfMfXKeH~blHkvK7-30negz9c3v8nzVYMwhNds8ditKFy97-PObHdM7n5N8yPm80~oIF2olB5KOymDk-ykyUovPFQcS3O7VwbpzH5wgHYqz1Q404hXm4In3ZfslhH9b~9yIQjTG9CX2K7pm0i-rX5t9-KvCOyP3IHixoM4ZzjcLSyBH~Y0MBaN8jLAMgAf2lJASocVwUdkWRVbOApR~-7edg3NaiNyLCivgFDiDOK7WUWhpSDpmXg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-20cd-7357-9308-1c4d04cdabf1/output/preview.png?Expires=1797749720&Signature=qBZCn7fX-n4Zlsmh7qnQBTLGYgVbS22cWbRMV4xtjtIN7bjLkmn-Q7VM46G2VJuWXoZXecWH4lt1NyR-bvOIiIshgasYYRi803o8i9cjduuk4pOzG1jIUtm1orLiMrRW3IwpTd2PAGWidvdRf7Cj0YmmZxA2wzKjgFjxmmutZRwsMRIqpYKZE55Gm5vJSMvjwujlPdGpCGNiTAVrzgHzTi6WD4uJL1ecnjWJXxky14Tp8ce5Yw3pYimH98oNn-YPt0iEsIMe6jAabo136w~pqQhYsuD3Ib7P~7ueKcFXFUNw8qLKARwOGlUFl8q868GIuv0Uj0YxyI8tinB7DK5xNw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

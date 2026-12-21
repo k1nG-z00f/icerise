@@ -1,0 +1,61 @@
+{
+  "id": "01a282bc-d198-76ea-9483-31abe9792cbe",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3403803402,
+  "prompt": "rugged female frontier scavenger in insulated padded cold-weather armour, compact jetpack on the back, fur-lined hood down, goggles on forehead, utility belt, gloves, boots, full body, A-pose. Stylized sci-fi game character for a frozen frontier world, hand-painted look, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "insulated armour in muted olive and charcoal with orange-red trim and teal accent lights, tan fur hood lining, dark brown leather straps, frosted worn metal",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797489744598,
+  "progress": 100,
+  "started_at": 1797489744607,
+  "finished_at": 1797489773291,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/model.glb?Expires=1797748973&Signature=eXGimSlFXkzVA7EPQeQanHbDmm2F7hfwnjQD7Rm~ePczGmhl3WdqcQwn86Qfa2y54gUWjX~An4b6hYGkaesc2BdzXZajPK3e-V~M1qQHcxtXhHikcIqgVIK658yelxagTK-d4wGlRpJz7sphB7qSBxLG~UZALLUhCkOnmHeKdLYmbtiRi62RKaCJHvXNoQ6D-6eLW8ASoYhfZua~wzhuTjtSpSQb0flZhQWtI4sRUW6EqpGshY0LXaHOH~Fkd9Eq8QtIEwFZZymBixyjZT9VPsxfShWGKmUysPtDY5ImzU13mR1j3PKWPbpAFzxcjRu5dZNEWqiCyFNUQxWl5p0U0A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/preview.png?Expires=1797748973&Signature=DfTDSpMLvXx5YAqp6OXGEeiOQKlcFNlTv20hhxqk13hGVf4F9dse62sNX~vKaYMau2Bqwlv8TGaojg9YtCu1dDGvCYx8NtRhtO2-6ti1VDMvQxfpPTqkDFDr5BWi3x3EeGEb51W~44TZf7BeoxE4mpwjJPJCm8qaEKgoXUZVMuazMnCgK810mXHsaA29XfBQLYamy6I-4TdipDnEho20x9Yu7CqXoDLaq0ADO5i5SNNuGl~dxPxY5GsytdVrc5l5rPtUgUcxjxr9A96g-lYh67Bb4pCSYwNZoAXWcDs4dDM8wIUrpvNi~FNchYlTHM6xoSgSBXynVjSD-tdIi0lHcQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0.png?Expires=1797748973&Signature=ei8dSFSsoTOhTKsVleYpacCa0rf1NvskONjTzTmc3LbH2lG2eCEd8-e2WbBLSwi4N0cWWJH4D6TEr7IA0MQXSZu19VMgX7Wnw8co0EgNKpOCYzWCJyXd3Jpyi7kIG6VIaCXawEanzRDqYrcSe4yGUquj0SRHJO4vvy6aokOssyEhgwqiYTTodtASL6tFW4vRQ8uRDDYEWz7hMZOZbOZO1rsA1xsKA0jWMRo0kv3Mz5rRCXLZN9Jqb3GBwBUIA4DAJKF5PYDOAart6ZLZGJ5LPJOYvRa56OUyuUvbArWemPU5QCak7dpKo73YZrkQcAU1QKktVZQvnTkY27l2QcbmxQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0_metallic.png?Expires=1797748973&Signature=ZdwV37QUtKft31hRV-v8CS5Ae9NhC3TBKgj8sdca-TaV3EpKctYeYBCo3hBx~dqIxmMo-BWPz6ijoogr5XdPCm2cvxxJaWsd3Db8LNuySg4US7wbl696eekv9cOuDJKPgeLih-WO9cztUhej1CvYnREcSyxiUAuQ7uAGzTyrG3lCH8xlOZkeXg6WC70zwg4KRkDvN9ylDWSoExj4zyjS~PBNDJvBYWXJ8C5Om15l1TFN1cfeJo7pViJ2oUjJSkdeDzKSGVwh3yxweb~FRuJRxnWiF9yT8qbuNHEnxiVi5jTHEN~IkvYuUIe5WKODz~AUSEsGPNIfppr5ovX1-MWJCw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0_roughness.png?Expires=1797748973&Signature=Tjj5d8wxT5bt4ampiBMLuNOCpByAFu9oxxZvoLKFM6S1j14DImJ4hJ5t2lBNUqVkgq5cbYqHECzf2bK4l1ft7Q7k1tbwi~7q2nUZtWEntxaCJFfcNMKm4Yy8IHTiHJq3K7DwBGYaCl4ajoics9RhQUbHH0aHmtHGmvdktjiqnRLEZNtIyKHMXbJrGSWZD4hpPWxTqm093MsOUmufyAuJdr2qTkUtoepY-4LCw1cMYWq8wtYJfeQh6OnOyz232TBmQa5RXlbqjLOiLxVM41ljOWmPe5u8Yod7AlOuiDV-0-xCNzTmVqra6NuC7npYGfzsurXQMjcrBmJaKf3FQaVSWw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0_normal.png?Expires=1797748973&Signature=qYyLLmFRFUQ2-l3Ha0r8cWcsLjc9YdUFuJuIL2sJf2Sdwv~aGKMhmZy1fCg7alf7cgalVxlaCY04TI210vaErBT8xo6G8B8zEivrxX~iu6QO6b7Y9PvlLNtXoq30aQzl59gbAqFPIw~SP72qwO-hUtSYw-mT5rNxVJXWir8VpPpCh2lyIuybHyJB-jjiAqP05ny4Puh3WHsSBzOQfTooT9izwN3UgoiX4bDHit5O~BnwGUSdToFUt6rqOh7A~WYaZtgSe7IcRaFk~1R7mGpDhMZ0RwD9oIbGcUIcmsyFF0hv3wqAIV-YqlNc5P4oone5tfLuPULRhQ66dv7zk9mWmQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797748973291,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "insulated armour in muted olive and charcoal with orange-red trim and teal accent lights, tan fur hood lining, dark brown leather straps, frosted worn metal",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3403803402,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/model.glb?Expires=1797748973&Signature=eXGimSlFXkzVA7EPQeQanHbDmm2F7hfwnjQD7Rm~ePczGmhl3WdqcQwn86Qfa2y54gUWjX~An4b6hYGkaesc2BdzXZajPK3e-V~M1qQHcxtXhHikcIqgVIK658yelxagTK-d4wGlRpJz7sphB7qSBxLG~UZALLUhCkOnmHeKdLYmbtiRi62RKaCJHvXNoQ6D-6eLW8ASoYhfZua~wzhuTjtSpSQb0flZhQWtI4sRUW6EqpGshY0LXaHOH~Fkd9Eq8QtIEwFZZymBixyjZT9VPsxfShWGKmUysPtDY5ImzU13mR1j3PKWPbpAFzxcjRu5dZNEWqiCyFNUQxWl5p0U0A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/preview.png?Expires=1797748973&Signature=DfTDSpMLvXx5YAqp6OXGEeiOQKlcFNlTv20hhxqk13hGVf4F9dse62sNX~vKaYMau2Bqwlv8TGaojg9YtCu1dDGvCYx8NtRhtO2-6ti1VDMvQxfpPTqkDFDr5BWi3x3EeGEb51W~44TZf7BeoxE4mpwjJPJCm8qaEKgoXUZVMuazMnCgK810mXHsaA29XfBQLYamy6I-4TdipDnEho20x9Yu7CqXoDLaq0ADO5i5SNNuGl~dxPxY5GsytdVrc5l5rPtUgUcxjxr9A96g-lYh67Bb4pCSYwNZoAXWcDs4dDM8wIUrpvNi~FNchYlTHM6xoSgSBXynVjSD-tdIi0lHcQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0.png?Expires=1797748973&Signature=ei8dSFSsoTOhTKsVleYpacCa0rf1NvskONjTzTmc3LbH2lG2eCEd8-e2WbBLSwi4N0cWWJH4D6TEr7IA0MQXSZu19VMgX7Wnw8co0EgNKpOCYzWCJyXd3Jpyi7kIG6VIaCXawEanzRDqYrcSe4yGUquj0SRHJO4vvy6aokOssyEhgwqiYTTodtASL6tFW4vRQ8uRDDYEWz7hMZOZbOZO1rsA1xsKA0jWMRo0kv3Mz5rRCXLZN9Jqb3GBwBUIA4DAJKF5PYDOAart6ZLZGJ5LPJOYvRa56OUyuUvbArWemPU5QCak7dpKo73YZrkQcAU1QKktVZQvnTkY27l2QcbmxQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0_metallic.png?Expires=1797748973&Signature=ZdwV37QUtKft31hRV-v8CS5Ae9NhC3TBKgj8sdca-TaV3EpKctYeYBCo3hBx~dqIxmMo-BWPz6ijoogr5XdPCm2cvxxJaWsd3Db8LNuySg4US7wbl696eekv9cOuDJKPgeLih-WO9cztUhej1CvYnREcSyxiUAuQ7uAGzTyrG3lCH8xlOZkeXg6WC70zwg4KRkDvN9ylDWSoExj4zyjS~PBNDJvBYWXJ8C5Om15l1TFN1cfeJo7pViJ2oUjJSkdeDzKSGVwh3yxweb~FRuJRxnWiF9yT8qbuNHEnxiVi5jTHEN~IkvYuUIe5WKODz~AUSEsGPNIfppr5ovX1-MWJCw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0_roughness.png?Expires=1797748973&Signature=Tjj5d8wxT5bt4ampiBMLuNOCpByAFu9oxxZvoLKFM6S1j14DImJ4hJ5t2lBNUqVkgq5cbYqHECzf2bK4l1ft7Q7k1tbwi~7q2nUZtWEntxaCJFfcNMKm4Yy8IHTiHJq3K7DwBGYaCl4ajoics9RhQUbHH0aHmtHGmvdktjiqnRLEZNtIyKHMXbJrGSWZD4hpPWxTqm093MsOUmufyAuJdr2qTkUtoepY-4LCw1cMYWq8wtYJfeQh6OnOyz232TBmQa5RXlbqjLOiLxVM41ljOWmPe5u8Yod7AlOuiDV-0-xCNzTmVqra6NuC7npYGfzsurXQMjcrBmJaKf3FQaVSWw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-d198-76ea-9483-31abe9792cbe/output/texture_0_normal.png?Expires=1797748973&Signature=qYyLLmFRFUQ2-l3Ha0r8cWcsLjc9YdUFuJuIL2sJf2Sdwv~aGKMhmZy1fCg7alf7cgalVxlaCY04TI210vaErBT8xo6G8B8zEivrxX~iu6QO6b7Y9PvlLNtXoq30aQzl59gbAqFPIw~SP72qwO-hUtSYw-mT5rNxVJXWir8VpPpCh2lyIuybHyJB-jjiAqP05ny4Puh3WHsSBzOQfTooT9izwN3UgoiX4bDHit5O~BnwGUSdToFUt6rqOh7A~WYaZtgSe7IcRaFk~1R7mGpDhMZ0RwD9oIbGcUIcmsyFF0hv3wqAIV-YqlNc5P4oone5tfLuPULRhQ66dv7zk9mWmQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 20000
+  }
+}

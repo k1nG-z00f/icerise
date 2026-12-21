@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-cc55-743a-8915-83c6ca2eb09d",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 4294774881,
+  "prompt": "high-tech metal supply container, ribbed sides, glowing status panel, carry handles. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "high-tech metal supply container, ribbed sides, glowing status panel, carry handles. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490793331,
+  "progress": 100,
+  "started_at": 1797490793338,
+  "finished_at": 1797490826289,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/model.glb?Expires=1797750026&Signature=bkoJyUIRi6B6SQMbhhxrEb63YQWds-WR4qqAKXzv4ARMc-tJndQqx5WK69epS9QgwMMd5HnffdomRh9JvBpsHRbm27emlD-INkC8Hs~Ga00D5gAMYU0xEM4zGG4M-9YdixorREYXIj~rNBbDUfdJLDKI7J~4urOibzEOt44Vn8oebDRVxEtumT3BnmtYY7FnVOHsWtp1aNUiX64n~FIiw76V2L0JdueJpw9ret92cA0czNmNnst32JdH3eyf~BhHhIRkE-T0KIokxr75XIyUSW8Qe1RtJZQvTu52fMY2gUww67AV7RqeGoY19hwO6sZNREZ57aKLVgVKZmgvRv-hWg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/preview.png?Expires=1797750026&Signature=aUAfma9avYnN8AgtEROFGSqTdq-1-m84nMuJ73L~IY0J6TjrgnOsrRssufKgtcALwhEPqYyw6bKTuUO8vm-~78OEtWznOYUTJPWXFJCxj7gHPGtCToo1g3qqYSs-405wK6snS6Fabf8YbeghE4tziZ0qO6SQxlyUgYYV8mF59yc31dNxu4nTjYQ4hsJRDItYvGClRV7w3-vF4on-8KFgX6QrTkgocDACw-35YerxPKWNSEsYG2jQugocbzeWV242Gf3IMbO8T2iS7Q4UCuDTCYIDiWTXgkegQ~W4Ah4~TdF47K8l~znVAakpvzUTOt0KTjg8kvP88f9vsCvDPs-h~A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0.png?Expires=1797750026&Signature=CaCW6pyZy6v6YqA5tDKIKLgnw7-yb5M-ughkoqCH90JqZ8-6NXgXxNX332HuOZRL93WqsEOPaqJMOLr3r916v9dSQeCZm6QdThuhKQ2hLczzU7xKxrv2wym-WhGakaPDQhgo3gyfuKcDdLnbeDjMbyAy8KetWJlW7F4Nu-C788udddeHQMbb9Ud8i9ZLYUOn5pf~fzJqBqMVvTjaYAPFluWgAjD67zh8GLQAwg6~ssP-oPlu4~1VsnMg2368daSx7sq2uwDAYlZMOCgEH74YShitFcWbkyRXb0eg0x01hbRn2NbBN~U5PdzEB0BFZ4gLgAtVw7F21czV2hj7cnhrgg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0_metallic.png?Expires=1797750026&Signature=gEOAHGgFPXnY5vH6rP0AboC7eYPjyshSlIpuSfG6C2RvL-LaqkXD4GEXo51D2MxoPiySLIt15zWQMs1BbMxKTKnBcRnoCuVVe~43kNY5vQX2epyJFAxbGd-OszAvZtIEJX6D707CvuILqfgzqbVt4T7XyuVWU-hkFz-LgpQWY05iqvjnUmZvCaEsCCgIwIu6HNZKR4nogudEWuWi-1d31R4sRce3VJHAuOp1XvPnfo0S2fsjClHlWJbSzS6cfpJdAjT0MizPGAtv8go61vWaZLD8RInqxZmjusqr~X-R2eVfenLHMwKI6-HfywXbUGNaTy7nMgNtmFsPKugb8mjf6A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0_roughness.png?Expires=1797750026&Signature=icW7y9DiRbsP0Ql-JY8xhVRb0cNMarHqP1dZdkM6q9cVstJmRCO1bM6uPDm6VREhqr7o6Ei-yVwwkuJLfLAxtzwpD3Ss2oZAlEm3BW~7KkeR2ri0SF3fBvN4FzTrSWHNZGVpHFSLhrodMAbcWcLSQgS15qRG~jAm4lcqkkrKV9jNFgOOj4S3nwjp1kf46-arp-2iwS0PMNvZSHM8DYKIfMYb2E7tJEMgANdNslpDXy1Q3IvJHP7eoATz5GNqn3~44NbDCXtAEc61YJYiPfdj7iw7yh2pAPfBuj8NuGo92cn6P3-XRpMmCRI5xOpXtu9zRIVQ5t5aNQI~EB57M0oxMA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0_normal.png?Expires=1797750026&Signature=Y-KxlmJhOJ2io6hpv1RJk3IfO8p6FZiH4F4chjZlyslZQBETCcm-zFhFyvXjZ4FpbVsHqJ48TYt9MBeQ8oZICGQE~aXb9Zpahn6zxoTKNOPj9Ft635eX7-6zKAKB5h4PRtkivzWPbVoTY-aHQLusSR9ajKxWgrC9Qw-4EcIk8TZtJ2JhvmYJpvbdlwLzlLOeOEhgmF2mWV8C8cKVOKiuGa~bNxMOVkAHhVmPkBera0U~tuLWjcGXBNDU6BPkSazSTU83RSwKmuwTO5y~pXdVril8F5oCnc~S~QXf58MmliNSXGclu2fxZeiY0Qnm-I9--sr3asFMMs4-rQO7mi~J1w__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750026289,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-9473-730e-bf65-e4813ad0b52a",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "high-tech metal supply container, ribbed sides, glowing status panel, carry handles. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 4294774881,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/model.glb?Expires=1797750026&Signature=bkoJyUIRi6B6SQMbhhxrEb63YQWds-WR4qqAKXzv4ARMc-tJndQqx5WK69epS9QgwMMd5HnffdomRh9JvBpsHRbm27emlD-INkC8Hs~Ga00D5gAMYU0xEM4zGG4M-9YdixorREYXIj~rNBbDUfdJLDKI7J~4urOibzEOt44Vn8oebDRVxEtumT3BnmtYY7FnVOHsWtp1aNUiX64n~FIiw76V2L0JdueJpw9ret92cA0czNmNnst32JdH3eyf~BhHhIRkE-T0KIokxr75XIyUSW8Qe1RtJZQvTu52fMY2gUww67AV7RqeGoY19hwO6sZNREZ57aKLVgVKZmgvRv-hWg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/preview.png?Expires=1797750026&Signature=aUAfma9avYnN8AgtEROFGSqTdq-1-m84nMuJ73L~IY0J6TjrgnOsrRssufKgtcALwhEPqYyw6bKTuUO8vm-~78OEtWznOYUTJPWXFJCxj7gHPGtCToo1g3qqYSs-405wK6snS6Fabf8YbeghE4tziZ0qO6SQxlyUgYYV8mF59yc31dNxu4nTjYQ4hsJRDItYvGClRV7w3-vF4on-8KFgX6QrTkgocDACw-35YerxPKWNSEsYG2jQugocbzeWV242Gf3IMbO8T2iS7Q4UCuDTCYIDiWTXgkegQ~W4Ah4~TdF47K8l~znVAakpvzUTOt0KTjg8kvP88f9vsCvDPs-h~A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0.png?Expires=1797750026&Signature=CaCW6pyZy6v6YqA5tDKIKLgnw7-yb5M-ughkoqCH90JqZ8-6NXgXxNX332HuOZRL93WqsEOPaqJMOLr3r916v9dSQeCZm6QdThuhKQ2hLczzU7xKxrv2wym-WhGakaPDQhgo3gyfuKcDdLnbeDjMbyAy8KetWJlW7F4Nu-C788udddeHQMbb9Ud8i9ZLYUOn5pf~fzJqBqMVvTjaYAPFluWgAjD67zh8GLQAwg6~ssP-oPlu4~1VsnMg2368daSx7sq2uwDAYlZMOCgEH74YShitFcWbkyRXb0eg0x01hbRn2NbBN~U5PdzEB0BFZ4gLgAtVw7F21czV2hj7cnhrgg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0_metallic.png?Expires=1797750026&Signature=gEOAHGgFPXnY5vH6rP0AboC7eYPjyshSlIpuSfG6C2RvL-LaqkXD4GEXo51D2MxoPiySLIt15zWQMs1BbMxKTKnBcRnoCuVVe~43kNY5vQX2epyJFAxbGd-OszAvZtIEJX6D707CvuILqfgzqbVt4T7XyuVWU-hkFz-LgpQWY05iqvjnUmZvCaEsCCgIwIu6HNZKR4nogudEWuWi-1d31R4sRce3VJHAuOp1XvPnfo0S2fsjClHlWJbSzS6cfpJdAjT0MizPGAtv8go61vWaZLD8RInqxZmjusqr~X-R2eVfenLHMwKI6-HfywXbUGNaTy7nMgNtmFsPKugb8mjf6A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0_roughness.png?Expires=1797750026&Signature=icW7y9DiRbsP0Ql-JY8xhVRb0cNMarHqP1dZdkM6q9cVstJmRCO1bM6uPDm6VREhqr7o6Ei-yVwwkuJLfLAxtzwpD3Ss2oZAlEm3BW~7KkeR2ri0SF3fBvN4FzTrSWHNZGVpHFSLhrodMAbcWcLSQgS15qRG~jAm4lcqkkrKV9jNFgOOj4S3nwjp1kf46-arp-2iwS0PMNvZSHM8DYKIfMYb2E7tJEMgANdNslpDXy1Q3IvJHP7eoATz5GNqn3~44NbDCXtAEc61YJYiPfdj7iw7yh2pAPfBuj8NuGo92cn6P3-XRpMmCRI5xOpXtu9zRIVQ5t5aNQI~EB57M0oxMA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-cc55-743a-8915-83c6ca2eb09d/output/texture_0_normal.png?Expires=1797750026&Signature=Y-KxlmJhOJ2io6hpv1RJk3IfO8p6FZiH4F4chjZlyslZQBETCcm-zFhFyvXjZ4FpbVsHqJ48TYt9MBeQ8oZICGQE~aXb9Zpahn6zxoTKNOPj9Ft635eX7-6zKAKB5h4PRtkivzWPbVoTY-aHQLusSR9ajKxWgrC9Qw-4EcIk8TZtJ2JhvmYJpvbdlwLzlLOeOEhgmF2mWV8C8cKVOKiuGa~bNxMOVkAHhVmPkBera0U~tuLWjcGXBNDU6BPkSazSTU83RSwKmuwTO5y~pXdVril8F5oCnc~S~QXf58MmliNSXGclu2fxZeiY0Qnm-I9--sr3asFMMs4-rQO7mi~J1w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 4000
+  }
+}

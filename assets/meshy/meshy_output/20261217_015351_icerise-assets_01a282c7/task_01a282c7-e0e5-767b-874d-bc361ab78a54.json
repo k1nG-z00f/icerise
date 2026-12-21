@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-e0e5-767b-874d-bc361ab78a54",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2045296525,
+  "prompt": "compact square circuit upgrade module, chunky metal casing with connector pins and small indicator lights, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490470347,
+  "progress": 100,
+  "started_at": 1797490470358,
+  "finished_at": 1797490509596,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-e0e5-767b-874d-bc361ab78a54/output/model.glb?Expires=1797749709&Signature=efr5z6PIJRw5m3~VKNmjvVgHCKvdU3tp6SjmOPTrMXD0hGQbtgACcOxwL7mqvAqJF41U9P4LF0jlYfVA1kfWhA-LOTsbUjvEQfl-T3NjAvrsRxh3JtdfM1mRgBHX2zXH0GDuRNSxoMDLpqbrlOpj8gGlaaN21ZhqccxjShZyRiCWHfZazL1Cz8jOExf6GQ1TYwsEp7vXibHA~F6nS-Hs95oKwrheCvuzzH-fMuU-WYi4b39ju4qYFHyuMPqqsMSCT38i9hUyNXu-MjZZjlSQwuAKR6RDO8-K0tlyzfswDPXZfDqNcQBNRd9y1fMqde4F0YoMOpkf3dHPjsEEAd6uPA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-e0e5-767b-874d-bc361ab78a54/output/preview.png?Expires=1797749709&Signature=PVShAMvAKlXNu7F-WVSAKS7EU56s5Pp~6ZaxBMcqZWqbKt5OckiCR8mPunSWLvX5gOWXhFU3Hq4vEbOcNkHEiKiwSnvQIrPacAzb3Hq28sMk3HA1Zh-4V7w~B3EO1yZl0BjBciEJpxGvYEEmvXE-GBobn6GINnYusoulwvmRjGTepnjj0H2kYhApWEEspWEhFtvjl-HtZ2j1cT2DlavgVcpeMWcBKL1R2rNawRrnCJcs6JRi~nY0JCQC7pByzQFY598Y~f34disBDsv0Jy0quC3IUihU2EX0xm~hCuChh5QFqrcc~~BYCm3KPJHR16Y7VHGyiSjW810uuggD~fKBZA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749709596,
+  "input": {
+    "mode": "preview",
+    "prompt": "compact square circuit upgrade module, chunky metal casing with connector pins and small indicator lights, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2045296525,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-e0e5-767b-874d-bc361ab78a54/output/model.glb?Expires=1797749709&Signature=efr5z6PIJRw5m3~VKNmjvVgHCKvdU3tp6SjmOPTrMXD0hGQbtgACcOxwL7mqvAqJF41U9P4LF0jlYfVA1kfWhA-LOTsbUjvEQfl-T3NjAvrsRxh3JtdfM1mRgBHX2zXH0GDuRNSxoMDLpqbrlOpj8gGlaaN21ZhqccxjShZyRiCWHfZazL1Cz8jOExf6GQ1TYwsEp7vXibHA~F6nS-Hs95oKwrheCvuzzH-fMuU-WYi4b39ju4qYFHyuMPqqsMSCT38i9hUyNXu-MjZZjlSQwuAKR6RDO8-K0tlyzfswDPXZfDqNcQBNRd9y1fMqde4F0YoMOpkf3dHPjsEEAd6uPA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-e0e5-767b-874d-bc361ab78a54/output/preview.png?Expires=1797749709&Signature=PVShAMvAKlXNu7F-WVSAKS7EU56s5Pp~6ZaxBMcqZWqbKt5OckiCR8mPunSWLvX5gOWXhFU3Hq4vEbOcNkHEiKiwSnvQIrPacAzb3Hq28sMk3HA1Zh-4V7w~B3EO1yZl0BjBciEJpxGvYEEmvXE-GBobn6GINnYusoulwvmRjGTepnjj0H2kYhApWEEspWEhFtvjl-HtZ2j1cT2DlavgVcpeMWcBKL1R2rNawRrnCJcs6JRi~nY0JCQC7pByzQFY598Y~f34disBDsv0Jy0quC3IUihU2EX0xm~hCuChh5QFqrcc~~BYCm3KPJHR16Y7VHGyiSjW810uuggD~fKBZA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

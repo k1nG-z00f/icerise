@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-3cf3-7798-86ae-72db617234f5",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3973912799,
+  "prompt": "airdropped armoured cargo drop pod, capsule shape with scorched heat shield, landing struts, hatch with hazard stripes. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490494088,
+  "progress": 100,
+  "started_at": 1797490494099,
+  "finished_at": 1797490534303,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-3cf3-7798-86ae-72db617234f5/output/model.glb?Expires=1797749734&Signature=c3koH-~2tVhgDJXPAWf6XdCH72tHCpXDJmYunuMhFImguCf-A~OIfOZjdSKKaQKf5kq6LyWX3ZL35tI9ajiQ2B3ALTwfwR1ctIoyMFiHl4s952CQrkU0dg-MC5lyY7HRh68~k42yoNa8ZVokHqoY9ykdFHZQsLejlZGkvdl4gwe6IvoEyhctiuE5CM1IiHJRdKfcBeC-bpUmZjRu9lO03-m9hM9mw9zycSWaPqx3M67kESrLllv0jVxuejm-vLxbKtGCsL08FMElgA1HwQIJrwM2DoGpD~GIBf10Wm1gKHFIuZIyIMGXLydEfIUgDQfpec9HK3RM9YjwHSjvJHx9HA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-3cf3-7798-86ae-72db617234f5/output/preview.png?Expires=1797749734&Signature=B3V5lcVtBDwS2LHqzBnYUt13MXMlM0rTWE~1NiQV8CVIR1DC0c8zxuwtji30oCyJQ~jBtfG1SdBhEXNuj3ga2py3d03SiK7eta87fOr2E9cuCT5qF85z70JQZ2zC3wlOnU30YFg6y1r8QoguMbJJCqoqty42LGRGZZaC3iTRWhNPSwczLrDqnlrjidBca1YOzK3iQz6i1xM9eSpfyaNVw~AVCI3zLuY4VzrcKydwFM5dQJxvm5Cbb1DB~2NTtny6Oa4Ygmj8ku7fD0vO-UCHK5dHDrD3nYf1TaN-xp630bmw579QYgIfMGf2~m5E5pIsq~Bgo7kuqRSn3dlLqQmykw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749734303,
+  "input": {
+    "mode": "preview",
+    "prompt": "airdropped armoured cargo drop pod, capsule shape with scorched heat shield, landing struts, hatch with hazard stripes. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 6000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 3973912799,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-3cf3-7798-86ae-72db617234f5/output/model.glb?Expires=1797749734&Signature=c3koH-~2tVhgDJXPAWf6XdCH72tHCpXDJmYunuMhFImguCf-A~OIfOZjdSKKaQKf5kq6LyWX3ZL35tI9ajiQ2B3ALTwfwR1ctIoyMFiHl4s952CQrkU0dg-MC5lyY7HRh68~k42yoNa8ZVokHqoY9ykdFHZQsLejlZGkvdl4gwe6IvoEyhctiuE5CM1IiHJRdKfcBeC-bpUmZjRu9lO03-m9hM9mw9zycSWaPqx3M67kESrLllv0jVxuejm-vLxbKtGCsL08FMElgA1HwQIJrwM2DoGpD~GIBf10Wm1gKHFIuZIyIMGXLydEfIUgDQfpec9HK3RM9YjwHSjvJHx9HA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-3cf3-7798-86ae-72db617234f5/output/preview.png?Expires=1797749734&Signature=B3V5lcVtBDwS2LHqzBnYUt13MXMlM0rTWE~1NiQV8CVIR1DC0c8zxuwtji30oCyJQ~jBtfG1SdBhEXNuj3ga2py3d03SiK7eta87fOr2E9cuCT5qF85z70JQZ2zC3wlOnU30YFg6y1r8QoguMbJJCqoqty42LGRGZZaC3iTRWhNPSwczLrDqnlrjidBca1YOzK3iQz6i1xM9eSpfyaNVw~AVCI3zLuY4VzrcKydwFM5dQJxvm5Cbb1DB~2NTtny6Oa4Ygmj8ku7fD0vO-UCHK5dHDrD3nYf1TaN-xp630bmw579QYgIfMGf2~m5E5pIsq~Bgo7kuqRSn3dlLqQmykw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 6000
+  }
+}

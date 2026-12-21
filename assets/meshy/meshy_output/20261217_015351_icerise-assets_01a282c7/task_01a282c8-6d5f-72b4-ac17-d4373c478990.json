@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-6d5f-72b4-ac17-d4373c478990",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3592991795,
+  "prompt": "deployable healing beacon, slim metal pole on a weighted base with a glowing green medical light ring at the top. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490506165,
+  "progress": 100,
+  "started_at": 1797490506174,
+  "finished_at": 1797490536989,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-6d5f-72b4-ac17-d4373c478990/output/model.glb?Expires=1797749736&Signature=dzY4mAN4GXx51IPwlv1EK2Z-ut1v7HM6o~8rdhOs7VbKpFKDgEKPBLxLP1qeJ~710oL2txERCrmaW~azuI4LHS7F55wUeHamf32zFbXsAyodNJ6ml5s1pAxzfIpJkHFwRwPpNg~rEzNKXqVi940eV8O5FmJgjVdioD5GZLG7wkCt6rGvn11wStmG1mOplpNEKn8ryT-gBtmztb8pSEKU~0s5dO9Nys7Pp7jOAodqF9rJmaZOvRhOrozQwC3P9t8HzHEJN3~UDL5lcM49m4eFl1fszJdGqtpqINIylFOgAcYz2kKCYotzh9gjHPLqRJLgp1LuoR7ENKDo1kl6j3g-Lg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-6d5f-72b4-ac17-d4373c478990/output/preview.png?Expires=1797749736&Signature=haH~ivNinya5VBmqjvHSe~zD29h9MhDajjbVjgbd7BffA7LFuJbvBu7xT1Wikd2Jjk5XzQb0bWk4xaGmjzfsA10zagJCjkm~tlUxRIlHrAuIPquQcZvjryNTp8-x0j5NxUPsoQLrNOM~msYEOjuZIbZd47ogkCZjJjm6S6JGbPYy6hfu~2yGNDlYlINjhIfBTUv-P0RQskja3lFreSym~Fuu4QfKvwAMsl1OzYk8CbNwZjiEbY7Et1eijzTRur7NspqnZv3Y1lrzDhkILa1LHrm-1zAPd4EmI4z-YGj4silmSzBo7wZV2Z9kjpTotNnVau0B2RR8GF-Qqewn-4RLXA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749736989,
+  "input": {
+    "mode": "preview",
+    "prompt": "deployable healing beacon, slim metal pole on a weighted base with a glowing green medical light ring at the top. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 3592991795,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-6d5f-72b4-ac17-d4373c478990/output/model.glb?Expires=1797749736&Signature=dzY4mAN4GXx51IPwlv1EK2Z-ut1v7HM6o~8rdhOs7VbKpFKDgEKPBLxLP1qeJ~710oL2txERCrmaW~azuI4LHS7F55wUeHamf32zFbXsAyodNJ6ml5s1pAxzfIpJkHFwRwPpNg~rEzNKXqVi940eV8O5FmJgjVdioD5GZLG7wkCt6rGvn11wStmG1mOplpNEKn8ryT-gBtmztb8pSEKU~0s5dO9Nys7Pp7jOAodqF9rJmaZOvRhOrozQwC3P9t8HzHEJN3~UDL5lcM49m4eFl1fszJdGqtpqINIylFOgAcYz2kKCYotzh9gjHPLqRJLgp1LuoR7ENKDo1kl6j3g-Lg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-6d5f-72b4-ac17-d4373c478990/output/preview.png?Expires=1797749736&Signature=haH~ivNinya5VBmqjvHSe~zD29h9MhDajjbVjgbd7BffA7LFuJbvBu7xT1Wikd2Jjk5XzQb0bWk4xaGmjzfsA10zagJCjkm~tlUxRIlHrAuIPquQcZvjryNTp8-x0j5NxUPsoQLrNOM~msYEOjuZIbZd47ogkCZjJjm6S6JGbPYy6hfu~2yGNDlYlINjhIfBTUv-P0RQskja3lFreSym~Fuu4QfKvwAMsl1OzYk8CbNwZjiEbY7Et1eijzTRur7NspqnZv3Y1lrzDhkILa1LHrm-1zAPd4EmI4z-YGj4silmSzBo7wZV2Z9kjpTotNnVau0B2RR8GF-Qqewn-4RLXA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

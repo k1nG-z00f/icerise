@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-7bcc-742c-b026-01513eae8164",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1346438914,
+  "prompt": "large ice wolf, pale grey-white shaggy fur with dark blue-grey guard hair along the spine, frost crystals on the shoulders, glowing pale blue eyes, standing on all fours, side view neutral stance. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "large ice wolf, pale grey-white shaggy fur with dark blue-grey guard hair along the spine, frost crystals on the shoulders, glowing pale blue eyes, standing on all fours, side view neutral stance. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490705376,
+  "progress": 100,
+  "started_at": 1797490705382,
+  "finished_at": 1797490731564,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/model.glb?Expires=1797749931&Signature=JbHxWiXCkgD-f57s6HWS40Sn0SerDj1Jy3PxJ~9-JC--6160BRslXkKXg8mcEGNuqRuj1fFm7qgL1sWuxqwt1j82B8NrN~hpg18lDfPDNeVAITmanldbxcTCjAMfZnG35~YOAMVwqgwWDS8Zrjot8-pV4Ik1z8bdl3ccoKFJmvlSFQ6HD-goRaocHmQ87LKwDiRLeZtfdjXWOQpIR~Xg3N-bpg9Jci1yhgzrrTB1W~gM6NaabBXrHPC3xfzYLU1APVIfZHSpo2oIAQ1IPmRnlVgxh43q8nZNjJZrfRQ4TkTHhxL1YoGLUFN3DmGZHztyZyZWlt8YVeGQ9a~ZXg9KAQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/preview.png?Expires=1797749931&Signature=AGSq8G-N39mXVlMVEnOYbFnB-JXWF546yKuIm4j6~cZzIGwXh6qRLhk-QDOBbwCroXXKQJJLiQ9chE4jw-xB5JScuvKMnjXXERSBV551FsYQ4ycnf6JdMOsdqM6EQLtirmdDYSpOdPqvSCX-U~~8a4mXh4yiKcFCBH3ZJCqOAXuI~~XycjYbE28L-HlgSCB0KpVv64NfDv~4ebXTRGiR5LD-c6xyYyBf1iLMwQellLgrRQBZdfgWO8G2tmXXxaa3L-dzz-gHjtE~TWhPU27i9JlE8VfTtGoeJ3lgBiGq07QGMXmqAZrZ2me1rZpWTPm8gZYER1-GcduynZ2pfzc7rw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0.png?Expires=1797749931&Signature=nxFvYWMjTTKaFS5dxwZ6noR~KxX0J9P8q-SAVLy-w03myzIZGNZiDDZ7uMUZrXMJCgh6Ui1y21lFgNqvkzovrvz~lkOQaLiO-jS8fCPAaLRJM8JtDVTRjhD8DJ8s5Ab597FWb-pOk3B~EVTaPHjFE8R9T~ggDzJHV8adeOYPfKZC-HhWxuilumEx-jB-BkIZtZLECzYlnpkm2m-ZIJNUdyKtiKCaRaT8NNg~1gHITYyUJU9FF7-irhhIJ97fMb-ZH~m-Mt0z5UnRun3OtNMTtsyytnyn5VBPyuEMTtjW1cmmvotQx4CBy8sYhl1NPQ-386gl3TTcsz749rMesoN0dg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0_metallic.png?Expires=1797749931&Signature=c0~7ktP~N3zm83tisODdarPOPPxJKUK-KXJFZkgPo0GBbmJb8oShN1qTyp7YaAv1uOu-czqubgocDd6dhRbjSx31y3V2LDpvTPKyEr4f2LbsUxvpCfC-fpAZCaXbUc9FwvkCACIuKhNCKTcfe1ziw3jTegRUG6nAT0Ki0pCsUsjqGgy-f4mLf~tIR~RUA9uZODr8utcn5WfncDbmG1LCZooUu~xVvtPZisIE7TLw-nMhEyiEo33sldj5P3nCyok3IsvmEwqK4KMJr2Max6-9bw-dxFMlDzfbZMr4n0Nx~Sn1lXoyk2JVUHDnr9QcfYbt10Xw1NSOdNcBCJCMuuGsag__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0_roughness.png?Expires=1797749931&Signature=RQ58nm5ieaCXmVspinXXJDWUOaRWeXeBLpSkJzKV49D1eovjt3b5W~mofIxx1Z50gjkp~8jBZo6JZe9q53FpiQ2F3xG4ugkzCdb8x6Aod5bxSnPbTjM7flaZaKcmD25OHgkqino385BJLsj6aud4Y6qVlISM312eJu490z2h3xDYmYIRN-YQkuQ4wbsPVvv7tQno2LxckARROx~-FHqZmVN6IQwwbuh7EkmHbzUlYb0H9zZJrMtQNwxuZ8IDrIK3-7Gm5QqmxvfgKds2nyqtxmHNedFBvEP7RS~aErVDy9eZUevuKKqAobw2HTmhh2ahIDfSLFIdIyoExAgztzFzpA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0_normal.png?Expires=1797749931&Signature=m0VAnjRGn4KdH6~Bb5aCrMtMkuGgaAnOEqC4rYj6a3N62RiAMaKsMthki5JJ1KpRxZqdPHWmUAEh~H-2OeYYLdv~UgIDIPnnrgSZRrveqwZJwMXkhCGlA~zwM9~MFlhSktbiTrJCyfGO~F7amRZjgTdfeDwB11eRqWMJJmlsFOuog7uQsnfrcJ2YLewsG6CtdDrijuNbzs78q-uX~7vBrYh7OlnP31DjhG3VWqA~RvW2bqg02lfcp4YPGrjjs5Q01QbY8wNDDUM99B9EjElhM4iK5fo5TUVujpber1~yFo5-VAQrHsBjKxS53ownCWy283DJzD4zXCMShh0iKwB4Vg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749931564,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-7229-77f9-b825-c7005a49c335",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "large ice wolf, pale grey-white shaggy fur with dark blue-grey guard hair along the spine, frost crystals on the shoulders, glowing pale blue eyes, standing on all fours, side view neutral stance. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 1346438914,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/model.glb?Expires=1797749931&Signature=JbHxWiXCkgD-f57s6HWS40Sn0SerDj1Jy3PxJ~9-JC--6160BRslXkKXg8mcEGNuqRuj1fFm7qgL1sWuxqwt1j82B8NrN~hpg18lDfPDNeVAITmanldbxcTCjAMfZnG35~YOAMVwqgwWDS8Zrjot8-pV4Ik1z8bdl3ccoKFJmvlSFQ6HD-goRaocHmQ87LKwDiRLeZtfdjXWOQpIR~Xg3N-bpg9Jci1yhgzrrTB1W~gM6NaabBXrHPC3xfzYLU1APVIfZHSpo2oIAQ1IPmRnlVgxh43q8nZNjJZrfRQ4TkTHhxL1YoGLUFN3DmGZHztyZyZWlt8YVeGQ9a~ZXg9KAQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/preview.png?Expires=1797749931&Signature=AGSq8G-N39mXVlMVEnOYbFnB-JXWF546yKuIm4j6~cZzIGwXh6qRLhk-QDOBbwCroXXKQJJLiQ9chE4jw-xB5JScuvKMnjXXERSBV551FsYQ4ycnf6JdMOsdqM6EQLtirmdDYSpOdPqvSCX-U~~8a4mXh4yiKcFCBH3ZJCqOAXuI~~XycjYbE28L-HlgSCB0KpVv64NfDv~4ebXTRGiR5LD-c6xyYyBf1iLMwQellLgrRQBZdfgWO8G2tmXXxaa3L-dzz-gHjtE~TWhPU27i9JlE8VfTtGoeJ3lgBiGq07QGMXmqAZrZ2me1rZpWTPm8gZYER1-GcduynZ2pfzc7rw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0.png?Expires=1797749931&Signature=nxFvYWMjTTKaFS5dxwZ6noR~KxX0J9P8q-SAVLy-w03myzIZGNZiDDZ7uMUZrXMJCgh6Ui1y21lFgNqvkzovrvz~lkOQaLiO-jS8fCPAaLRJM8JtDVTRjhD8DJ8s5Ab597FWb-pOk3B~EVTaPHjFE8R9T~ggDzJHV8adeOYPfKZC-HhWxuilumEx-jB-BkIZtZLECzYlnpkm2m-ZIJNUdyKtiKCaRaT8NNg~1gHITYyUJU9FF7-irhhIJ97fMb-ZH~m-Mt0z5UnRun3OtNMTtsyytnyn5VBPyuEMTtjW1cmmvotQx4CBy8sYhl1NPQ-386gl3TTcsz749rMesoN0dg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0_metallic.png?Expires=1797749931&Signature=c0~7ktP~N3zm83tisODdarPOPPxJKUK-KXJFZkgPo0GBbmJb8oShN1qTyp7YaAv1uOu-czqubgocDd6dhRbjSx31y3V2LDpvTPKyEr4f2LbsUxvpCfC-fpAZCaXbUc9FwvkCACIuKhNCKTcfe1ziw3jTegRUG6nAT0Ki0pCsUsjqGgy-f4mLf~tIR~RUA9uZODr8utcn5WfncDbmG1LCZooUu~xVvtPZisIE7TLw-nMhEyiEo33sldj5P3nCyok3IsvmEwqK4KMJr2Max6-9bw-dxFMlDzfbZMr4n0Nx~Sn1lXoyk2JVUHDnr9QcfYbt10Xw1NSOdNcBCJCMuuGsag__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0_roughness.png?Expires=1797749931&Signature=RQ58nm5ieaCXmVspinXXJDWUOaRWeXeBLpSkJzKV49D1eovjt3b5W~mofIxx1Z50gjkp~8jBZo6JZe9q53FpiQ2F3xG4ugkzCdb8x6Aod5bxSnPbTjM7flaZaKcmD25OHgkqino385BJLsj6aud4Y6qVlISM312eJu490z2h3xDYmYIRN-YQkuQ4wbsPVvv7tQno2LxckARROx~-FHqZmVN6IQwwbuh7EkmHbzUlYb0H9zZJrMtQNwxuZ8IDrIK3-7Gm5QqmxvfgKds2nyqtxmHNedFBvEP7RS~aErVDy9eZUevuKKqAobw2HTmhh2ahIDfSLFIdIyoExAgztzFzpA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-7bcc-742c-b026-01513eae8164/output/texture_0_normal.png?Expires=1797749931&Signature=m0VAnjRGn4KdH6~Bb5aCrMtMkuGgaAnOEqC4rYj6a3N62RiAMaKsMthki5JJ1KpRxZqdPHWmUAEh~H-2OeYYLdv~UgIDIPnnrgSZRrveqwZJwMXkhCGlA~zwM9~MFlhSktbiTrJCyfGO~F7amRZjgTdfeDwB11eRqWMJJmlsFOuog7uQsnfrcJ2YLewsG6CtdDrijuNbzs78q-uX~7vBrYh7OlnP31DjhG3VWqA~RvW2bqg02lfcp4YPGrjjs5Q01QbY8wNDDUM99B9EjElhM4iK5fo5TUVujpber1~yFo5-VAQrHsBjKxS53ownCWy283DJzD4zXCMShh0iKwB4Vg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 10000
+  }
+}

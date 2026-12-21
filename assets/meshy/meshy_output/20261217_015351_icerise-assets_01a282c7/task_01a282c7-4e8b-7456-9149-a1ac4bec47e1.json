@@ -1,0 +1,45 @@
+{
+  "id": "01a282c7-4e8b-7456-9149-a1ac4bec47e1",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1853740383,
+  "prompt": "hulking armoured reactor guardian, heavy riveted industrial exosuit with glowing orange heat vents on shoulders and chest, faceless round helmet, massive gauntlets, full body, A-pose. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490432495,
+  "progress": 100,
+  "started_at": 1797490432507,
+  "finished_at": 1797490492394,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-4e8b-7456-9149-a1ac4bec47e1/output/model.glb?Expires=1797749692&Signature=Fb68TTpFtJWaeV5idMAMneA~cQCiLx2RXuNeEsJXo8scMXrWCHgSZ539LWsz76jTjZ~QdbTX1~aTJo1zGDnRPqKlQXCRvjwUnl8YjyMDiWvdqLy5I4TLwCytUN~-knQi8EAytMoA6jfUiNODL-lA2KQ6slqWB2JtQcrkfHmOjBbxu2V3NDo-HKtsJ3SmmWyxqXe4aZltcXqCLINDcxWqx3pkN6YDNQfsgaKDd2idqoCkczXJiGO-L4dUAjJGGJGzC52nPtVZft-Lh9cfPMbppnOngjiiWyxKZHyMn3Px3WqhbrEoTxtbtxkgm6UZqa1uYQKhVvnZ3t~4peW9VGUp0Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-4e8b-7456-9149-a1ac4bec47e1/output/preview.png?Expires=1797749692&Signature=qdPMdDosuKqzAB4TOx8zYBXJlHomHIisoaLZV0tTgJmvV9q2eQbDigpYWuC-7bO3zzux58WsRkS0XjxsPjvbxMqOj9AE3mk6p~OfDJuw4kT1-0khbTVptuBBaNhahfYOrQZnG-G0NWytbXJc22HqjrLvmM7hrZ4JghltqvX7x9VqYaSZHp3fWA9cIWjoewbeiPS~26kH~v24WzuQk0IS9Nk9zfsM2Peq176p1VpfnYgX4tZ4pA85jm1zA2cVW723TOVOvObkUqdXDmcqlc-Pguy0lVwT4uBBLoIF9h28L6G86DE36g1YjP-QiQ71sgNTkofQmSJ6rQf32VqAuG9NOw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749692394,
+  "input": {
+    "mode": "preview",
+    "pose_mode": "a-pose",
+    "prompt": "hulking armoured reactor guardian, heavy riveted industrial exosuit with glowing orange heat vents on shoulders and chest, faceless round helmet, massive gauntlets, full body, A-pose. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 20000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1853740383,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-4e8b-7456-9149-a1ac4bec47e1/output/model.glb?Expires=1797749692&Signature=Fb68TTpFtJWaeV5idMAMneA~cQCiLx2RXuNeEsJXo8scMXrWCHgSZ539LWsz76jTjZ~QdbTX1~aTJo1zGDnRPqKlQXCRvjwUnl8YjyMDiWvdqLy5I4TLwCytUN~-knQi8EAytMoA6jfUiNODL-lA2KQ6slqWB2JtQcrkfHmOjBbxu2V3NDo-HKtsJ3SmmWyxqXe4aZltcXqCLINDcxWqx3pkN6YDNQfsgaKDd2idqoCkczXJiGO-L4dUAjJGGJGzC52nPtVZft-Lh9cfPMbppnOngjiiWyxKZHyMn3Px3WqhbrEoTxtbtxkgm6UZqa1uYQKhVvnZ3t~4peW9VGUp0Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-4e8b-7456-9149-a1ac4bec47e1/output/preview.png?Expires=1797749692&Signature=qdPMdDosuKqzAB4TOx8zYBXJlHomHIisoaLZV0tTgJmvV9q2eQbDigpYWuC-7bO3zzux58WsRkS0XjxsPjvbxMqOj9AE3mk6p~OfDJuw4kT1-0khbTVptuBBaNhahfYOrQZnG-G0NWytbXJc22HqjrLvmM7hrZ4JghltqvX7x9VqYaSZHp3fWA9cIWjoewbeiPS~26kH~v24WzuQk0IS9Nk9zfsM2Peq176p1VpfnYgX4tZ4pA85jm1zA2cVW723TOVOvObkUqdXDmcqlc-Pguy0lVwT4uBBLoIF9h28L6G86DE36g1YjP-QiQ71sgNTkofQmSJ6rQf32VqAuG9NOw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 20000
+  }
+}

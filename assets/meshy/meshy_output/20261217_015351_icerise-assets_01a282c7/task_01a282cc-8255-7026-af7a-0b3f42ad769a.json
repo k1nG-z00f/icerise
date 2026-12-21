@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-8255-7026-af7a-0b3f42ad769a",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3136246478,
+  "prompt": "sturdy wooden supply crate reinforced with metal corners and straps, frost on the edges. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "sturdy wooden supply crate reinforced with metal corners and straps, frost on the edges. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490776130,
+  "progress": 100,
+  "started_at": 1797490776140,
+  "finished_at": 1797490807466,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/model.glb?Expires=1797750007&Signature=NOQNrXeAaWnYvAuucyF8SYjf23Tx2Q0WWKykDjxcB4CvbIeFIrAX-UHOIn~N~6SU5hhy422UpZNC7BNWRc76ME0oI5W8z1zYDFOI8WTOoUdG71~595xkxcB0JNaJOg1T~N9wfU1on1HVfefOS1jm2LEw9QWGhIjqHPQLhOXFRmlRKuI0YtXYDQaoyCyos8AXQzjXc9D6nWr7vArphqNH4hG17kvca-wbi~SpuAw3Hx5IKZ3QXpQ8DiuR07RFhXvEYf7QQxrXgOJ89lQ1AoyZw5hZldDENLlWSTxN3MFUawKanYtEW~sqJO59eji9Z4tWPeBgrZtyu5KEo8eDFsILew__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/preview.png?Expires=1797750007&Signature=aXhIUnT07oO7I3tvdBEndy1e8vE~NDUFXVVqxdBrojw-GMB~hfCxDh-q7eZhpfSCrAgexypERpqLXY0jj5JmTfJIsr3qymRe7RLnNxrfK2lh9zieQ2OC26ZfahHujNAWeD1GouM1QhH4fBep~3hyEKy~S9CzuMQJyFUqL5vvdJoLLGl-TWUsV1VCAxIUr7nfnkZOMvWCcItT3mAqrSta0siykBvzw63BPUD2PHR0zJYJ2fUNnAGSiyl2NqRynKb7b2ck7lYThxwvqTsuf7DiC6MmaTNI56EqWLhRxj~Dp~VaAXLkbgLSLydJOdPdHC669fFfRs8YJJhZzboUlgdI-w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0.png?Expires=1797750007&Signature=bo0qENjvJHnqQhzm-gH1pyCj6rlETGk6Trm~3QgJ20C6eu~bkJbpnHO3CE048n9ETqpKP3Z2dfr0e88X7IdJhusp30busXtDL2yGfw30v9QE49r7fdHiIlEFk1cSVF~xHKc7o93u3ZYpW3d4uVotRp5rK5KJbyzrwGAfF-SAEy2qekncearCrX~sctPHGLmXAGfksJNHoPDUlHmA1-XprBja0-uCCyjCK2o6cNGLbu8PRIgr~BSAqiiISDwplQqzMn~AC5uRmQKzvLF6K8-0rGVX0~TJJG6kXRTaAWhtySThtx6zI0~Xsb~H39BAOC1UKBwHXF8TFs6Xr~3GJsEwgg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0_metallic.png?Expires=1797750007&Signature=CBravA3I-d7JcEjz4qMIEOoWEELPvqjxALdW3YWk-rvLV~y07zY97fv4ewbg1NZlUDPybcmqqe1~vVS0hlSOCSnwdZ08XWiE~QRYd~et63P1e17mvEYy6B9Fmu72IX4swFxIe2Rv3hj3aOSHEknRXwyveLAJJ~3cBne44hTq8RSeVmlvJshbyooewk9WtO7rvBYwGTEOeuVUbFz-0pxDGG8FbCk2iniZ-r28wZgUTHcYAT9duQDbqWfsDMZ9SaGOO-QjGfvLL6OGElN6HB1szXX-9ycssFctm8eJ4TuximDCPXA577D9WPxiaPhYew5hyDsgZFzc44p1jgUjdDJjIQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0_roughness.png?Expires=1797750007&Signature=X99JZbe3H8a5TIG~qVZPRcCQHLVYYuPuPJ8pbWPd62wyJExu8EZku9WVlm2crNshQg8PLPpSLec1AFKatnL3ICflOzEVJ4xKiJxXb1NVQx7JAgvtYNqapcGQdoTfLVCVTLRSZMFDKjnFnqtZsl8LzUbEkbKIftRDHV7U3ZQ~Kuh9hwv2beI6wlGWCFWp1r5PrMbA1Zk6DCVSmBbfCU8vEYxIosTF8Sl3pzNRovqpT3eph6I1wwam6Xisb7SXBIZgatZIsqNueY-QfRD51aF4SBBmimQgrY3HsHqd1frepdhgfMvY3vuTZ5c41AvNZ433-g1toUS8beDL9AVND~OoOw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0_normal.png?Expires=1797750007&Signature=BxZJMX7NYRdlZL75DZMZc5Hcop2SbHsBzRlEueHXUqjUydx9ZDjPT630cuvD4wqjklIZT0gp56F2BOzysB3wJCJT7juzj9qOK~HQymEqstzmYlILnfYSFOHEvp2HRZrm3fcuyESnv0CEGPqt1RM3QCyq-m1Wr-5SNGaFpPm2mAHPSt0RXZUTfTt3yWqUrfDXJ1iaZV3WpgOwyEIkky1NoVIxSzzTJjjIm3E67nhfpxILpSZHSTuv9DLCghPXj1LvYUYeFvdeXiFhRfPeRze83C6dmG-RAc7Mx-TmJKexjR38x9NQ2seBVXA3wd2y~2ETwG2rT4LoIrjaU6umUMiu0Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750007466,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-510c-756f-8259-e871bdb94802",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "sturdy wooden supply crate reinforced with metal corners and straps, frost on the edges. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3136246478,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/model.glb?Expires=1797750007&Signature=NOQNrXeAaWnYvAuucyF8SYjf23Tx2Q0WWKykDjxcB4CvbIeFIrAX-UHOIn~N~6SU5hhy422UpZNC7BNWRc76ME0oI5W8z1zYDFOI8WTOoUdG71~595xkxcB0JNaJOg1T~N9wfU1on1HVfefOS1jm2LEw9QWGhIjqHPQLhOXFRmlRKuI0YtXYDQaoyCyos8AXQzjXc9D6nWr7vArphqNH4hG17kvca-wbi~SpuAw3Hx5IKZ3QXpQ8DiuR07RFhXvEYf7QQxrXgOJ89lQ1AoyZw5hZldDENLlWSTxN3MFUawKanYtEW~sqJO59eji9Z4tWPeBgrZtyu5KEo8eDFsILew__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/preview.png?Expires=1797750007&Signature=aXhIUnT07oO7I3tvdBEndy1e8vE~NDUFXVVqxdBrojw-GMB~hfCxDh-q7eZhpfSCrAgexypERpqLXY0jj5JmTfJIsr3qymRe7RLnNxrfK2lh9zieQ2OC26ZfahHujNAWeD1GouM1QhH4fBep~3hyEKy~S9CzuMQJyFUqL5vvdJoLLGl-TWUsV1VCAxIUr7nfnkZOMvWCcItT3mAqrSta0siykBvzw63BPUD2PHR0zJYJ2fUNnAGSiyl2NqRynKb7b2ck7lYThxwvqTsuf7DiC6MmaTNI56EqWLhRxj~Dp~VaAXLkbgLSLydJOdPdHC669fFfRs8YJJhZzboUlgdI-w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0.png?Expires=1797750007&Signature=bo0qENjvJHnqQhzm-gH1pyCj6rlETGk6Trm~3QgJ20C6eu~bkJbpnHO3CE048n9ETqpKP3Z2dfr0e88X7IdJhusp30busXtDL2yGfw30v9QE49r7fdHiIlEFk1cSVF~xHKc7o93u3ZYpW3d4uVotRp5rK5KJbyzrwGAfF-SAEy2qekncearCrX~sctPHGLmXAGfksJNHoPDUlHmA1-XprBja0-uCCyjCK2o6cNGLbu8PRIgr~BSAqiiISDwplQqzMn~AC5uRmQKzvLF6K8-0rGVX0~TJJG6kXRTaAWhtySThtx6zI0~Xsb~H39BAOC1UKBwHXF8TFs6Xr~3GJsEwgg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0_metallic.png?Expires=1797750007&Signature=CBravA3I-d7JcEjz4qMIEOoWEELPvqjxALdW3YWk-rvLV~y07zY97fv4ewbg1NZlUDPybcmqqe1~vVS0hlSOCSnwdZ08XWiE~QRYd~et63P1e17mvEYy6B9Fmu72IX4swFxIe2Rv3hj3aOSHEknRXwyveLAJJ~3cBne44hTq8RSeVmlvJshbyooewk9WtO7rvBYwGTEOeuVUbFz-0pxDGG8FbCk2iniZ-r28wZgUTHcYAT9duQDbqWfsDMZ9SaGOO-QjGfvLL6OGElN6HB1szXX-9ycssFctm8eJ4TuximDCPXA577D9WPxiaPhYew5hyDsgZFzc44p1jgUjdDJjIQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0_roughness.png?Expires=1797750007&Signature=X99JZbe3H8a5TIG~qVZPRcCQHLVYYuPuPJ8pbWPd62wyJExu8EZku9WVlm2crNshQg8PLPpSLec1AFKatnL3ICflOzEVJ4xKiJxXb1NVQx7JAgvtYNqapcGQdoTfLVCVTLRSZMFDKjnFnqtZsl8LzUbEkbKIftRDHV7U3ZQ~Kuh9hwv2beI6wlGWCFWp1r5PrMbA1Zk6DCVSmBbfCU8vEYxIosTF8Sl3pzNRovqpT3eph6I1wwam6Xisb7SXBIZgatZIsqNueY-QfRD51aF4SBBmimQgrY3HsHqd1frepdhgfMvY3vuTZ5c41AvNZ433-g1toUS8beDL9AVND~OoOw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-8255-7026-af7a-0b3f42ad769a/output/texture_0_normal.png?Expires=1797750007&Signature=BxZJMX7NYRdlZL75DZMZc5Hcop2SbHsBzRlEueHXUqjUydx9ZDjPT630cuvD4wqjklIZT0gp56F2BOzysB3wJCJT7juzj9qOK~HQymEqstzmYlILnfYSFOHEvp2HRZrm3fcuyESnv0CEGPqt1RM3QCyq-m1Wr-5SNGaFpPm2mAHPSt0RXZUTfTt3yWqUrfDXJ1iaZV3WpgOwyEIkky1NoVIxSzzTJjjIm3E67nhfpxILpSZHSTuv9DLCghPXj1LvYUYeFvdeXiFhRfPeRze83C6dmG-RAc7Mx-TmJKexjR38x9NQ2seBVXA3wd2y~2ETwG2rT4LoIrjaU6umUMiu0Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 2000
+  }
+}

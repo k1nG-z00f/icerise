@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-89f6-70b6-bada-66407e67cf06",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1601347782,
+  "prompt": "giant serpentine frost wyrm boss, long segmented body covered in jagged blue ice plates, horned armoured head with glowing cyan eyes and open jaws, coiled pose. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "giant serpentine frost wyrm boss, long segmented body covered in jagged blue ice plates, horned armoured head with glowing cyan eyes and open jaws, coiled pose. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490709283,
+  "progress": 100,
+  "started_at": 1797490709292,
+  "finished_at": 1797490741952,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/model.glb?Expires=1797749941&Signature=GFrYA9o7DEKy8PTxGc8vHA5pH3mtgAQwDaP4L-4LhpSx4xkkN45ixI1s-zAgkaKC6thP8RB4D8vzy1dOrLotsyP4r9mXfQWWH5XEATqUoDO7SNu4zAoskkD6Tt3r0waGQ7yiI4oZ7YN10Ph-SNyytlGNKwWUdcGUUKfruWiL5bH6TmjnrJB8YlwdVgVDhxj8P6uqsqSap24rY-JaTCOYsrHjJ-piwtmD1U4BRtoD-FJV2~yaFDKTXzLUXbRt5jpw2BL~Wf~C8On9fTkDwOfb1PVbHzCIyrKIvL9CcGAxHuori1TIg6D-vdZQJIMCr2j57QtDtWV0OeH7hAwqqRw7IA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/preview.png?Expires=1797749941&Signature=YVun7f3zz~qaCAbsZsmBRbR-t9wg0ljpcHQLQQv0osb21771H40opn-Kty-YIXECxl7X~XBwqE7mJ4c4oJEgcBobBlJgKSLosqaGt5OuNw7g-wKoAW4v3VDmOoZFbDa1HVTtT5Hm6EFUuQh57-G-K2R53lUxEGX8Ev-AQtQMVC9BJ4PHL-37VZ~DlCaJO7rY1cBG~hQ0KX25~VSAtmEkf-2c5YzfC1Nk3k4fURHrR-s8A7yHBJeLOQi2a5NRK4rZRs3Dgc6XjzVExHx1mJfcO0V-rl0U0ZSkUkeB5hBc9kRSZqZ8LNXC7uekH2AEOfH6xyfGrQzJw~nUCWyiIu117Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0.png?Expires=1797749941&Signature=QktdY0bySkHDQJHb0hdda9IlMYAhfONZirKAyXgznzpIHuQ4pU5VxeZYzqsmSocqfx6WbWyWX4bi23SCp0C2tnfF8qvK5HdSDHWsXQXknfiBXJ8AgECoKv3G4hVZyQQpT5ZwQvt8XJkL9NB6qKbj84KXp2qCvFjeb9eT4BcKQgMZ3Pfuiy3-90Okin8nb4Z-brUKrtpcclTy8qEEDb6yAMNjvcNJaknrk-naMftchZh1WDdcw-HvuWHkws7tD13pJQiC2S4JSNj4qF~juLvsk6IDNPZV04ID151YupZ8thkCOi~0o8FGmzt1gmF6IKr~poIO5Uff-xu9azIfiMaHpw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0_metallic.png?Expires=1797749941&Signature=eiUIusjg0qBmi-wUgQXwd7fFYtCeAQGD9ghYWW9vCbPwdiOEsZlx-cfHCGEOQ~gJmjx4DRgNr0oPRIDzy8gX-Gtbf61VjPIuBZH-WJIbbc9vJlrRJPLE5YRZtgGJ2nRLLHhRp3Dn1NSyrmYHGbjcI-8Be6gtzDQPxbf~kgHMiQkxtTya7BdK-kOm1jMF6I~ermmBtHOj-TvMWVblUvg16guQATxu5YfOrPEhqCkPuFriRocOjVwLACM~j78ibRTf2e5nM4aLimdeX2uKjPS6jyJo4n9efovR4NA0ip993INMYjubcpct8EMRUzADZHxUXdq6xAjwuZ2nJIR6VvAjlQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0_roughness.png?Expires=1797749941&Signature=A~Kb8o3HS0HGo19bPZy-dRxHbAJR0Bau670-SdUDNKIXg1ZByUARcFEFFgWzrohtfFHcLV48t0ubY24y6fKwJWl~0GIOLLFfNsXAA7dbpLzNhyrKi610vhugcywSWqPgpSBXmodKBdLmGLZKX~aPYYtcixYb13ae278gtGf6c7YGCZ-TWgZ0AdIbI4WrJeTHo3hfazFVQdBDbW-2v2PaI5x-R9sdVs33XOKFEVNO2IxY15p8VB6mn62V0cyepRmvldoSJLnc48mNNmOunSY45fkeoIPc5w8HT1iT02Khm1OaN8sq3kKF23o4ytW3DWshLdMAkTda5e1CHX7Dl4xAJQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0_normal.png?Expires=1797749941&Signature=Xc70OdJeTpMiBT5mYWibrsRpBxMqK7qh~JxMUIQ53ss96dLynHXAuQ049PaumGJrv01mP7DipDNHYa9N3zeelWH77h00RLTG7Jq63IQ3zfH4crZ9~RWuoqLw0JtJ9Vjp0jEwMKSvaPX3AEUUH-e8aDlSDswmo79ve3gc4nYwJinQ13kjob8zb-57uHcspUiEhFVID1z8sDlNt6sYux20sbO8hF38LdxdUMi6cLv4ffal0dLlHlpA9eRh4DeyiUxXvaQwxkmNZfAm-qxH-Zxzih5XO8bGc2W7HPeuJb0YtfSQwdDrD4yHq-HSIHJ0yve0-pdI6AiBu84yQvpaz8Wwmg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749941952,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-8239-774f-91af-8dd8e0798bc5",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "giant serpentine frost wyrm boss, long segmented body covered in jagged blue ice plates, horned armoured head with glowing cyan eyes and open jaws, coiled pose. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 1601347782,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/model.glb?Expires=1797749941&Signature=GFrYA9o7DEKy8PTxGc8vHA5pH3mtgAQwDaP4L-4LhpSx4xkkN45ixI1s-zAgkaKC6thP8RB4D8vzy1dOrLotsyP4r9mXfQWWH5XEATqUoDO7SNu4zAoskkD6Tt3r0waGQ7yiI4oZ7YN10Ph-SNyytlGNKwWUdcGUUKfruWiL5bH6TmjnrJB8YlwdVgVDhxj8P6uqsqSap24rY-JaTCOYsrHjJ-piwtmD1U4BRtoD-FJV2~yaFDKTXzLUXbRt5jpw2BL~Wf~C8On9fTkDwOfb1PVbHzCIyrKIvL9CcGAxHuori1TIg6D-vdZQJIMCr2j57QtDtWV0OeH7hAwqqRw7IA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/preview.png?Expires=1797749941&Signature=YVun7f3zz~qaCAbsZsmBRbR-t9wg0ljpcHQLQQv0osb21771H40opn-Kty-YIXECxl7X~XBwqE7mJ4c4oJEgcBobBlJgKSLosqaGt5OuNw7g-wKoAW4v3VDmOoZFbDa1HVTtT5Hm6EFUuQh57-G-K2R53lUxEGX8Ev-AQtQMVC9BJ4PHL-37VZ~DlCaJO7rY1cBG~hQ0KX25~VSAtmEkf-2c5YzfC1Nk3k4fURHrR-s8A7yHBJeLOQi2a5NRK4rZRs3Dgc6XjzVExHx1mJfcO0V-rl0U0ZSkUkeB5hBc9kRSZqZ8LNXC7uekH2AEOfH6xyfGrQzJw~nUCWyiIu117Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0.png?Expires=1797749941&Signature=QktdY0bySkHDQJHb0hdda9IlMYAhfONZirKAyXgznzpIHuQ4pU5VxeZYzqsmSocqfx6WbWyWX4bi23SCp0C2tnfF8qvK5HdSDHWsXQXknfiBXJ8AgECoKv3G4hVZyQQpT5ZwQvt8XJkL9NB6qKbj84KXp2qCvFjeb9eT4BcKQgMZ3Pfuiy3-90Okin8nb4Z-brUKrtpcclTy8qEEDb6yAMNjvcNJaknrk-naMftchZh1WDdcw-HvuWHkws7tD13pJQiC2S4JSNj4qF~juLvsk6IDNPZV04ID151YupZ8thkCOi~0o8FGmzt1gmF6IKr~poIO5Uff-xu9azIfiMaHpw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0_metallic.png?Expires=1797749941&Signature=eiUIusjg0qBmi-wUgQXwd7fFYtCeAQGD9ghYWW9vCbPwdiOEsZlx-cfHCGEOQ~gJmjx4DRgNr0oPRIDzy8gX-Gtbf61VjPIuBZH-WJIbbc9vJlrRJPLE5YRZtgGJ2nRLLHhRp3Dn1NSyrmYHGbjcI-8Be6gtzDQPxbf~kgHMiQkxtTya7BdK-kOm1jMF6I~ermmBtHOj-TvMWVblUvg16guQATxu5YfOrPEhqCkPuFriRocOjVwLACM~j78ibRTf2e5nM4aLimdeX2uKjPS6jyJo4n9efovR4NA0ip993INMYjubcpct8EMRUzADZHxUXdq6xAjwuZ2nJIR6VvAjlQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0_roughness.png?Expires=1797749941&Signature=A~Kb8o3HS0HGo19bPZy-dRxHbAJR0Bau670-SdUDNKIXg1ZByUARcFEFFgWzrohtfFHcLV48t0ubY24y6fKwJWl~0GIOLLFfNsXAA7dbpLzNhyrKi610vhugcywSWqPgpSBXmodKBdLmGLZKX~aPYYtcixYb13ae278gtGf6c7YGCZ-TWgZ0AdIbI4WrJeTHo3hfazFVQdBDbW-2v2PaI5x-R9sdVs33XOKFEVNO2IxY15p8VB6mn62V0cyepRmvldoSJLnc48mNNmOunSY45fkeoIPc5w8HT1iT02Khm1OaN8sq3kKF23o4ytW3DWshLdMAkTda5e1CHX7Dl4xAJQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-89f6-70b6-bada-66407e67cf06/output/texture_0_normal.png?Expires=1797749941&Signature=Xc70OdJeTpMiBT5mYWibrsRpBxMqK7qh~JxMUIQ53ss96dLynHXAuQ049PaumGJrv01mP7DipDNHYa9N3zeelWH77h00RLTG7Jq63IQ3zfH4crZ9~RWuoqLw0JtJ9Vjp0jEwMKSvaPX3AEUUH-e8aDlSDswmo79ve3gc4nYwJinQ13kjob8zb-57uHcspUiEhFVID1z8sDlNt6sYux20sbO8hF38LdxdUMi6cLv4ffal0dLlHlpA9eRh4DeyiUxXvaQwxkmNZfAm-qxH-Zxzih5XO8bGc2W7HPeuJb0YtfSQwdDrD4yHq-HSIHJ0yve0-pdI6AiBu84yQvpaz8Wwmg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 20000
+  }
+}

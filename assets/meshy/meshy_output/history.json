@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "folder": "20261217_014029_icerise-characters_01a282bb",
+      "prompt": "icerise-characters",
+      "task_type": "text-to-3d-preview",
+      "root_task_id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+      "created_at": "2026-12-17T06:40:29.901Z",
+      "updated_at": "2026-12-17T06:44:15.556Z",
+      "task_count": 14
+    },
+    {
+      "folder": "20261217_015351_icerise-assets_01a282c7",
+      "prompt": "icerise-assets",
+      "task_type": "text-to-3d-preview",
+      "root_task_id": "01a282c7-4e8b-7456-9149-a1ac4bec47e1",
+      "created_at": "2026-12-17T06:53:51.937Z",
+      "updated_at": "2026-12-17T07:03:36.553Z",
+      "task_count": 117
+    }
+  ]
+}

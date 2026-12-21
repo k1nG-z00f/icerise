@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-7f9d-7219-8c04-cd836e945474",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1219645944,
+  "prompt": "tall lattice radio relay mast with dish antennas and blinking lights, guy wires, concrete footing. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490511497,
+  "progress": 100,
+  "started_at": 1797490511509,
+  "finished_at": 1797490542559,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-7f9d-7219-8c04-cd836e945474/output/model.glb?Expires=1797749742&Signature=I0r-S81jRFhv6fYDbsgZ1YEX1k6BJTon1qtfqJlX~hn0485ye6L6pu0SUzFxt6RIzV6B1s7NtMkzSFnnnCtSiOk23Ot-xGcJJEEJt1Vh6MZgCM0Ayst3WDZ0NiFLkklq2YNAuR525dX8Uy66vL2l3PThPnkwleHrx-cSgztcA5-0ATT6uWpMWo5WETpcAoZZeNFjeGh17~ctvj1JGL9P0HK4nbSVWqyIJB9R~qwOX7mRLB0ank9vbw4zwkBDMRY2IpMuojmhol0JG3fqNeBlazbnIDEXseLp2IqLjJRM4vYVcjE6uDZjQEbS0DiYpOgKF9MBwA6rvlfZxTA9zoCQ5Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-7f9d-7219-8c04-cd836e945474/output/preview.png?Expires=1797749742&Signature=JsmL6oP3qnArAn1iKV7mJVMeMj47PL8lR4tAaO5Qr0KcBObrtutFA774~xDSscuZtJMXsrBPoOYta6fhfkbD371NQXxFAyclhf62byYvKzPD0T79Bow0m2YU43cEdhPoh6AKT3YDt138wmKaVN3QglbvvKTh6Cz6L9MURTgZZ7VqxDi4Yb4sSlvDPL3yGv9wUjU44TP68uYsQhOcLuwuRwWV3TY6K003zdBlZYqzmLR4Z2wHAoNug0Wp5Hr2b0pGvm-SPrhUKTJFyMw9rXGIjz2ie36ZCIkQvFt7HGAbWN2N4XsOBMNnDsK8jkMRBTbPXUbOzgnOWxfeXaE9fsiptw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749742559,
+  "input": {
+    "mode": "preview",
+    "prompt": "tall lattice radio relay mast with dish antennas and blinking lights, guy wires, concrete footing. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 5000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1219645944,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-7f9d-7219-8c04-cd836e945474/output/model.glb?Expires=1797749742&Signature=I0r-S81jRFhv6fYDbsgZ1YEX1k6BJTon1qtfqJlX~hn0485ye6L6pu0SUzFxt6RIzV6B1s7NtMkzSFnnnCtSiOk23Ot-xGcJJEEJt1Vh6MZgCM0Ayst3WDZ0NiFLkklq2YNAuR525dX8Uy66vL2l3PThPnkwleHrx-cSgztcA5-0ATT6uWpMWo5WETpcAoZZeNFjeGh17~ctvj1JGL9P0HK4nbSVWqyIJB9R~qwOX7mRLB0ank9vbw4zwkBDMRY2IpMuojmhol0JG3fqNeBlazbnIDEXseLp2IqLjJRM4vYVcjE6uDZjQEbS0DiYpOgKF9MBwA6rvlfZxTA9zoCQ5Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-7f9d-7219-8c04-cd836e945474/output/preview.png?Expires=1797749742&Signature=JsmL6oP3qnArAn1iKV7mJVMeMj47PL8lR4tAaO5Qr0KcBObrtutFA774~xDSscuZtJMXsrBPoOYta6fhfkbD371NQXxFAyclhf62byYvKzPD0T79Bow0m2YU43cEdhPoh6AKT3YDt138wmKaVN3QglbvvKTh6Cz6L9MURTgZZ7VqxDi4Yb4sSlvDPL3yGv9wUjU44TP68uYsQhOcLuwuRwWV3TY6K003zdBlZYqzmLR4Z2wHAoNug0Wp5Hr2b0pGvm-SPrhUKTJFyMw9rXGIjz2ie36ZCIkQvFt7HGAbWN2N4XsOBMNnDsK8jkMRBTbPXUbOzgnOWxfeXaE9fsiptw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 4968
+  }
+}

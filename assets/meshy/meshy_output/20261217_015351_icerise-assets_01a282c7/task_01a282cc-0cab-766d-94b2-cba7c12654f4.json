@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-0cab-766d-94b2-cba7c12654f4",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3506410817,
+  "prompt": "pair of small jetpack thruster nozzles on a bracket, scorched exhaust bells, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "pair of small jetpack thruster nozzles on a bracket, scorched exhaust bells, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490746402,
+  "progress": 100,
+  "started_at": 1797490746409,
+  "finished_at": 1797490781114,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/model.glb?Expires=1797749981&Signature=HrmUKuwqTrseXci6eOiqwxNXLBeBJDaOi8CCzBLQNrkC9snWIGZo2qSkbjmzw6A2gzFhoAdKRIJJaXVm8DBYDa1M~Gu9kqy6Fm3nUby0h-fmAfcZa-WqoE~VlfHlQjRSn87r9HxS3jJ~SJwhsvqzkeBikQf7IiCQU-Jpj8T34L6HBhwxTDyS0-alVDQuM4ketdiCGPbzjsesyz3Vd3fXrPZJjvUZMly5Tw3UURzJZHAuMeSxKdJEi4LuptRVhd9EWy5PI8pAEoF811NDp4l3xEmaf4VyUVmbk5It6tYCf~3KmIjSLwYFu~zhVZIWBjKBwKASYfGO-4gpaFbuzaaJBA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/preview.png?Expires=1797749981&Signature=iCDUAgvXhmRHUQuDUnjxCy1QSWySE~fn8hA6g--vT3ufYpCbzJu6xP~ZQCpNqJewZQpSNQHTrezqd9W6P2ADtGHRqvPS74V~I4~xeVPdPNu3j77477FD2NwVCwvMRxQF5TkKbJ7pNus-i~hwafRFqdMTS~F0IGDzVTlxKYU1~XexnfGyTBgh9-rj-SnNNfiC722Yr4f824SPjdDO3ux5pPXRjb-Wv~ifVMbbyGoXJ7jqjT7Cjo-NP1YTduRdooLq6CvJPezko4kKrsKknCYGXwIQOc~4Wfvni5iP2j0nkvHmsh~Fkd2Jdf0SSUUrYTv57yl1pvOrv-wmX0Ei-10Wfw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0.png?Expires=1797749981&Signature=jMeRktrCuFSDFbfn27SyP6wMYHsl0yqeiVQ5IddLU2jGhEkj4AWn8evdAXHGCHQtpTYhV4fU~TQ9w93~7ssp~5vA2W4YKefw8GFDy2nbkxG4oEYOCJeFzQRbpLOLNJX~I9bXEFjI3o4U~qCN35cECIsXhOtcx2aLrTaM-DviyXbufveuXBPnoERxQ0rcQQcyEC5NM2MWYcF~Ts6qtKrK3nvB6UZUyqMXts~pIvBCP1UrE1hsgxeztKVpCs5mL-PxGbz4pM05rfgWls2cLNKb9ghdlaxrk5-72l-MyFGZ9fGHw2i697dOm63P47x1Q1XxU8q7ZLTBHN0YO6w6MIyu-Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0_metallic.png?Expires=1797749981&Signature=G1pCWlEcgP2i3Fn81alvTdL0umyFYAqXWhXMKlozb4QuEZhaWXw69PzTHLIwo14oRDdAK~6fEAYdtWFe9ZWeAt4Eybd~0sU8d6PUhwEt3L1C-UjMfRo4ILvgHCHv04eN5zSKBZ7Tk4qwW2goF7Kn325PhFtKjVNiOwQ~Af-~fL6AfGEP2RXVKRU6OTPBYvCkphf2eOyr6Etc8~~cP7oOdDD~-LlViwQ7P0J981QvqknAN-exBzXNaJSN1n6Ksw7B4mdVl-0xVOHme83RNVqV8XrrOyzqClMkzI7b9Y1w~e6URgZFn3X8dpEItjfVBtEGx07UhRKvvdRv6L~AGvE7Kg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0_roughness.png?Expires=1797749981&Signature=Rk3wmSZBmxDHvtRKPRv-7U0-N0epDxQk6nP8OrKBgsSCIQ8L~9x4KSEKnWqZohxneCCuMT0nM5aQNJw0uroYUVAjAL0PuTd82-gQP3NMYdkxRc7bOahU25lz7R-9iafsGnUOUDqi3q9Lp8-8NdXg~qlMsqzlA9C0g0yHCWy0yuCufV4sfY2oCXeTBLventygjEDV2RG9UOBj7fnkYVH1oBVC3zCs-FWFavbno~fqyM79zthuw414EAn6K7HoDFME4Pn6zUcBoBzFdLYTLSXSYxHJrniqTq~FFgX~JFBU7MeGg2g1ESyzfGL0S1jNa38VsKZkcJlEG53uFwbNy1Br-g__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0_normal.png?Expires=1797749981&Signature=buwe2z5kxLdtQl0rNEhdXHx24XrKj3jdq-oIJm8rTwoMesVeaBkzGpHJf-VdKzuVtwlZTf7dxf7DHQEgL2TwadhZFMsvN~lSkgSdxg3Tyms~QnTv23BvAo-txsVJY3PF8X6oJkAfvueuHDgYr3ZVRjHo2cIkALWUmJcmXciZtRrzTja9dlh2Hnx7zwt6O~6QM-1-kybJjitKGHykHQd9gIjcEfL6dxfMbCOKB4CFcmgaaLHP-XWdn8bBJjzyZXwVyEX44D9Wky6UHvZvX17wwex2fMnM41iZRq2FgRrcxnKcgu6OHuxZ3bfStk~S2h-f2FIY3Ctvo03GyETZnc3lwA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749981114,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c9-071a-750f-b99a-286c2a85be30",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "pair of small jetpack thruster nozzles on a bracket, scorched exhaust bells, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3506410817,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/model.glb?Expires=1797749981&Signature=HrmUKuwqTrseXci6eOiqwxNXLBeBJDaOi8CCzBLQNrkC9snWIGZo2qSkbjmzw6A2gzFhoAdKRIJJaXVm8DBYDa1M~Gu9kqy6Fm3nUby0h-fmAfcZa-WqoE~VlfHlQjRSn87r9HxS3jJ~SJwhsvqzkeBikQf7IiCQU-Jpj8T34L6HBhwxTDyS0-alVDQuM4ketdiCGPbzjsesyz3Vd3fXrPZJjvUZMly5Tw3UURzJZHAuMeSxKdJEi4LuptRVhd9EWy5PI8pAEoF811NDp4l3xEmaf4VyUVmbk5It6tYCf~3KmIjSLwYFu~zhVZIWBjKBwKASYfGO-4gpaFbuzaaJBA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/preview.png?Expires=1797749981&Signature=iCDUAgvXhmRHUQuDUnjxCy1QSWySE~fn8hA6g--vT3ufYpCbzJu6xP~ZQCpNqJewZQpSNQHTrezqd9W6P2ADtGHRqvPS74V~I4~xeVPdPNu3j77477FD2NwVCwvMRxQF5TkKbJ7pNus-i~hwafRFqdMTS~F0IGDzVTlxKYU1~XexnfGyTBgh9-rj-SnNNfiC722Yr4f824SPjdDO3ux5pPXRjb-Wv~ifVMbbyGoXJ7jqjT7Cjo-NP1YTduRdooLq6CvJPezko4kKrsKknCYGXwIQOc~4Wfvni5iP2j0nkvHmsh~Fkd2Jdf0SSUUrYTv57yl1pvOrv-wmX0Ei-10Wfw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0.png?Expires=1797749981&Signature=jMeRktrCuFSDFbfn27SyP6wMYHsl0yqeiVQ5IddLU2jGhEkj4AWn8evdAXHGCHQtpTYhV4fU~TQ9w93~7ssp~5vA2W4YKefw8GFDy2nbkxG4oEYOCJeFzQRbpLOLNJX~I9bXEFjI3o4U~qCN35cECIsXhOtcx2aLrTaM-DviyXbufveuXBPnoERxQ0rcQQcyEC5NM2MWYcF~Ts6qtKrK3nvB6UZUyqMXts~pIvBCP1UrE1hsgxeztKVpCs5mL-PxGbz4pM05rfgWls2cLNKb9ghdlaxrk5-72l-MyFGZ9fGHw2i697dOm63P47x1Q1XxU8q7ZLTBHN0YO6w6MIyu-Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0_metallic.png?Expires=1797749981&Signature=G1pCWlEcgP2i3Fn81alvTdL0umyFYAqXWhXMKlozb4QuEZhaWXw69PzTHLIwo14oRDdAK~6fEAYdtWFe9ZWeAt4Eybd~0sU8d6PUhwEt3L1C-UjMfRo4ILvgHCHv04eN5zSKBZ7Tk4qwW2goF7Kn325PhFtKjVNiOwQ~Af-~fL6AfGEP2RXVKRU6OTPBYvCkphf2eOyr6Etc8~~cP7oOdDD~-LlViwQ7P0J981QvqknAN-exBzXNaJSN1n6Ksw7B4mdVl-0xVOHme83RNVqV8XrrOyzqClMkzI7b9Y1w~e6URgZFn3X8dpEItjfVBtEGx07UhRKvvdRv6L~AGvE7Kg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0_roughness.png?Expires=1797749981&Signature=Rk3wmSZBmxDHvtRKPRv-7U0-N0epDxQk6nP8OrKBgsSCIQ8L~9x4KSEKnWqZohxneCCuMT0nM5aQNJw0uroYUVAjAL0PuTd82-gQP3NMYdkxRc7bOahU25lz7R-9iafsGnUOUDqi3q9Lp8-8NdXg~qlMsqzlA9C0g0yHCWy0yuCufV4sfY2oCXeTBLventygjEDV2RG9UOBj7fnkYVH1oBVC3zCs-FWFavbno~fqyM79zthuw414EAn6K7HoDFME4Pn6zUcBoBzFdLYTLSXSYxHJrniqTq~FFgX~JFBU7MeGg2g1ESyzfGL0S1jNa38VsKZkcJlEG53uFwbNy1Br-g__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-0cab-766d-94b2-cba7c12654f4/output/texture_0_normal.png?Expires=1797749981&Signature=buwe2z5kxLdtQl0rNEhdXHx24XrKj3jdq-oIJm8rTwoMesVeaBkzGpHJf-VdKzuVtwlZTf7dxf7DHQEgL2TwadhZFMsvN~lSkgSdxg3Tyms~QnTv23BvAo-txsVJY3PF8X6oJkAfvueuHDgYr3ZVRjHo2cIkALWUmJcmXciZtRrzTja9dlh2Hnx7zwt6O~6QM-1-kybJjitKGHykHQd9gIjcEfL6dxfMbCOKB4CFcmgaaLHP-XWdn8bBJjzyZXwVyEX44D9Wky6UHvZvX17wwex2fMnM41iZRq2FgRrcxnKcgu6OHuxZ3bfStk~S2h-f2FIY3Ctvo03GyETZnc3lwA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

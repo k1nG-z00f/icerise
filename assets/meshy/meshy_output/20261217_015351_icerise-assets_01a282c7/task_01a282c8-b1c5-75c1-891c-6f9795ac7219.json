@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-b1c5-75c1-891c-6f9795ac7219",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2880848606,
+  "prompt": "deployable sentry gun turret on a tripod base, boxy armoured head with twin barrels and a sensor eye. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490523438,
+  "progress": 100,
+  "started_at": 1797490523452,
+  "finished_at": 1797490566569,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-b1c5-75c1-891c-6f9795ac7219/output/model.glb?Expires=1797749766&Signature=AW539A3ADsUaeSCNK-YoiYkPwgXE4N71n-axoYf77-lhcH0SqilOYkgqbz5I4b8c6l-tGJ5inndJoGM7OcPkE2CTh9YvDIaBu-m0P2g~3HC3msmWwmVjM1KwQySBT6A3tgoMDxG2VMXYj104tOaXgdm3dKp~tDf-T~SzohNwj~mwICfH4YLph2Zwk9~eJxFW737LHWyrgQVPvAZRj~aaR4VROUBZUHAS4UfYgVAlWBNz04auGdKZaZ3y9YHuFSjhhSrJ4i~pxD8YZNsvkgq37MmEonUhVDxjRdqvQ5nuOAMN1pf5l9CqgzW-CLhVZzWG4OzvDq4P3jhLkaQjwRaR7A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-b1c5-75c1-891c-6f9795ac7219/output/preview.png?Expires=1797749766&Signature=l6hIDnrP1m7jhtqB7bJPRKwDX1F2wid6-s3ir5sLtcVfobKAIfBpZpDLzTQI2QRGwkwGkU5jqBlZ5OjSeudIv2lViAwMW9L7chUfWSHJ7O3QzsMRfK7L5yUq2KhC4rCVpL16drKMr0lZcJVKwn5Q15YEzwTjcHupFrVsqorFZp-eM9fE1mKTSH-CTTKhZKxBY5SLUYSsR7NB54bFFxScqqs6U3MP-Cbv6Sy4SNgqu8i1VroYKxuWYv1tWuBoyB0ymv1MgEkR4ZU23e15SLEm2q3tzWXeSQsaed3AQarfDMLWEIScWF~O3LdTtzQrxNcRC-KoHuO3XmOF5wnvwo0v0w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749766569,
+  "input": {
+    "mode": "preview",
+    "prompt": "deployable sentry gun turret on a tripod base, boxy armoured head with twin barrels and a sensor eye. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 5000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2880848606,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-b1c5-75c1-891c-6f9795ac7219/output/model.glb?Expires=1797749766&Signature=AW539A3ADsUaeSCNK-YoiYkPwgXE4N71n-axoYf77-lhcH0SqilOYkgqbz5I4b8c6l-tGJ5inndJoGM7OcPkE2CTh9YvDIaBu-m0P2g~3HC3msmWwmVjM1KwQySBT6A3tgoMDxG2VMXYj104tOaXgdm3dKp~tDf-T~SzohNwj~mwICfH4YLph2Zwk9~eJxFW737LHWyrgQVPvAZRj~aaR4VROUBZUHAS4UfYgVAlWBNz04auGdKZaZ3y9YHuFSjhhSrJ4i~pxD8YZNsvkgq37MmEonUhVDxjRdqvQ5nuOAMN1pf5l9CqgzW-CLhVZzWG4OzvDq4P3jhLkaQjwRaR7A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-b1c5-75c1-891c-6f9795ac7219/output/preview.png?Expires=1797749766&Signature=l6hIDnrP1m7jhtqB7bJPRKwDX1F2wid6-s3ir5sLtcVfobKAIfBpZpDLzTQI2QRGwkwGkU5jqBlZ5OjSeudIv2lViAwMW9L7chUfWSHJ7O3QzsMRfK7L5yUq2KhC4rCVpL16drKMr0lZcJVKwn5Q15YEzwTjcHupFrVsqorFZp-eM9fE1mKTSH-CTTKhZKxBY5SLUYSsR7NB54bFFxScqqs6U3MP-Cbv6Sy4SNgqu8i1VroYKxuWYv1tWuBoyB0ymv1MgEkR4ZU23e15SLEm2q3tzWXeSQsaed3AQarfDMLWEIScWF~O3LdTtzQrxNcRC-KoHuO3XmOF5wnvwo0v0w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 5000
+  }
+}

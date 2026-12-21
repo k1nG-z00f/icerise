@@ -1,0 +1,191 @@
+~ start
+Ilse: Back from the rim in one piece, {{player_name()}}? Get under the canopy before you freeze. Your kit rates at Power {{power()}}.
+- Contracts => contracts
+- Buy gear => shop
+- Infuse gear with heatcore => infuse
+- Where can I upgrade or change rig? => help
+- What is this place? => lore
+- Just passing through. => END
+
+~ lore
+Ilse: This is Kettle Outpost. We built it over a vent the old Veil heat-pumps still feed, so the ground here never freezes.
+Ilse: Ninety years ago the Veil failed and the ice came down in a single lifetime. My grandmother called it the Rise. The name stuck.
+Ilse: The Greenmelt is the one basin around here that thawed back out. Forest, water, old towns, and heatcore buried in every wrecked pump.
+- What's heatcore? => lore_heatcore
+- Who are the Raiders? => lore_raiders
+- Back => start
+
+~ lore_heatcore
+Ilse: The ceramic heart of a Veil heat-pump. One core keeps a settlement warm through winter, or runs your rig for a season.
+Ilse: Bring me salvage and I'll turn it into parts. That's how the Kettle stays lit and how you stay armed.
+Ilse: Bring me raw heatcore and I'll burn it into your kit. Nothing makes a rig sing like it. The wrecked vents out there still leak a little if you know how to tap them.
+=> lore
+
+~ lore_raiders
+Ilse: Folks whose own basins went under the ice. They came down here with nothing and decided everything near a campfire belongs to them.
+Ilse: The captains are the worst of them. Bring one down and the whole band scatters for a while.
+=> lore
+
+~ contracts
+if claimable_count() > 0
+	do claim()
+	Ilse: {{last_result}}
+Ilse: {{contracts_text()}}
+- Accept - {{offer_text(0)}} [if can_take_more() /] => take0
+- Accept - {{offer_text(1)}} [if can_take_more() /] => take1
+- Accept - {{offer_text(2)}} [if can_take_more() /] => take2
+- Post new contracts ($20) => reroll
+- Back => start
+
+~ take0
+do accept(0)
+Ilse: {{last_result}}
+=> contracts
+
+~ take1
+do accept(1)
+Ilse: {{last_result}}
+=> contracts
+
+~ take2
+do accept(2)
+Ilse: {{last_result}}
+=> contracts
+
+~ reroll
+do reroll_offers()
+Ilse: {{last_result}}
+=> contracts
+
+~ shop
+Ilse: Salvaged kit is ${{gear_price(0)}}. Proper field gear, Rare or better, is ${{gear_price(1)}}. You have ${{cash()}} and {{parts()}} parts.
+Ilse: I also keep shard caches, ${{shard_price()}} a crack, and frostmark catalysts for the bench at $300. You hold {{catalysts()}}.
+- Salvaged kit (${{gear_price(0)}}) => buy0
+- Field gear (${{gear_price(1)}}) => buy1
+- Shard cache (${{shard_price()}}) => buyshard
+- Frostmark catalyst ($300) => buycat
+- Small drill rig kit (${{drill_price(false)}}) => buydrill0
+- Large drill rig kit (${{drill_price(true)}}) => buydrill1
+- Glider pad kit (${{pad_price()}}) => buypad
+- What are shards? => shards_help
+- How do drill rigs work? => drill_help
+- How do I get around? => travel_help
+- Back => start
+
+~ buypad
+do buy_pad()
+Ilse: {{last_result}}
+=> shop
+
+~ travel_help
+Ilse: The shuttle loops between Kettle and the three waystations. Stand on the deck when it docks and hold on. The boards by each stop count down to the next one.
+Ilse: Your rig has fold-out wings. Press X when you're high enough, or Jump once your jet's dry. Nose down to pick up speed, nose up to climb, but too slow with the nose up and they fold. C folds them on purpose.
+Ilse: Every stop has a glider pad. Step on it and it throws you skyward with your wings ready. I sell pad kits too: L sets one down wherever you stand, for ten minutes. You hold {{pads()}}.
+Ilse: Bikes and crawlers wait by the stops. E to get in. A crawler takes a driver and three riders who can shoot. Stay out of deep water: it'll freeze you solid in under a minute.
+=> shop
+
+~ buydrill0
+do buy_drill(false)
+Ilse: {{last_result}}
+=> shop
+
+~ buydrill1
+do buy_drill(true)
+Ilse: {{last_result}}
+=> shop
+
+~ drill_help
+Ilse: A drill rig taps the heat under the ice. It only bites on hot ground, so set it up within thirty metres or so of a heat vent. Press J for a small rig, Shift and J for a large one.
+Ilse: The noise carries. Raiders and wolves will come for the rig, not for you, so stay close and keep them off it. It only drills while somebody is standing guard.
+Ilse: When the tank's full it spits out heatcore, cash, parts and the odd shard for everyone who helped. A large rig takes longer and draws more trouble, but it pays double. You hold {{drills_held()}}.
+=> shop
+
+~ buyshard
+do buy_shard()
+Ilse: {{last_result}}
+=> shop
+
+~ buycat
+do buy_catalyst()
+Ilse: {{last_result}}
+=> shop
+
+~ shards_help
+Ilse: Heatcore splinters into shards when it cools too fast. Three kinds: frost, ember and gale.
+Ilse: Set one in a gun and frost hits harder, ember holds more rounds, gale reaches further. Set it in your rig's harness and frost cools your tools, ember makes them hit harder, gale makes them reach wider.
+Ilse: Three of the same shard fuse into a stronger one, up to the seventh grade. Two different colours of one grade make a hybrid that does a bit of both. Press K out there to work them.
+=> shop
+
+~ buy0
+do buy_gear(0)
+Ilse: {{last_result}}
+=> shop
+
+~ buy1
+do buy_gear(1)
+Ilse: {{last_result}}
+=> shop
+
+~ infuse
+Ilse: Burn heatcore into a piece of kit at my bench and it comes out a grade better. You have {{heatcore()}} heatcore and {{parts()}} parts.
+Ilse: Tap the old heat vents out in the basin, or take it off a captain. Which one?
+- {{infuse_label(0)}} [if infusable(0) /] => inf0
+- {{infuse_label(1)}} [if infusable(1) /] => inf1
+- {{infuse_label(2)}} [if infusable(2) /] => inf2
+- {{infuse_label(3)}} [if infusable(3) /] => inf3
+- {{infuse_label(4)}} [if infusable(4) /] => inf4
+- {{infuse_label(5)}} [if infusable(5) /] => inf5
+- {{infuse_label(6)}} [if infusable(6) /] => inf6
+- {{infuse_label(7)}} [if infusable(7) /] => inf7
+- {{infuse_label(8)}} [if infusable(8) /] => inf8
+- Back => start
+
+~ inf0
+do infuse(0)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf1
+do infuse(1)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf2
+do infuse(2)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf3
+do infuse(3)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf4
+do infuse(4)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf5
+do infuse(5)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf6
+do infuse(6)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf7
+do infuse(7)
+Ilse: {{last_result}}
+=> infuse
+
+~ inf8
+do infuse(8)
+Ilse: {{last_result}}
+=> infuse
+
+~ help
+Ilse: Right here at the outpost, or by the campfire of any camp you've cleared. Press B to swap rigs, and right-click equipped gear in your inventory to upgrade it, up to plus seven.
+Ilse: Shift-click junk in your backpack to salvage it for parts. Parts and cash pay for upgrades. Now and then the metal takes a frostmark and jumps two grades for the price of one. A catalyst makes that a lot likelier.
+=> start

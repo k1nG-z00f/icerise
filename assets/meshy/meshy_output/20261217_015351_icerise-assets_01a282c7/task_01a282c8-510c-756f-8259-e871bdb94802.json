@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-510c-756f-8259-e871bdb94802",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3359090215,
+  "prompt": "sturdy wooden supply crate reinforced with metal corners and straps, frost on the edges. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490497892,
+  "progress": 100,
+  "started_at": 1797490497900,
+  "finished_at": 1797490542800,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-510c-756f-8259-e871bdb94802/output/model.glb?Expires=1797749742&Signature=S5pO9kiSJUVmPvLoAAO7FINOCkV2PEx81yivxB-9hze-aR047l8DG-tCakcKprTHtimeVOSmvSRD-eIrE84-pwH8YZdAZdsrkHFhpvVQJWkdXjRE~~8opaRuBitl9y7gpKuzBRpu2GV6bynNIx4P90VMIvQzYkri2E4SNdDSXadQREAxcap5NgUPl4HPTU70wEiXMVwshiXPlz~wbUtLr5niB3Kj-BZddBydni5Ipv7Hc55r~K8X8dWAJlW49rYLzGPoZHdXKu0WngGIKoLGwG2T91QjITmYbLb4UmbuUk~X1cYmv0pih04bVKCIbJALUeX7Xf6UXvqzq9LS0NETbw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-510c-756f-8259-e871bdb94802/output/preview.png?Expires=1797749742&Signature=apyG7JJivXIEeyHes324epYQ3QcY5iLiylVKFnPCrY9VdWv4k3t~Oh-FN0pUYETktPG92XpTsEkJZKOWE1qpRnM6oFXFewPH~8CwC-pAyBkG-p0WlO5lZCr-vVwdxIxizBVcvV4DUyOvZyuTA3YsZkNLwwK--wR4uPI2yMro4WWwqOgekmgMQEJjVU-xajcouGq~nX1oQBtjTATXKC4g3nomI1E1E-3hfj-SthWaEHwpgwAszxyAKpRSA0e~srf~Vxu8PQ8XPVcC7KNqu3I2XjEy9I-5zi9FmKtFbM4CYHAsdh-ZUpHzvQyTMJE39GjvBXaa62X7cjqWZ~fcYxiLRQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749742800,
+  "input": {
+    "mode": "preview",
+    "prompt": "sturdy wooden supply crate reinforced with metal corners and straps, frost on the edges. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 2000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 3359090215,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-510c-756f-8259-e871bdb94802/output/model.glb?Expires=1797749742&Signature=S5pO9kiSJUVmPvLoAAO7FINOCkV2PEx81yivxB-9hze-aR047l8DG-tCakcKprTHtimeVOSmvSRD-eIrE84-pwH8YZdAZdsrkHFhpvVQJWkdXjRE~~8opaRuBitl9y7gpKuzBRpu2GV6bynNIx4P90VMIvQzYkri2E4SNdDSXadQREAxcap5NgUPl4HPTU70wEiXMVwshiXPlz~wbUtLr5niB3Kj-BZddBydni5Ipv7Hc55r~K8X8dWAJlW49rYLzGPoZHdXKu0WngGIKoLGwG2T91QjITmYbLb4UmbuUk~X1cYmv0pih04bVKCIbJALUeX7Xf6UXvqzq9LS0NETbw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-510c-756f-8259-e871bdb94802/output/preview.png?Expires=1797749742&Signature=apyG7JJivXIEeyHes324epYQ3QcY5iLiylVKFnPCrY9VdWv4k3t~Oh-FN0pUYETktPG92XpTsEkJZKOWE1qpRnM6oFXFewPH~8CwC-pAyBkG-p0WlO5lZCr-vVwdxIxizBVcvV4DUyOvZyuTA3YsZkNLwwK--wR4uPI2yMro4WWwqOgekmgMQEJjVU-xajcouGq~nX1oQBtjTATXKC4g3nomI1E1E-3hfj-SthWaEHwpgwAszxyAKpRSA0e~srf~Vxu8PQ8XPVcC7KNqu3I2XjEy9I-5zi9FmKtFbM4CYHAsdh-ZUpHzvQyTMJE39GjvBXaa62X7cjqWZ~fcYxiLRQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 2000
+  }
+}

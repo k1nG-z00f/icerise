@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-6aa9-7119-b348-754b02107a6a",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 376018084,
+  "prompt": "hulking armoured reactor guardian, heavy riveted industrial exosuit with glowing orange heat vents on shoulders and chest, faceless round helmet, massive gauntlets, full body, A-pose. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "hulking armoured reactor guardian, heavy riveted industrial exosuit with glowing orange heat vents on shoulders and chest, faceless round helmet, massive gauntlets, full body, A-pose. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490701645,
+  "progress": 100,
+  "started_at": 1797490701654,
+  "finished_at": 1797490736091,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/model.glb?Expires=1797749936&Signature=m4twzkeIcR9NJUPXyaRGF6NFlIM7ANypDjgBwEyF0OJ5FSZYG8A2Qzr2w7myX0-d5KMBZWjYDlsb5LyKYCSMMmOAYCOhs1yloYBWQhzAZjWGHGfUz1cDw4l4FuDjay00DDU~p6czhBggRwzsQrdJnhZUOvhc6dT61bIGnVlgHlzvBClht3ouDP~tnc2d8yZXZOeBHFJM43ZE9mo9pMUSJ03mLnjWFGPCs1yw4s1Lt49Kni5sXWjeEQzM4FgvRh4M1JLT-8POtCrjWvmxjnlQNW0-OFYfKTgVO3eyp-uJxtUcJ64u3EbTv4jHhuo~7f~xymjnRUuojUfUyGaBJzMsXw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/preview.png?Expires=1797749936&Signature=WR7VXZz3mbsVh5BBdEAKn51ia3SQeMG96Zbwd4E0miAye8jnjfN8quttSP4OAmP~JNQeQABZfYTGnhEyFJmhDqkuvuL7n0F9i6sS4tC7t9pEmiWMCByw8gwzm~znQ77AYzRxaljlDm0BOemjhy8IJZKE9BLGnTCJ5LiYQfMNQAhZQHHKK7z2KSganwDn6taVmtcBA5iKqGjN0UoxAEfG7zvX2Yb~SpS~NniNrIk~Jp88yUgIFrZVw8x7fFiOyYhVhrVb5LeKtbb0pn~QxI0coNM0HGK7~W074TMAbVvWzrsLGROKeF3r2iL9Nb4vSLNIUggAjZ~q5rMCd5GOV~fJbg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0.png?Expires=1797749936&Signature=B-QUxs~w3hX2NzBrQTzt5b88eEbl~26-BgVz-gd4cRXpjgvhzVP1MrRklzCm5T31h~uUTZhpRtFy8MvR-tqUPcPEg0ZcS33lV167kBPxTt4YvH7plCIbXCrhBshWYjUT13BmUOW7yP3BlPePOeZHC-NwC8FMvEasb1x-1wVLhOF~1tQncPpVWrTU29DFt8mgaIJbmT4KF5BoOFTMATnMc6ZHDLi9xyO-uhI5v1zlRFg8u--sfs16B1d9Sl~p-MCKQysa6LEWxQrWVxWmVgpzF6MqttYPFXHi3Yo9IZb83rvuWPXEZzV~y0L2Fh4w5kgbr4Tm67oasRUYkuFtyQJO9g__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0_metallic.png?Expires=1797749936&Signature=flUNiR0rsS1vDqE8HEpuvPBeUY~sWtjNf-0Q0jC4CQ7TN5TTYggXKU7VvOK1ZVAWascewl0bZ3PzW6NEogiGvgU18F~2Ur~1aqChNa20qp1Zh8NWHZMusVy8NaYertiXOiDPPqjfGhr4aXG62iBO6EFh84JLaX2LUgaMV3hhn3KwQfjrJ-t7NKuTbGyVtHO6U7aFXZsfby5tiadAEWcEaGV9U-q7M~fdYQsntDIoYtGzwvSoS2WS-NE1fLx96Y~ZVLtesov3Ef2dxDOQ78TJ0HmS26QL023HiBomrWclSwzOsFhj8C3h4nxjaL~Pw-FJANOJTtUrDSI7HklM7fLAGw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0_roughness.png?Expires=1797749936&Signature=NIdMN1fTGBmpvp9GY-Nmg-ErAuOsMi-Utnjim6cPe4~8VNNz0BuTvZzW9mwPfWcuJQ7RxRg529MkpDABLfiCeDRRHJLoNRU6Ubnw4Fdl5oTc8lUV3T61qR0IiyaS2~OOPXiz7TqksXGHgxSFOlFKBvMDdjrzzJBHcxyTuj5SXvCJ1J4Vp5Y3~36nSMnVWx15Dwj66KKVRnTkgeIRmzkuJWrYZRlbMmDMvBZ6lUdXLwfhD-guMtlXcQ~8bZ9bmC9Hpf3td5gRV4i6aiNrEcp3T8QirekG~NrZAYiuVtHOPIZUjJeh-CwMDq7wLUwRVwLuKXjlOYizCpcMXxdZ16forQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0_normal.png?Expires=1797749936&Signature=STc8qOBgZAiqLK2lMEquH9zdHVMxogH7vec3r0sdglMy6KSFR5AaHwDLVt5eKDw-SMuoVQjkZ9Sk15~dgXEFJv4eOtkA2HUYmefB0ibgEqcZ78RKqmtyv0B45PwxV-QIaz73tg0lXFbN1nzUJzNoEk65AHza5CtR7tYSENONtRmlMYUkAAVP3lfM36Lu6JaPa2Ak5Nxf-d-B4NNyhZqQfAWh7VC2mQRdsUxQ8tkZgHxia3SdJgQYIMeCDXqlg7QGTrSyL4GxK~4ISpYDKI60TKWHPwv46PSX5nSk1KxbmnNDAYkZh-yMkEujj8fdlzbhVygKiKhkavDnSjxl79xdMw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749936091,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-4e8b-7456-9149-a1ac4bec47e1",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "hulking armoured reactor guardian, heavy riveted industrial exosuit with glowing orange heat vents on shoulders and chest, faceless round helmet, massive gauntlets, full body, A-pose. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 376018084,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/model.glb?Expires=1797749936&Signature=m4twzkeIcR9NJUPXyaRGF6NFlIM7ANypDjgBwEyF0OJ5FSZYG8A2Qzr2w7myX0-d5KMBZWjYDlsb5LyKYCSMMmOAYCOhs1yloYBWQhzAZjWGHGfUz1cDw4l4FuDjay00DDU~p6czhBggRwzsQrdJnhZUOvhc6dT61bIGnVlgHlzvBClht3ouDP~tnc2d8yZXZOeBHFJM43ZE9mo9pMUSJ03mLnjWFGPCs1yw4s1Lt49Kni5sXWjeEQzM4FgvRh4M1JLT-8POtCrjWvmxjnlQNW0-OFYfKTgVO3eyp-uJxtUcJ64u3EbTv4jHhuo~7f~xymjnRUuojUfUyGaBJzMsXw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/preview.png?Expires=1797749936&Signature=WR7VXZz3mbsVh5BBdEAKn51ia3SQeMG96Zbwd4E0miAye8jnjfN8quttSP4OAmP~JNQeQABZfYTGnhEyFJmhDqkuvuL7n0F9i6sS4tC7t9pEmiWMCByw8gwzm~znQ77AYzRxaljlDm0BOemjhy8IJZKE9BLGnTCJ5LiYQfMNQAhZQHHKK7z2KSganwDn6taVmtcBA5iKqGjN0UoxAEfG7zvX2Yb~SpS~NniNrIk~Jp88yUgIFrZVw8x7fFiOyYhVhrVb5LeKtbb0pn~QxI0coNM0HGK7~W074TMAbVvWzrsLGROKeF3r2iL9Nb4vSLNIUggAjZ~q5rMCd5GOV~fJbg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0.png?Expires=1797749936&Signature=B-QUxs~w3hX2NzBrQTzt5b88eEbl~26-BgVz-gd4cRXpjgvhzVP1MrRklzCm5T31h~uUTZhpRtFy8MvR-tqUPcPEg0ZcS33lV167kBPxTt4YvH7plCIbXCrhBshWYjUT13BmUOW7yP3BlPePOeZHC-NwC8FMvEasb1x-1wVLhOF~1tQncPpVWrTU29DFt8mgaIJbmT4KF5BoOFTMATnMc6ZHDLi9xyO-uhI5v1zlRFg8u--sfs16B1d9Sl~p-MCKQysa6LEWxQrWVxWmVgpzF6MqttYPFXHi3Yo9IZb83rvuWPXEZzV~y0L2Fh4w5kgbr4Tm67oasRUYkuFtyQJO9g__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0_metallic.png?Expires=1797749936&Signature=flUNiR0rsS1vDqE8HEpuvPBeUY~sWtjNf-0Q0jC4CQ7TN5TTYggXKU7VvOK1ZVAWascewl0bZ3PzW6NEogiGvgU18F~2Ur~1aqChNa20qp1Zh8NWHZMusVy8NaYertiXOiDPPqjfGhr4aXG62iBO6EFh84JLaX2LUgaMV3hhn3KwQfjrJ-t7NKuTbGyVtHO6U7aFXZsfby5tiadAEWcEaGV9U-q7M~fdYQsntDIoYtGzwvSoS2WS-NE1fLx96Y~ZVLtesov3Ef2dxDOQ78TJ0HmS26QL023HiBomrWclSwzOsFhj8C3h4nxjaL~Pw-FJANOJTtUrDSI7HklM7fLAGw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0_roughness.png?Expires=1797749936&Signature=NIdMN1fTGBmpvp9GY-Nmg-ErAuOsMi-Utnjim6cPe4~8VNNz0BuTvZzW9mwPfWcuJQ7RxRg529MkpDABLfiCeDRRHJLoNRU6Ubnw4Fdl5oTc8lUV3T61qR0IiyaS2~OOPXiz7TqksXGHgxSFOlFKBvMDdjrzzJBHcxyTuj5SXvCJ1J4Vp5Y3~36nSMnVWx15Dwj66KKVRnTkgeIRmzkuJWrYZRlbMmDMvBZ6lUdXLwfhD-guMtlXcQ~8bZ9bmC9Hpf3td5gRV4i6aiNrEcp3T8QirekG~NrZAYiuVtHOPIZUjJeh-CwMDq7wLUwRVwLuKXjlOYizCpcMXxdZ16forQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-6aa9-7119-b348-754b02107a6a/output/texture_0_normal.png?Expires=1797749936&Signature=STc8qOBgZAiqLK2lMEquH9zdHVMxogH7vec3r0sdglMy6KSFR5AaHwDLVt5eKDw-SMuoVQjkZ9Sk15~dgXEFJv4eOtkA2HUYmefB0ibgEqcZ78RKqmtyv0B45PwxV-QIaz73tg0lXFbN1nzUJzNoEk65AHza5CtR7tYSENONtRmlMYUkAAVP3lfM36Lu6JaPa2Ak5Nxf-d-B4NNyhZqQfAWh7VC2mQRdsUxQ8tkZgHxia3SdJgQYIMeCDXqlg7QGTrSyL4GxK~4ISpYDKI60TKWHPwv46PSX5nSk1KxbmnNDAYkZh-yMkEujj8fdlzbhVygKiKhkavDnSjxl79xdMw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 20000
+  }
+}

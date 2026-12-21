@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-a3f4-7251-93f0-e54c79fc308e",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1586412971,
+  "prompt": "sci-fi submachine gun, short barrel, vertical foregrip, box magazine, folding stock, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490453688,
+  "progress": 100,
+  "started_at": 1797490453697,
+  "finished_at": 1797490484083,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-a3f4-7251-93f0-e54c79fc308e/output/model.glb?Expires=1797749684&Signature=fIbjkFhtGupQ7o8SsVWkogAcV77wXPk9goZ-H7ubWRHysDunMlWUHPDtjlR4m5Kmclw4z0uLyRCUJr2fL1D4lQNq8kj4t7ETKCl~xD5a1GfUbWnzZjdYwaldp0zQYocKIvS98wm8tOkJq6qTB4ka2kRHzgkzFONvZNNhXii2LRHcrAQGVBu6nLJRtUZoJRkKtZCPe5lHYWwLizaKJAFXKeNYfkyNwAHHxpiSK5tSv2UzwpmbCvpaPmLlsn89sIvi-YzpAYKdgzXFWyANZaN2GQ9ng~ufhgfjXLFKaYDKz9aBYXenElyS2nvKmcUZg1NgrVqf4qDih49HHk5rOogedA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-a3f4-7251-93f0-e54c79fc308e/output/preview.png?Expires=1797749684&Signature=WyzCEUNseiw4dl6p28AvKvlANRsGQMTqWMoMLWhqSyC8Ar--qNJrFoa46d1NLEW4Jwvla0-cTlHWxq3b2OI7JquDnarlL5fdm1veG~XVBWv~X4b~HG2zbwRMSkV94d2b9GjMoWn9qHOkfCf9EgLpVjxz5rG6nNSJy-Bapkds8uCz7vcqLksJXxcNnIqu-ASGzzvg93kg~Bimw4rfiX9utz8eLPbnWoC6rFmiIxi3xcUvI41t~WCLC1ewmOOpnaOCxefqx2RgknQ0GZi8MKaMGA0fsSg0QO3FA8cFrTOuvug606Sq9LC4yIkZyO57ZL9WiXkhEWrMCygkgSfux20kEg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749684083,
+  "input": {
+    "mode": "preview",
+    "prompt": "sci-fi submachine gun, short barrel, vertical foregrip, box magazine, folding stock, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 5000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1586412971,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-a3f4-7251-93f0-e54c79fc308e/output/model.glb?Expires=1797749684&Signature=fIbjkFhtGupQ7o8SsVWkogAcV77wXPk9goZ-H7ubWRHysDunMlWUHPDtjlR4m5Kmclw4z0uLyRCUJr2fL1D4lQNq8kj4t7ETKCl~xD5a1GfUbWnzZjdYwaldp0zQYocKIvS98wm8tOkJq6qTB4ka2kRHzgkzFONvZNNhXii2LRHcrAQGVBu6nLJRtUZoJRkKtZCPe5lHYWwLizaKJAFXKeNYfkyNwAHHxpiSK5tSv2UzwpmbCvpaPmLlsn89sIvi-YzpAYKdgzXFWyANZaN2GQ9ng~ufhgfjXLFKaYDKz9aBYXenElyS2nvKmcUZg1NgrVqf4qDih49HHk5rOogedA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-a3f4-7251-93f0-e54c79fc308e/output/preview.png?Expires=1797749684&Signature=WyzCEUNseiw4dl6p28AvKvlANRsGQMTqWMoMLWhqSyC8Ar--qNJrFoa46d1NLEW4Jwvla0-cTlHWxq3b2OI7JquDnarlL5fdm1veG~XVBWv~X4b~HG2zbwRMSkV94d2b9GjMoWn9qHOkfCf9EgLpVjxz5rG6nNSJy-Bapkds8uCz7vcqLksJXxcNnIqu-ASGzzvg93kg~Bimw4rfiX9utz8eLPbnWoC6rFmiIxi3xcUvI41t~WCLC1ewmOOpnaOCxefqx2RgknQ0GZi8MKaMGA0fsSg0QO3FA8cFrTOuvug606Sq9LC4yIkZyO57ZL9WiXkhEWrMCygkgSfux20kEg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 5000
+  }
+}

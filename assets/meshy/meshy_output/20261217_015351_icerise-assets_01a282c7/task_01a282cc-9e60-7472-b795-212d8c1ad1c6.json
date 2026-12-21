@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-9e60-7472-b795-212d8c1ad1c6",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1615068915,
+  "prompt": "frontier outpost lamp post, metal pole with a caged warm light and power cable. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "frontier outpost lamp post, metal pole with a caged warm light and power cable. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490779741,
+  "progress": 100,
+  "started_at": 1797490779750,
+  "finished_at": 1797490804569,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/model.glb?Expires=1797750004&Signature=YXMYiOY114EVOeFOmCTSPYPCpNK5yoWwJJgJtQsWwU~PSFDQyFwL1jrc88oLfZDQt1WOuXVyfij2bpu4e3ii0NcKsGv8IgZYoSEADje-o5W-38rYh8OTO39D6UBbi1FRDo7rXDzl5nFeuW4S9C-DBocjwdV7uYM0XyGJkQLH-fUK0M4pW0FNDvgLv~VcOustMVfzySzmjb9QPlW5Lrg6lAybGUFoLrXdkUZ4kK9rnraPEIaGWmkSn5ctY8YS1G6UYBO4xCnsszhc5NPREU9bNvhdZid4pDu-VyLu94n8nhQZL-JLTMARZV3FxwjGCNRaa83rGsysOTkxc9CagJBbrw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/preview.png?Expires=1797750004&Signature=POKLLHeQCjZ7LA0TeIWQOMvOfJWFiTl2r2pqDeYZiXuhlIj0URy8DcGWjAxe06g8-5aKxEmLwmkSb3XWWkWxTug5URnTNYvBRL34jOuOHH0PS3TAKjTmPH5Hta6fna~vgILa4Vuv1DBfN8ILVWFNBJvLI7RVA4vD54uk3oTamJDiZcqKWZ23GepvHCnl-Fp-PYnnVRfNnsUoHTqVPqemhh33TRgNaB-zccAckixUBrfc6~M03rK0eQaJluWW7n4ChGVHZNGP4k~LQ1zsOZg-R0YHTv2GLimQ7tTcoFQkTd-ffuRF1jceNgrYIWv8zW2Tgg6j9VXhGZn0Z7xLUKY7Tw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0.png?Expires=1797750004&Signature=RKzx3roL2Saw3-7XzzrB3eTJiWfwr8tGXdnN3muCwvV3xcyypQqwYWarQZIVfQ7O8XRdo7qfJiXQJOhNhwnZLjobkALd5gwE~X4-BbTj~WcB59q6~~eehzgtDZ-poYzaZFZvyjBRcB4A-ddntwJRtI3QASKBXtZwA-nti~3eiRdUINnebZVSFGQ5EZpR-Jr6VLOJMELUqec9HyKovdhNEBsRrmYiZDktCPsGIHu9o9DdezClpind1P7Dcb14tx-R7rU5NXQHG-qaqVgId193uxwxZZEZHRNY8Nusi1py-T3iGAMubuTTurNY0Xstnlc1EvCEHT6jfId5YaoPZGss8A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0_metallic.png?Expires=1797750004&Signature=b2lulCEwxfMbLWA3yCmPqGSmhMt74j8jAPgTRZqKpjBu7GvNQrogOk6Pc-aVsAhQDuyHKS0oa7QdZ-cK6N5qZSB581oI4ou9uxeHYSgu~FvqYfik8iNMZPq-14ZaquOFtb-yGpD5EUOVNxBBjUJIbeEU56jtCjA8bhkRU~31OP7vk814LdDT~0j6VDvtUibFQlqVJ84QvZsFNwMA3OeUktIhTGawQZ2USAXAycu0eo~Pa9pIyqfw4QbfNuGU2Tr9VbPPIbiN-Y5ChwpXJaQ7CuiUZARxcb29WHUumWjF71VhPzMa48PMrKkeTKfS7JTkRa5KRhVB6ff76FmugPQx0A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0_roughness.png?Expires=1797750004&Signature=FcrYM-rEwiijBO4kAS6f~X1LqngT3I1QeBtAICmmuv-2ldNSYyZC4ioiuZcvjUTI7Jkgc36J9pbKnVZNt~eePCpL5l9cA6rZvE7l~laQhc9kN3biGlDOswc1G1Tyaxu12o2O45fc7mRjtLZWG2rPDFt7DYD3O1HIMYtv6g0IP77eLUwyyyR-TYnBijOhvEnGII7qkx689S9Qc5uckkQyTlTDVkNbG11oeW-t9WF~Ys06G0p3Sq5cjnzkVN3VU8BbmrH7rgDasLfBwl6W3WodwnyLwPbXgtoLuXmN702~oqQ14LXrQFRj90Il-AorTO39d2Ck8nYQlcqrbM8Nf6qELA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0_normal.png?Expires=1797750004&Signature=oZ3uAk0ViPIzgFLsRgddtFYA54hb7NXtjxGiMr9YNhl4B5i0Z0AtP4YwGi5f0QO6GKq4k0EGIO73ITj2DBBsWsuYBjymHA~edrpwiGgQ6phRzymI9nyVtR5FGTxFRwmit3uZ6B7mMeeWDYOEqcf9H1bwjoocRCyB4g3peGkFjq6UvgjFpJhpV~yrC66JKXqIZF7-38gdHWCOaPNZQ8ouQ5xtWUrRFin21ELd3abL9RWUJS7uIPWYHXMJX0q7R~7cVrQ05ufI4pdz9bB-vAz0-wQl~nYjH3NV9ycCyYttUAJo2MCfbDQLU3GLaEKW0caB0ThGDqJXvl5DgWRMTegMzw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750004569,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-5f3d-7229-b1fd-3f9185139d14",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "frontier outpost lamp post, metal pole with a caged warm light and power cable. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 1615068915,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/model.glb?Expires=1797750004&Signature=YXMYiOY114EVOeFOmCTSPYPCpNK5yoWwJJgJtQsWwU~PSFDQyFwL1jrc88oLfZDQt1WOuXVyfij2bpu4e3ii0NcKsGv8IgZYoSEADje-o5W-38rYh8OTO39D6UBbi1FRDo7rXDzl5nFeuW4S9C-DBocjwdV7uYM0XyGJkQLH-fUK0M4pW0FNDvgLv~VcOustMVfzySzmjb9QPlW5Lrg6lAybGUFoLrXdkUZ4kK9rnraPEIaGWmkSn5ctY8YS1G6UYBO4xCnsszhc5NPREU9bNvhdZid4pDu-VyLu94n8nhQZL-JLTMARZV3FxwjGCNRaa83rGsysOTkxc9CagJBbrw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/preview.png?Expires=1797750004&Signature=POKLLHeQCjZ7LA0TeIWQOMvOfJWFiTl2r2pqDeYZiXuhlIj0URy8DcGWjAxe06g8-5aKxEmLwmkSb3XWWkWxTug5URnTNYvBRL34jOuOHH0PS3TAKjTmPH5Hta6fna~vgILa4Vuv1DBfN8ILVWFNBJvLI7RVA4vD54uk3oTamJDiZcqKWZ23GepvHCnl-Fp-PYnnVRfNnsUoHTqVPqemhh33TRgNaB-zccAckixUBrfc6~M03rK0eQaJluWW7n4ChGVHZNGP4k~LQ1zsOZg-R0YHTv2GLimQ7tTcoFQkTd-ffuRF1jceNgrYIWv8zW2Tgg6j9VXhGZn0Z7xLUKY7Tw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0.png?Expires=1797750004&Signature=RKzx3roL2Saw3-7XzzrB3eTJiWfwr8tGXdnN3muCwvV3xcyypQqwYWarQZIVfQ7O8XRdo7qfJiXQJOhNhwnZLjobkALd5gwE~X4-BbTj~WcB59q6~~eehzgtDZ-poYzaZFZvyjBRcB4A-ddntwJRtI3QASKBXtZwA-nti~3eiRdUINnebZVSFGQ5EZpR-Jr6VLOJMELUqec9HyKovdhNEBsRrmYiZDktCPsGIHu9o9DdezClpind1P7Dcb14tx-R7rU5NXQHG-qaqVgId193uxwxZZEZHRNY8Nusi1py-T3iGAMubuTTurNY0Xstnlc1EvCEHT6jfId5YaoPZGss8A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0_metallic.png?Expires=1797750004&Signature=b2lulCEwxfMbLWA3yCmPqGSmhMt74j8jAPgTRZqKpjBu7GvNQrogOk6Pc-aVsAhQDuyHKS0oa7QdZ-cK6N5qZSB581oI4ou9uxeHYSgu~FvqYfik8iNMZPq-14ZaquOFtb-yGpD5EUOVNxBBjUJIbeEU56jtCjA8bhkRU~31OP7vk814LdDT~0j6VDvtUibFQlqVJ84QvZsFNwMA3OeUktIhTGawQZ2USAXAycu0eo~Pa9pIyqfw4QbfNuGU2Tr9VbPPIbiN-Y5ChwpXJaQ7CuiUZARxcb29WHUumWjF71VhPzMa48PMrKkeTKfS7JTkRa5KRhVB6ff76FmugPQx0A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0_roughness.png?Expires=1797750004&Signature=FcrYM-rEwiijBO4kAS6f~X1LqngT3I1QeBtAICmmuv-2ldNSYyZC4ioiuZcvjUTI7Jkgc36J9pbKnVZNt~eePCpL5l9cA6rZvE7l~laQhc9kN3biGlDOswc1G1Tyaxu12o2O45fc7mRjtLZWG2rPDFt7DYD3O1HIMYtv6g0IP77eLUwyyyR-TYnBijOhvEnGII7qkx689S9Qc5uckkQyTlTDVkNbG11oeW-t9WF~Ys06G0p3Sq5cjnzkVN3VU8BbmrH7rgDasLfBwl6W3WodwnyLwPbXgtoLuXmN702~oqQ14LXrQFRj90Il-AorTO39d2Ck8nYQlcqrbM8Nf6qELA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-9e60-7472-b795-212d8c1ad1c6/output/texture_0_normal.png?Expires=1797750004&Signature=oZ3uAk0ViPIzgFLsRgddtFYA54hb7NXtjxGiMr9YNhl4B5i0Z0AtP4YwGi5f0QO6GKq4k0EGIO73ITj2DBBsWsuYBjymHA~edrpwiGgQ6phRzymI9nyVtR5FGTxFRwmit3uZ6B7mMeeWDYOEqcf9H1bwjoocRCyB4g3peGkFjq6UvgjFpJhpV~yrC66JKXqIZF7-38gdHWCOaPNZQ8ouQ5xtWUrRFin21ELd3abL9RWUJS7uIPWYHXMJX0q7R~7cVrQ05ufI4pdz9bB-vAz0-wQl~nYjH3NV9ycCyYttUAJo2MCfbDQLU3GLaEKW0caB0ThGDqJXvl5DgWRMTegMzw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 2000
+  }
+}

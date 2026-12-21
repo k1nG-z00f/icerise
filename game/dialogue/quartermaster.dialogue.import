@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cncmo5oqqcf86"
+path="res://.godot/imported/quartermaster.dialogue-98e6c6edde86f97cf4e7b42a25fc6edf.tres"
+
+[deps]
+
+source_file="res://game/dialogue/quartermaster.dialogue"
+dest_files=["res://.godot/imported/quartermaster.dialogue-98e6c6edde86f97cf4e7b42a25fc6edf.tres"]
+
+[params]
+
+defaults=true

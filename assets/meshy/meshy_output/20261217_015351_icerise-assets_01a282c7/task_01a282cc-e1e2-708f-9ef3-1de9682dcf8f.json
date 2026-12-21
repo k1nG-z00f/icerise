@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-e1e2-708f-9ef3-1de9682dcf8f",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2423808531,
+  "prompt": "insulated canvas expedition tent with a front flap, guy ropes and snow piled on the roof. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "insulated canvas expedition tent with a front flap, guy ropes and snow piled on the roof. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490798805,
+  "progress": 100,
+  "started_at": 1797490798811,
+  "finished_at": 1797490822703,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/model.glb?Expires=1797750022&Signature=SQx-oKr-RRuTCMZ7u8-fIm1DWhNiQRDpcZa7s7i4~a78EN443VKs8lODmquHNDa551jECrfjKbseEUzUJKJ~q6HU96SoRyxf0UxDugTIx5OML02PJjk4afu4MbhWDydR56Gk8kerQXE-69NSUZ9zCFmJdBITuq0CBd9VlxFtMzjeGLu3E5vi8H4Sw5WSpQ8TO~iR3Sjmms7v7drhoY6Ep5-Z6wR1konHgzUilPVryC1GCoKuASZHcvhIUxS1WxM9uGGX5DgOHbDHmCX8kKtQlbr-ewysnj0RRCyZpVJ83FnqKJm5rALxicg07R-ukxp5~afFfDmwtOvgCI3OSU9wRg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/preview.png?Expires=1797750022&Signature=C8m70b0aCfP3V5UhPCWqztT44G5Cak6Eqp6ecSlgg0HD~aE7krSW2rhonhJSH3SapofU9sPLW~osD36FNOeamRR6c6cEc~~rUARENCN1rfYo2zhp3EH7FZohIf1wjdDNyi6vV6ydCTDhnbtJFt1VJ3M309uZ9fN9cErGOA6n75dd8GT8M5aL89oT4YAAMMHpTtDfE0TabmkNODA3t97ORQbvFgGRO2DY4MylsiWxjxI-TX8FQ8X2QSUiMpRZ4yNYyo2gHCPlUeJ5KpQe-yljMBR~bpPJvrIn~jwXtQlYzW6Fl3CYaWPEM9T1mj3ie7ToLoXPz8tCXz1xIJJc~NCnQQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0.png?Expires=1797750022&Signature=QWy1D7jX4A8E-rmrjTMB3LpRur7cJcDzcIh1001LDFbn0LfQLvSSomszPfui49O0t0EAJgC54zIxx-Pzkleejdy~nnSixncm0XxeshLNKeZgXUcaEDA6HAjhIz-rALkv26DjDzakoX7KU6mS9vZnFAycfWthlalDf5WGgRp0y3TMrOCn8b4t-spWsWhPuHREI0RhpKI6XFGuNQ24HQRK2BVsYIxxC9SQ~cGHliExgmV~sSO7XMsdwW3an62shgaKHAhCzqRDOwSzvUelnKWcvdkrTjdTbxUKoG94Si~9VUo4mHk-Hr2kiOVyFI0YtCtQU8BxO~FqKqwrDen26iJvmQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0_metallic.png?Expires=1797750022&Signature=d-hRtkmGYrk5L9FfLOEPImXP4J2DXFzXQx5bTtUPJTY7zQaO0UbYDhzY4Ut2zhTbJFTLkD18HAsOkw9N2OXVY48pvGdACtB1oSXZvbqK3WNz9gaRE9GYUuKqfnlGu0KTrF4X2V1q6RnmOKiTNMBQJFTal5LYoCPYx7hb7qnUCRRUpwwxRaUbcwA6f49Sfu9Xx~WftPIx9x8oFqGGecXfd~MwrsLI8RA~A9swNHWYF8T20lPgZbLr0z3tOXoM5OibjjbmpJ8VWCFEypAaJZQ4rhL4JNodgxSSaxydSP3rbyYQxWX3Xu2aqtDMp73~zndcBqPQt7iIhQfBHUAzduTn7Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0_roughness.png?Expires=1797750022&Signature=B1nChX7LSgmfcTqAyPXgfsmov8XRr0tG~MQSbEoMJvIqEcc-yP6QeyLfrd-POKHxIz2R9xAgR2odupd7SZSfPJKBe6EcdpQBSEhZPIiMb8BAcrJ93RoyUP0l9av15sQfk1YlR988QBX2P7fcLgOMCFru7ZPbz2rPYs296p0s8thNaM5nBMGGlKPLKbEWTXvaslmF71qH80axRMU-HgcBVC7r8VqNxZdFM9C18MfxiW4UTw0X6Yx4XUSIHYm4EpnZ3VsnPHGgrQtAWDbsCWik7F3AX0-F1P0WGfQ1GlfgiwHkUqEdpHn-q2R0TaiF3PwfNGfDVw1lMzy5s7SAke~5uA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0_normal.png?Expires=1797750022&Signature=S109In-kQ2kotZpnPsqgYW1Qw-P8TSuZ5HFa5LxNavn8i4Qo6ha1K1L4agT4CK2VYJnYEzNlyd3OZhWMC3L7tyBP8MBdkllfRlCyAuI8PNyS09NT1Vl8xCD5p2CDNQRJL8xLkaIN~C3QqvLo7gZTU5vAk8G7Gzc0lLD4aelLCgl13-BpfEQuacvxICJZje-SNyT0ghD~d1TRFbimgJ~TahGQIbAeSb3rcE7xdY2pAeDQWEgeKMOAZEIuCQDJHlgBp5AeKFu0bEFM~I~Ai27Hg9Pqre87vb29acOY1Em92ff0lPnEjXlugDRh6XFD2WAz1KIxn67M1D-mT~M2SLwC8Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750022703,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-a3cf-779e-970e-efca61b2938c",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "insulated canvas expedition tent with a front flap, guy ropes and snow piled on the roof. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 2423808531,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/model.glb?Expires=1797750022&Signature=SQx-oKr-RRuTCMZ7u8-fIm1DWhNiQRDpcZa7s7i4~a78EN443VKs8lODmquHNDa551jECrfjKbseEUzUJKJ~q6HU96SoRyxf0UxDugTIx5OML02PJjk4afu4MbhWDydR56Gk8kerQXE-69NSUZ9zCFmJdBITuq0CBd9VlxFtMzjeGLu3E5vi8H4Sw5WSpQ8TO~iR3Sjmms7v7drhoY6Ep5-Z6wR1konHgzUilPVryC1GCoKuASZHcvhIUxS1WxM9uGGX5DgOHbDHmCX8kKtQlbr-ewysnj0RRCyZpVJ83FnqKJm5rALxicg07R-ukxp5~afFfDmwtOvgCI3OSU9wRg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/preview.png?Expires=1797750022&Signature=C8m70b0aCfP3V5UhPCWqztT44G5Cak6Eqp6ecSlgg0HD~aE7krSW2rhonhJSH3SapofU9sPLW~osD36FNOeamRR6c6cEc~~rUARENCN1rfYo2zhp3EH7FZohIf1wjdDNyi6vV6ydCTDhnbtJFt1VJ3M309uZ9fN9cErGOA6n75dd8GT8M5aL89oT4YAAMMHpTtDfE0TabmkNODA3t97ORQbvFgGRO2DY4MylsiWxjxI-TX8FQ8X2QSUiMpRZ4yNYyo2gHCPlUeJ5KpQe-yljMBR~bpPJvrIn~jwXtQlYzW6Fl3CYaWPEM9T1mj3ie7ToLoXPz8tCXz1xIJJc~NCnQQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0.png?Expires=1797750022&Signature=QWy1D7jX4A8E-rmrjTMB3LpRur7cJcDzcIh1001LDFbn0LfQLvSSomszPfui49O0t0EAJgC54zIxx-Pzkleejdy~nnSixncm0XxeshLNKeZgXUcaEDA6HAjhIz-rALkv26DjDzakoX7KU6mS9vZnFAycfWthlalDf5WGgRp0y3TMrOCn8b4t-spWsWhPuHREI0RhpKI6XFGuNQ24HQRK2BVsYIxxC9SQ~cGHliExgmV~sSO7XMsdwW3an62shgaKHAhCzqRDOwSzvUelnKWcvdkrTjdTbxUKoG94Si~9VUo4mHk-Hr2kiOVyFI0YtCtQU8BxO~FqKqwrDen26iJvmQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0_metallic.png?Expires=1797750022&Signature=d-hRtkmGYrk5L9FfLOEPImXP4J2DXFzXQx5bTtUPJTY7zQaO0UbYDhzY4Ut2zhTbJFTLkD18HAsOkw9N2OXVY48pvGdACtB1oSXZvbqK3WNz9gaRE9GYUuKqfnlGu0KTrF4X2V1q6RnmOKiTNMBQJFTal5LYoCPYx7hb7qnUCRRUpwwxRaUbcwA6f49Sfu9Xx~WftPIx9x8oFqGGecXfd~MwrsLI8RA~A9swNHWYF8T20lPgZbLr0z3tOXoM5OibjjbmpJ8VWCFEypAaJZQ4rhL4JNodgxSSaxydSP3rbyYQxWX3Xu2aqtDMp73~zndcBqPQt7iIhQfBHUAzduTn7Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0_roughness.png?Expires=1797750022&Signature=B1nChX7LSgmfcTqAyPXgfsmov8XRr0tG~MQSbEoMJvIqEcc-yP6QeyLfrd-POKHxIz2R9xAgR2odupd7SZSfPJKBe6EcdpQBSEhZPIiMb8BAcrJ93RoyUP0l9av15sQfk1YlR988QBX2P7fcLgOMCFru7ZPbz2rPYs296p0s8thNaM5nBMGGlKPLKbEWTXvaslmF71qH80axRMU-HgcBVC7r8VqNxZdFM9C18MfxiW4UTw0X6Yx4XUSIHYm4EpnZ3VsnPHGgrQtAWDbsCWik7F3AX0-F1P0WGfQ1GlfgiwHkUqEdpHn-q2R0TaiF3PwfNGfDVw1lMzy5s7SAke~5uA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-e1e2-708f-9ef3-1de9682dcf8f/output/texture_0_normal.png?Expires=1797750022&Signature=S109In-kQ2kotZpnPsqgYW1Qw-P8TSuZ5HFa5LxNavn8i4Qo6ha1K1L4agT4CK2VYJnYEzNlyd3OZhWMC3L7tyBP8MBdkllfRlCyAuI8PNyS09NT1Vl8xCD5p2CDNQRJL8xLkaIN~C3QqvLo7gZTU5vAk8G7Gzc0lLD4aelLCgl13-BpfEQuacvxICJZje-SNyT0ghD~d1TRFbimgJ~TahGQIbAeSb3rcE7xdY2pAeDQWEgeKMOAZEIuCQDJHlgBp5AeKFu0bEFM~I~Ai27Hg9Pqre87vb29acOY1Em92ff0lPnEjXlugDRh6XFD2WAz1KIxn67M1D-mT~M2SLwC8Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 2000
+  }
+}

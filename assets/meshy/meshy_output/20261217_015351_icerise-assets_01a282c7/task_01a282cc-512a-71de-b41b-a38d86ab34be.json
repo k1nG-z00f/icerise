@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-512a-71de-b41b-a38d86ab34be",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 789166018,
+  "prompt": "deployable energy shield emitter, short tripod base with a glowing projector dish on top. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "deployable energy shield emitter, short tripod base with a glowing projector dish on top. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490760013,
+  "progress": 100,
+  "started_at": 1797490760024,
+  "finished_at": 1797490787851,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/model.glb?Expires=1797749987&Signature=gDL~jSxVaTIkgHYUch~Zi8wsqn136f7BEDzGktRtHi~v~auGzR1pQW75POIw4Cug7A7HwmGzU8uWQHSGREiZRNDUg1nfBt7ruL2BVvvRY4kdS893Mui~wSvY671AYWRWEg5iacohWZ~Qhtoch7X9y5789UsXFWiwKOw672dhqcMegBvjgXQewK1kxBiyZRkEka7bVO2RImxUsuCud2jg1lW6vd0qGDfWX-Qf0bNNOTEwJW8II32JsWYcJUp9AD~fxlxO4MwDPNCymyJ6rRCypxowkaTCFesUhSDvXck6Y-AGVkoXfeoUYiy~nSk1U~QwC-hc4ro794oPvw2lQG1ULA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/preview.png?Expires=1797749987&Signature=jkxB7pRXSum6FRWcQzYKmzg5Ybz5R7G2P9dnFhK0PXGnW~TQz3p~vqz2ZnTDHR4a0adloXbPTBxV2OVSL1zK6JA3V2UqK54~TZqcww6XLAf2IHU~Cs~S2qFdLIhhQZCPe~MLAysQXbfX~ZayXVdSNd2XerdpI-ij5Nx6hMbhDYAaKvG4Kii5dLCq8ugpOCjSlQ3Q94YAw3eW1TRGeJ-NjlgdUv6npEJdZw-z2Gg5JL~-biHPS2KuuAIGScFnbCM5GVjdLLG9KwmEHAFQOkPBv-Hm9oSJ-SaOTWz-KxJ4ET81biNmhWziLCVWeEGt79OlBqNBHltgU-7EIQu8zvF~JA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0.png?Expires=1797749987&Signature=TDnL6zeNQT6kg~9wiZY19PII-sdLApEogne8gcnVYsvOmij27psF0tnX1Sp9d0ECybXnQSBbUqnkHxNegBFNWeArWOpQ4I8fbmn~IbYJ48vCx6jwUZkAY2eSvJEStafQblCP7pR9YuGI~xi8NBtXXOZeY~ZILtavUzhediJezSwIX8T7Fd8i2R38HDwEZva9VGGTKClimXIXs0RdgHvGlgGfWFvbDynofgyv9R~zEgx8pKXxf~mDfzJzi3LLGxuNMUXMlAUrbSK2bjpqEvO4FH-TtnExkDZ66ZxumtdBx4RkndIp3bvpOiXEnPYCaXL1QOLdeozXGHlDG7uLVUU84A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0_metallic.png?Expires=1797749987&Signature=HqC-jMt5y9crnl202vBqMusVqbnEMP3UuBf3Or52z4d0avg5jDB~K54nKyt5UMUh-cuWpcXBedh5CMDyRg13sT6D0TaMrlnE-zFZqAJf-qYLDGp7oI187DaIT~FB50-IGMNLzRV6~KjFv3FqQabWJ7qVkVHkcczMP6dA-YS2ffDEWBFFZuF291Yro89QKeo3O5dZdiLO5uKahH21-ixDhtKxIoUH5WvUNummysUZSHiLA3Fi0C-dIgU2zK~YWwWss7QpTNhBJsJ63bEnBLkJkqRrj9BjvNYHbhgKW~u2gZ7vOKTtAZa792uI6VuRWDcl61r4Mw2-KUfE2Ts7aeYalQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0_roughness.png?Expires=1797749987&Signature=alu846Rwcqby79Iyd~YCMIjOZKZ8-69zRRZMzcoGovOGzFY30AXzmONRjPPin6xHeHmPlRQCxvrWlegm78Dp5b4POwpUz4RX0iz~E1JyRQN6iiSE-3pOlhWxoPiAvdyMyh2BdzIDRuputF-PyNbSDU8FzdmVBxdMwBY7CU6b8T7czo4smd~uayI2UAUNkuEXqwiRTx8yBUTeffNNkY9dPyRSZKYVbcBZJzO5vZ0~QbUgWni9lqYOz0V09Q-Y35-Wx~35RyaCh0I0LTtTQ6e875WzPBFLPI4GuWwMsmQE478duSav0emarlYz6mqdqaaGJW17yvR1blTYkJ1FtJUnKQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0_normal.png?Expires=1797749987&Signature=DA6S3pgPDcwgqg2NBJSl5vP4HPpeOatnswb7rNWrzGqI5EDQ5YB9rsrMzHwjjzkhEo-U7~tb9b~zfQcVpUl6gc2m0s6pJfK0ZuLaCs6yHcNCeiU7SiaenH5adc1fsROFMRMoO57GG5B4aH9yNigGASreQR8xbuRiasSDqEyoP6lA2HibIFWumEbNAfb4BFfo8j5RZKoMReeK5bsb2W-YP1cJZowSNj8Y5EuuRzieyRRQo545SNYD02iAssZfbtDaU3Z46c3hjKPuTXN3jHVdXxjG8RVCaIcUSJFijeHlAwAp5ei0bSuE9~2cc7fYWkrIDd4opC5jKa4vHu~ORGJxRg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749987851,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-20cd-7357-9308-1c4d04cdabf1",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "deployable energy shield emitter, short tripod base with a glowing projector dish on top. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 789166018,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/model.glb?Expires=1797749987&Signature=gDL~jSxVaTIkgHYUch~Zi8wsqn136f7BEDzGktRtHi~v~auGzR1pQW75POIw4Cug7A7HwmGzU8uWQHSGREiZRNDUg1nfBt7ruL2BVvvRY4kdS893Mui~wSvY671AYWRWEg5iacohWZ~Qhtoch7X9y5789UsXFWiwKOw672dhqcMegBvjgXQewK1kxBiyZRkEka7bVO2RImxUsuCud2jg1lW6vd0qGDfWX-Qf0bNNOTEwJW8II32JsWYcJUp9AD~fxlxO4MwDPNCymyJ6rRCypxowkaTCFesUhSDvXck6Y-AGVkoXfeoUYiy~nSk1U~QwC-hc4ro794oPvw2lQG1ULA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/preview.png?Expires=1797749987&Signature=jkxB7pRXSum6FRWcQzYKmzg5Ybz5R7G2P9dnFhK0PXGnW~TQz3p~vqz2ZnTDHR4a0adloXbPTBxV2OVSL1zK6JA3V2UqK54~TZqcww6XLAf2IHU~Cs~S2qFdLIhhQZCPe~MLAysQXbfX~ZayXVdSNd2XerdpI-ij5Nx6hMbhDYAaKvG4Kii5dLCq8ugpOCjSlQ3Q94YAw3eW1TRGeJ-NjlgdUv6npEJdZw-z2Gg5JL~-biHPS2KuuAIGScFnbCM5GVjdLLG9KwmEHAFQOkPBv-Hm9oSJ-SaOTWz-KxJ4ET81biNmhWziLCVWeEGt79OlBqNBHltgU-7EIQu8zvF~JA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0.png?Expires=1797749987&Signature=TDnL6zeNQT6kg~9wiZY19PII-sdLApEogne8gcnVYsvOmij27psF0tnX1Sp9d0ECybXnQSBbUqnkHxNegBFNWeArWOpQ4I8fbmn~IbYJ48vCx6jwUZkAY2eSvJEStafQblCP7pR9YuGI~xi8NBtXXOZeY~ZILtavUzhediJezSwIX8T7Fd8i2R38HDwEZva9VGGTKClimXIXs0RdgHvGlgGfWFvbDynofgyv9R~zEgx8pKXxf~mDfzJzi3LLGxuNMUXMlAUrbSK2bjpqEvO4FH-TtnExkDZ66ZxumtdBx4RkndIp3bvpOiXEnPYCaXL1QOLdeozXGHlDG7uLVUU84A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0_metallic.png?Expires=1797749987&Signature=HqC-jMt5y9crnl202vBqMusVqbnEMP3UuBf3Or52z4d0avg5jDB~K54nKyt5UMUh-cuWpcXBedh5CMDyRg13sT6D0TaMrlnE-zFZqAJf-qYLDGp7oI187DaIT~FB50-IGMNLzRV6~KjFv3FqQabWJ7qVkVHkcczMP6dA-YS2ffDEWBFFZuF291Yro89QKeo3O5dZdiLO5uKahH21-ixDhtKxIoUH5WvUNummysUZSHiLA3Fi0C-dIgU2zK~YWwWss7QpTNhBJsJ63bEnBLkJkqRrj9BjvNYHbhgKW~u2gZ7vOKTtAZa792uI6VuRWDcl61r4Mw2-KUfE2Ts7aeYalQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0_roughness.png?Expires=1797749987&Signature=alu846Rwcqby79Iyd~YCMIjOZKZ8-69zRRZMzcoGovOGzFY30AXzmONRjPPin6xHeHmPlRQCxvrWlegm78Dp5b4POwpUz4RX0iz~E1JyRQN6iiSE-3pOlhWxoPiAvdyMyh2BdzIDRuputF-PyNbSDU8FzdmVBxdMwBY7CU6b8T7czo4smd~uayI2UAUNkuEXqwiRTx8yBUTeffNNkY9dPyRSZKYVbcBZJzO5vZ0~QbUgWni9lqYOz0V09Q-Y35-Wx~35RyaCh0I0LTtTQ6e875WzPBFLPI4GuWwMsmQE478duSav0emarlYz6mqdqaaGJW17yvR1blTYkJ1FtJUnKQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-512a-71de-b41b-a38d86ab34be/output/texture_0_normal.png?Expires=1797749987&Signature=DA6S3pgPDcwgqg2NBJSl5vP4HPpeOatnswb7rNWrzGqI5EDQ5YB9rsrMzHwjjzkhEo-U7~tb9b~zfQcVpUl6gc2m0s6pJfK0ZuLaCs6yHcNCeiU7SiaenH5adc1fsROFMRMoO57GG5B4aH9yNigGASreQR8xbuRiasSDqEyoP6lA2HibIFWumEbNAfb4BFfo8j5RZKoMReeK5bsb2W-YP1cJZowSNj8Y5EuuRzieyRRQo545SNYD02iAssZfbtDaU3Z46c3hjKPuTXN3jHVdXxjG8RVCaIcUSJFijeHlAwAp5ei0bSuE9~2cc7fYWkrIDd4opC5jKa4vHu~ORGJxRg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

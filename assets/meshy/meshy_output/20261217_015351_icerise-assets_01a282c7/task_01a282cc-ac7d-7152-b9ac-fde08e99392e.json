@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-ac7d-7152-b9ac-fde08e99392e",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1036223472,
+  "prompt": "deployable healing beacon, slim metal pole on a weighted base with a glowing green medical light ring at the top. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "deployable healing beacon, slim metal pole on a weighted base with a glowing green medical light ring at the top. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490783823,
+  "progress": 100,
+  "started_at": 1797490783829,
+  "finished_at": 1797490806902,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/model.glb?Expires=1797750006&Signature=CiAQw2JKxJF01V2mN3DTvhPeTXBr7sEKSXoVpnQmvSfbLtpdaL1C1QS6hHyxtXM3Mxo0XjZEOIb6BUEGVAeRIe27INMXv0c-mROIvDOBWt95p-WwLZOQokhcDNaHNnfRLqJ8oJUP1OwWdZh8jxDgiCNVwkTbZiIwtXlxYa7sEEqjlz9CeIlvCkW0XjTesz-14bsykKQA~epH6snPYXSN5bwGVX0Cj~t7FXzQHkeDsTWCkpbQBsCeLWtMlFWProkJQT6A8GaOvGsTkXJuKhW5tjY4vDvyzj4xoYqcQ0ZRBDgcwASEaLBqrKnXCaRBHcgxtjlE3NIqjaasgjYANwCN2Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/preview.png?Expires=1797750006&Signature=lJWj-0tMKjuhlYfSKWoCe4b4EVqlQx36gxQ38rZ11LpTwYLfsFdqbarB~AnigDxJer1bB3wdMyUV0up7wxOd7mAbESbKHuFuUslMkHPeEkb~E-xcL3WvtMqg8CDntZit5oIc6VbDxsArEb8Ub3f4f57iyQ9JUlF5EZQy0LP6L4Jkmt2r7Akq1qRPhNzELZNlcs3slvJYdfouh9Zsiig7aNhy9zbJZhM85izKjszFndnlzyAk8yOHK2re8CZIq4jvH~MQnV1rD~NydEzj5AwaVjrpRlFdj0KA-1Yz830F37K3AT7l-4V5nfdRvESWpiOQkppbXplaHTzovP4Um2OJrg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0.png?Expires=1797750006&Signature=S2bg6dtBNGpVCy2Bl~~BsEaUpW7LfdVqmQpHe02a3YTDWv3Mi4oPgQD4Py~y4QRloU87TNh~C2VJXOxVHKyx8iefq3OAIET37BGHxV~UbUQkQ91HG~iOehjNoU5h1CMP0jzsPt1nFwkncbwF8rh~J0KxhhCja0xlLCpICQj1WFaCBfdsHkCfv-~Gqem-NJxIi2-yHikSyn~y4cPeFwbUSrnFpWqMdHY~gBwJ8K85H~p~oTirjJiJhkiJGuOqn3LeQ6YBS8ivfMRq1XYbqaWV~hFv2Cd4rjuIfRHA3kQXF-vbnxvepYFlqVQ3uImQ-NrKuUgZA-AkdBKJN12GUMYjpg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0_metallic.png?Expires=1797750006&Signature=Kqz5y6aOWGc6P-WEvveLuVWGT8vbKrcxQUdCe0Lv-VqQc7KpoBwhyyoMt62DL7kucReSGkP1WxWO5y590XJEtajRmi-mYnHXKrHVQxt-rFXo~gsOlx4Zn8cenwneAhWKKlUdikFq4zRyO4Wezc9qsmmhagVjNvA3i-ohzTrM1YYazkD-ctrFmm6Apebw-Cng4mtD34SmkJinsit95zgDOuqmiJkLF8OWLqPV4TzQwgKNwwQctJwvoC9yxwrY6j8kVdqbi5D~22ZaZzXKV~ywOiXSMXa4p8iZsh43im6MkZN2YnHMqgQtje9z7i0iScSJvXNKpBAzbQAbXYzzUSNqew__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0_roughness.png?Expires=1797750006&Signature=eM6Sl3TU6zKyoZcDtIQk2fh~sSWb119zmsupLfxjyBalfRnXm8~0bm2OB79Cq2HBmY2xDw58jH6nvyp2xvonYfkhf6WpH6VTuPfhLeYOMz-PWwgxw1YIPjyj0FTwXVg5ZVVHeZbUa45obZaVJcsnmdy4z-pgtGPoRbCzATVmPXuXoMxI7-i1nLNhLMYtTwUAzP~G5~ZxbLh75ChpoVf-C5s4wPB0W4xiUk2OEEJpCcoPzUk80fRhbas5~rvPVjw6jSIS~mTFTfmDJix9to6wu6P8IVTx3f~FYY-kf1VkSaRUc7x7o3uR5ainvznT-auABlHZWnfztcDC15yl6vtQ-A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0_normal.png?Expires=1797750006&Signature=G~kkZ36~C172ZDulrIj9I8hw48ajoBCfVb9w2jEobM422bQrDFgyzjjIXDHQQViXbJsJmm4o42othFj4Gf7Jmb4BIrLSp3G2jFcuS5yO851CeThiW9OuVH9bsUuIsHkrQzhvV8LtZAp-1HTXnIvlkpWtlqUDfDmTomiRwYnm7H5lHO41o6e7nJv6GjCyApsRn~pgm21EcakiK-yE2Fiyf8KePa-T~yyZjLXZ9iSM3pv6f88-9Yty~u021HIdZdwbyDKXGrAdSA5Q7ImuSXNQVoA~8fP5Vy6Enh5hH7DiUXra5166ejC6wnzNw6oN3AQ1ktHoDJUTatk2aikDeunWqA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750006902,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-6d5f-72b4-ac17-d4373c478990",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "deployable healing beacon, slim metal pole on a weighted base with a glowing green medical light ring at the top. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 1036223472,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/model.glb?Expires=1797750006&Signature=CiAQw2JKxJF01V2mN3DTvhPeTXBr7sEKSXoVpnQmvSfbLtpdaL1C1QS6hHyxtXM3Mxo0XjZEOIb6BUEGVAeRIe27INMXv0c-mROIvDOBWt95p-WwLZOQokhcDNaHNnfRLqJ8oJUP1OwWdZh8jxDgiCNVwkTbZiIwtXlxYa7sEEqjlz9CeIlvCkW0XjTesz-14bsykKQA~epH6snPYXSN5bwGVX0Cj~t7FXzQHkeDsTWCkpbQBsCeLWtMlFWProkJQT6A8GaOvGsTkXJuKhW5tjY4vDvyzj4xoYqcQ0ZRBDgcwASEaLBqrKnXCaRBHcgxtjlE3NIqjaasgjYANwCN2Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/preview.png?Expires=1797750006&Signature=lJWj-0tMKjuhlYfSKWoCe4b4EVqlQx36gxQ38rZ11LpTwYLfsFdqbarB~AnigDxJer1bB3wdMyUV0up7wxOd7mAbESbKHuFuUslMkHPeEkb~E-xcL3WvtMqg8CDntZit5oIc6VbDxsArEb8Ub3f4f57iyQ9JUlF5EZQy0LP6L4Jkmt2r7Akq1qRPhNzELZNlcs3slvJYdfouh9Zsiig7aNhy9zbJZhM85izKjszFndnlzyAk8yOHK2re8CZIq4jvH~MQnV1rD~NydEzj5AwaVjrpRlFdj0KA-1Yz830F37K3AT7l-4V5nfdRvESWpiOQkppbXplaHTzovP4Um2OJrg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0.png?Expires=1797750006&Signature=S2bg6dtBNGpVCy2Bl~~BsEaUpW7LfdVqmQpHe02a3YTDWv3Mi4oPgQD4Py~y4QRloU87TNh~C2VJXOxVHKyx8iefq3OAIET37BGHxV~UbUQkQ91HG~iOehjNoU5h1CMP0jzsPt1nFwkncbwF8rh~J0KxhhCja0xlLCpICQj1WFaCBfdsHkCfv-~Gqem-NJxIi2-yHikSyn~y4cPeFwbUSrnFpWqMdHY~gBwJ8K85H~p~oTirjJiJhkiJGuOqn3LeQ6YBS8ivfMRq1XYbqaWV~hFv2Cd4rjuIfRHA3kQXF-vbnxvepYFlqVQ3uImQ-NrKuUgZA-AkdBKJN12GUMYjpg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0_metallic.png?Expires=1797750006&Signature=Kqz5y6aOWGc6P-WEvveLuVWGT8vbKrcxQUdCe0Lv-VqQc7KpoBwhyyoMt62DL7kucReSGkP1WxWO5y590XJEtajRmi-mYnHXKrHVQxt-rFXo~gsOlx4Zn8cenwneAhWKKlUdikFq4zRyO4Wezc9qsmmhagVjNvA3i-ohzTrM1YYazkD-ctrFmm6Apebw-Cng4mtD34SmkJinsit95zgDOuqmiJkLF8OWLqPV4TzQwgKNwwQctJwvoC9yxwrY6j8kVdqbi5D~22ZaZzXKV~ywOiXSMXa4p8iZsh43im6MkZN2YnHMqgQtje9z7i0iScSJvXNKpBAzbQAbXYzzUSNqew__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0_roughness.png?Expires=1797750006&Signature=eM6Sl3TU6zKyoZcDtIQk2fh~sSWb119zmsupLfxjyBalfRnXm8~0bm2OB79Cq2HBmY2xDw58jH6nvyp2xvonYfkhf6WpH6VTuPfhLeYOMz-PWwgxw1YIPjyj0FTwXVg5ZVVHeZbUa45obZaVJcsnmdy4z-pgtGPoRbCzATVmPXuXoMxI7-i1nLNhLMYtTwUAzP~G5~ZxbLh75ChpoVf-C5s4wPB0W4xiUk2OEEJpCcoPzUk80fRhbas5~rvPVjw6jSIS~mTFTfmDJix9to6wu6P8IVTx3f~FYY-kf1VkSaRUc7x7o3uR5ainvznT-auABlHZWnfztcDC15yl6vtQ-A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-ac7d-7152-b9ac-fde08e99392e/output/texture_0_normal.png?Expires=1797750006&Signature=G~kkZ36~C172ZDulrIj9I8hw48ajoBCfVb9w2jEobM422bQrDFgyzjjIXDHQQViXbJsJmm4o42othFj4Gf7Jmb4BIrLSp3G2jFcuS5yO851CeThiW9OuVH9bsUuIsHkrQzhvV8LtZAp-1HTXnIvlkpWtlqUDfDmTomiRwYnm7H5lHO41o6e7nJv6GjCyApsRn~pgm21EcakiK-yE2Fiyf8KePa-T~yyZjLXZ9iSM3pv6f88-9Yty~u021HIdZdwbyDKXGrAdSA5Q7ImuSXNQVoA~8fP5Vy6Enh5hH7DiUXra5166ejC6wnzNw6oN3AQ1ktHoDJUTatk2aikDeunWqA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

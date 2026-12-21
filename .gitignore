@@ -1,0 +1,22 @@
+# GD-Sync API keys. Never commit these.
+addons/GD-Sync/keys.cfg
+
+# Godot editor cache / imported data (regenerated on open)
+.godot/
+*.TMP
+*.tmp
+
+# Export output and logs
+/builds/
+/export/
+*.log
+
+# Secrets
+.env
+.env.*
+
+# OS junk
+__MACOSX/
+.DS_Store
+Thumbs.db
+desktop.ini

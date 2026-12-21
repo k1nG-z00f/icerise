@@ -1,0 +1,45 @@
+{
+  "id": "01a282bb-599f-7596-a534-424d6566427a",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2831993502,
+  "prompt": "hostile frost raider bandit, patched scrap-metal armour plates over ragged layered furs, cracked visor helmet with red glowing eye slit, belts and pouches, full body, A-pose. Stylized sci-fi game character for a frozen frontier world, hand-painted look, chunky readable silhouette, worn painted metal with frost accents",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797489648034,
+  "progress": 100,
+  "started_at": 1797489648041,
+  "finished_at": 1797489712813,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-599f-7596-a534-424d6566427a/output/model.glb?Expires=1797748912&Signature=blp1ptbUXQqCamDM2bShGHjl1RJH9GrEQVlR07DfsPPkQzdkSkV2WViFnpnrLjMVIPM-RK1I-ADqVh1OI3ZKXLafKYCHJ6yotwSy7coMSg71E0Z58en7oHPlzvg5RVgEdNd1UpUxBjVbEciOjQ0jdlFO5CquPdd40CdUwVDw0KcKGoEHXfNM4GhTIYUmSfY~cC~AN08bQHe~8uyE-RqQww~4P1-ybVifyWh-nxov-DyC3awrcu2aPd29Zrt3-tbnQDejBba0fcE8h7sIFJkRj81BO2T256gppIZm6VPCioVjYmNPGY~o8XNGRdXMtZwCFM4Dn-fj0iBvRgD7KlfssQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-599f-7596-a534-424d6566427a/output/preview.png?Expires=1797748912&Signature=JiXT-tztCBlUXSaMOLcqcTkD6gzFzUJYStxhnZVEKhYIZWOdWpvqxARPaePuAplPD8bCb0DABo9eYxCRbhaQLLeR29LskmIsz1rFUspV49yx37qhPIS3A~B0ya66tN4Y3UBFc1ZkcfuFZ0FLazB5YzuZDnj8KwiZFqE5S8tuS7CEJeF6IgyV204iy0YJQIYc1iG3zUYDblIxtqFqVkERANhsCdKxN2aYjyZigt0ATg8doLAw-2kUPvB-h-BnKKOOZxJ2VQjlHlLFzQVD3R33Vy3Q-r7S7BZcTQ~Vvb-XXS9K2LFq-3nD0vd3fW4eGQ0pnpmW88teHm~NHQmL2f1dmQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797748912813,
+  "input": {
+    "mode": "preview",
+    "pose_mode": "a-pose",
+    "prompt": "hostile frost raider bandit, patched scrap-metal armour plates over ragged layered furs, cracked visor helmet with red glowing eye slit, belts and pouches, full body, A-pose. Stylized sci-fi game character for a frozen frontier world, hand-painted look, chunky readable silhouette, worn painted metal with frost accents",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 15000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2831993502,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-599f-7596-a534-424d6566427a/output/model.glb?Expires=1797748912&Signature=blp1ptbUXQqCamDM2bShGHjl1RJH9GrEQVlR07DfsPPkQzdkSkV2WViFnpnrLjMVIPM-RK1I-ADqVh1OI3ZKXLafKYCHJ6yotwSy7coMSg71E0Z58en7oHPlzvg5RVgEdNd1UpUxBjVbEciOjQ0jdlFO5CquPdd40CdUwVDw0KcKGoEHXfNM4GhTIYUmSfY~cC~AN08bQHe~8uyE-RqQww~4P1-ybVifyWh-nxov-DyC3awrcu2aPd29Zrt3-tbnQDejBba0fcE8h7sIFJkRj81BO2T256gppIZm6VPCioVjYmNPGY~o8XNGRdXMtZwCFM4Dn-fj0iBvRgD7KlfssQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-599f-7596-a534-424d6566427a/output/preview.png?Expires=1797748912&Signature=JiXT-tztCBlUXSaMOLcqcTkD6gzFzUJYStxhnZVEKhYIZWOdWpvqxARPaePuAplPD8bCb0DABo9eYxCRbhaQLLeR29LskmIsz1rFUspV49yx37qhPIS3A~B0ya66tN4Y3UBFc1ZkcfuFZ0FLazB5YzuZDnj8KwiZFqE5S8tuS7CEJeF6IgyV204iy0YJQIYc1iG3zUYDblIxtqFqVkERANhsCdKxN2aYjyZigt0ATg8doLAw-2kUPvB-h-BnKKOOZxJ2VQjlHlLFzQVD3R33Vy3Q-r7S7BZcTQ~Vvb-XXS9K2LFq-3nD0vd3fW4eGQ0pnpmW88teHm~NHQmL2f1dmQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 15000
+  }
+}

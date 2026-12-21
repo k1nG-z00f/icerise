@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-bc78-76bf-8871-0f56dae67f93",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1758403540,
+  "prompt": "tall lattice radio relay mast with dish antennas and blinking lights, guy wires, concrete footing. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "tall lattice radio relay mast with dish antennas and blinking lights, guy wires, concrete footing. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490787878,
+  "progress": 100,
+  "started_at": 1797490787887,
+  "finished_at": 1797490810600,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/model.glb?Expires=1797750010&Signature=X7h2S5w0f7RGFgxJQ8ntcd0KQ7IBiBqho-4LuYm8P1YG1-D8r9ihhl134i8MXcTugTbVotzRSURror5VQYORKp9QqOQzwRSCzCcYcuWHKLCuXxobJpASla621y5A1j6-AIv-xc4nQRq7DdPkZf~Bge9fTYo47U3EQepV2hRhretHdhsKjR7SodiwWlZEutr1ILDsR9ZkD7KIHEnOnsVzuQ~N2-LrYRwpxbKiRHJkb9646NVy4kc39WThxbCwUqgIi7YugaDnycHwrPqCgPEl1IxpwoPmqbLt-0QFb71~IL1j9gniKyrNeQMd23jl~FaTzOxhWtj4xb7kVnqx3ZSqMA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/preview.png?Expires=1797750010&Signature=iFDNKUml76Sf4dt184SlVE2XJc5qpGfJxNdS6C8xdAFGPBNyXepfbQ4z3A~qSw-HitEw8BEw90VOKFvwFGW8N0Vx4kbb378gDfgJp26FZ479frmxK1FsGbxhw79sYd~oJ6vWH8~b6arIbTxiu2J7mKHofNY4ELxriAA6evMMSMuDDvb~H~agGpYV5vURsNRng6Q44kdAupm3e3ApwpYSoRPwivdm14ByxxnmIKnvd~aihN~uSYJtcfpUeTN9sWt2Agn5Wla~J1apuQQtTliZ1zbRYfh6d7R-troVP8jgY-8yt779CNPwWT8Aa9VmqzD4H3gq7erhDkHnzxbbZEF65w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0.png?Expires=1797750010&Signature=pFjveM-Qocpcq8IKIpUPC5aONXSLcKqlfUBJeZ57Ypq5IvI2V8KIiifaPdHjogYJ0WCIz5gkmlKAzw0zxms4g9Atc8uay1ntWe5e91CYxWgUyYwwrufVTMA4ScVh-zSxovqmsMNOIheGg7HLLZTW2M15DT5D1OZBUmWCIhNu1YWhz1WsrvEJXJNJigGrKtK4x7l5VklTyq1gk9S2bsWnAKKWUUQ2QRhqbNwdfErpeJImHluqgnIJzYKPxV6ZA4b2zTmr2~TZF9sl9-dUBYWodsu60KRJ9MQUGGFX2hQoK4rCVTT8A5gdHs1gHD~Sjl~WsJOWIrmqQ~P0o6qb193PCA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0_metallic.png?Expires=1797750010&Signature=fqCq02BggfTsQ1EKcmVla1cTPTLeQ4XfzjVwsJNhYluzuOoYNNlMzjgPjGWwed2xu2QXXETUZ~2RkImhANkaHnHU8UfoqItl0fbqUj5h4TqWQz19QI0FkDVugmcQPx8JwtCb77t4-eg90M23f~92dqxcgGstJw5fuEGKHKx75MuXH3a-9aXJXGVMpvBLcYTXyvlVRtwizEM0Py9fg7zdYqvNc5ReV3PIm35AC0Tlo7ComTRMU0PRClUhDuSvQrRzTR~YGs7QibULQbLvVH-WlpZAxuYisLK4h2jlu7nHEo2F91VGpSIdXjqo5F6nQ34lOxPUgjr2i8OtgT5sPbpGJA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0_roughness.png?Expires=1797750010&Signature=ZFv3CJjv3Tk5odNZf3l-1cKfyeP9WZQ8l-z49TNcVW7KqV1j-oPm9c6DFHp4yLFmezoAPDm8kxhW6h-dESa-hGIMlp8zWyKOYL6hh1PMIjeGfbJnPfk6NynFSfQwOXni9qGmkOan~zTifiyLXiz4S28p8xtxfSRlvwGLCTeFEkpBMZ1GUwb7RAfTq3vd-5hSQ66wLZuTjXsGRH2KBZERWcXpHd5UvdMMujyrb-nBRBpUo13U479WMxaOgck~jBqR4fQyLFZkHnnMhkuVHLb97S1C4TAgg5zY~PSCcVWaS~AXzZqTfHZxsiLOrIfj7Tb6CV0zBUE3BzJMI6otNFRLjg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0_normal.png?Expires=1797750010&Signature=gMiv6JjBAJUqAAYV3fXh4C6gRV1JfDgyF45C3pkECRBn5AHXbGAEGQDl7m1jAQdgNUjq9zP9TtR9AEIGpm65lKC75FyBrxfL48eRU-M0OEQpcOmn1POWgynvb8Tw3~bj6Hr3eWhKCDTzpGQPrSgjz1Nqmg6I2CeqXbuR1V6XFuxsku--rNvhmZWItL9deVVez6NcPJSd7fTv0R0dr4lr5WRj5xXg1DVE0NUsqwpZpecqcv22prV64JFdGFOzsgokLSTnY3l9SrN-bLOfAlC~veuEIMKO-9jqykQ2GreUv-bIphnA5Vrv9UgZT7Z0kpWJHT-PltqjYXMSnG0JLjNimg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750010600,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-7f9d-7219-8c04-cd836e945474",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "tall lattice radio relay mast with dish antennas and blinking lights, guy wires, concrete footing. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 1758403540,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/model.glb?Expires=1797750010&Signature=X7h2S5w0f7RGFgxJQ8ntcd0KQ7IBiBqho-4LuYm8P1YG1-D8r9ihhl134i8MXcTugTbVotzRSURror5VQYORKp9QqOQzwRSCzCcYcuWHKLCuXxobJpASla621y5A1j6-AIv-xc4nQRq7DdPkZf~Bge9fTYo47U3EQepV2hRhretHdhsKjR7SodiwWlZEutr1ILDsR9ZkD7KIHEnOnsVzuQ~N2-LrYRwpxbKiRHJkb9646NVy4kc39WThxbCwUqgIi7YugaDnycHwrPqCgPEl1IxpwoPmqbLt-0QFb71~IL1j9gniKyrNeQMd23jl~FaTzOxhWtj4xb7kVnqx3ZSqMA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/preview.png?Expires=1797750010&Signature=iFDNKUml76Sf4dt184SlVE2XJc5qpGfJxNdS6C8xdAFGPBNyXepfbQ4z3A~qSw-HitEw8BEw90VOKFvwFGW8N0Vx4kbb378gDfgJp26FZ479frmxK1FsGbxhw79sYd~oJ6vWH8~b6arIbTxiu2J7mKHofNY4ELxriAA6evMMSMuDDvb~H~agGpYV5vURsNRng6Q44kdAupm3e3ApwpYSoRPwivdm14ByxxnmIKnvd~aihN~uSYJtcfpUeTN9sWt2Agn5Wla~J1apuQQtTliZ1zbRYfh6d7R-troVP8jgY-8yt779CNPwWT8Aa9VmqzD4H3gq7erhDkHnzxbbZEF65w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0.png?Expires=1797750010&Signature=pFjveM-Qocpcq8IKIpUPC5aONXSLcKqlfUBJeZ57Ypq5IvI2V8KIiifaPdHjogYJ0WCIz5gkmlKAzw0zxms4g9Atc8uay1ntWe5e91CYxWgUyYwwrufVTMA4ScVh-zSxovqmsMNOIheGg7HLLZTW2M15DT5D1OZBUmWCIhNu1YWhz1WsrvEJXJNJigGrKtK4x7l5VklTyq1gk9S2bsWnAKKWUUQ2QRhqbNwdfErpeJImHluqgnIJzYKPxV6ZA4b2zTmr2~TZF9sl9-dUBYWodsu60KRJ9MQUGGFX2hQoK4rCVTT8A5gdHs1gHD~Sjl~WsJOWIrmqQ~P0o6qb193PCA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0_metallic.png?Expires=1797750010&Signature=fqCq02BggfTsQ1EKcmVla1cTPTLeQ4XfzjVwsJNhYluzuOoYNNlMzjgPjGWwed2xu2QXXETUZ~2RkImhANkaHnHU8UfoqItl0fbqUj5h4TqWQz19QI0FkDVugmcQPx8JwtCb77t4-eg90M23f~92dqxcgGstJw5fuEGKHKx75MuXH3a-9aXJXGVMpvBLcYTXyvlVRtwizEM0Py9fg7zdYqvNc5ReV3PIm35AC0Tlo7ComTRMU0PRClUhDuSvQrRzTR~YGs7QibULQbLvVH-WlpZAxuYisLK4h2jlu7nHEo2F91VGpSIdXjqo5F6nQ34lOxPUgjr2i8OtgT5sPbpGJA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0_roughness.png?Expires=1797750010&Signature=ZFv3CJjv3Tk5odNZf3l-1cKfyeP9WZQ8l-z49TNcVW7KqV1j-oPm9c6DFHp4yLFmezoAPDm8kxhW6h-dESa-hGIMlp8zWyKOYL6hh1PMIjeGfbJnPfk6NynFSfQwOXni9qGmkOan~zTifiyLXiz4S28p8xtxfSRlvwGLCTeFEkpBMZ1GUwb7RAfTq3vd-5hSQ66wLZuTjXsGRH2KBZERWcXpHd5UvdMMujyrb-nBRBpUo13U479WMxaOgck~jBqR4fQyLFZkHnnMhkuVHLb97S1C4TAgg5zY~PSCcVWaS~AXzZqTfHZxsiLOrIfj7Tb6CV0zBUE3BzJMI6otNFRLjg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-bc78-76bf-8871-0f56dae67f93/output/texture_0_normal.png?Expires=1797750010&Signature=gMiv6JjBAJUqAAYV3fXh4C6gRV1JfDgyF45C3pkECRBn5AHXbGAEGQDl7m1jAQdgNUjq9zP9TtR9AEIGpm65lKC75FyBrxfL48eRU-M0OEQpcOmn1POWgynvb8Tw3~bj6Hr3eWhKCDTzpGQPrSgjz1Nqmg6I2CeqXbuR1V6XFuxsku--rNvhmZWItL9deVVez6NcPJSd7fTv0R0dr4lr5WRj5xXg1DVE0NUsqwpZpecqcv22prV64JFdGFOzsgokLSTnY3l9SrN-bLOfAlC~veuEIMKO-9jqykQ2GreUv-bIphnA5Vrv9UgZT7Z0kpWJHT-PltqjYXMSnG0JLjNimg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 4968
+  }
+}

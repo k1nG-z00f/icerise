@@ -1,0 +1,45 @@
+{
+  "id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1167821073,
+  "prompt": "rugged female frontier scavenger in insulated padded cold-weather armour, compact jetpack on the back, fur-lined hood down, goggles on forehead, utility belt, gloves, boots, full body, A-pose. Stylized sci-fi game character for a frozen frontier world, hand-painted look, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797489627492,
+  "progress": 100,
+  "started_at": 1797489627504,
+  "finished_at": 1797489698244,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-0717-7011-8a4a-4a96e9612b0c/output/model.glb?Expires=1797748898&Signature=WzKPf3B9BTLWc5eX9lS1yhhc0VlUgJewLvW864JNqeAN9iB4CRNPjAgvnPJO4BQ0c3g~AQFsQak5ge4ZE72jKBqoRlyYQXdwILK2PUnVPzGh0iR2x6ct4tbORJf25P2gBGdFtDNbf~FAV9NAqNInL0o7LtwC4EcoQEXvanfDvzjKmZC4y88191XFdB~dhq-cSfrxEdJlQobEZgNSXn-GlKu0XrA3S9W547bzbF5H5RSJIY3CoAy9xoDn4KbXBjzDE0P3XAwHls98k1rbyDQBtjyv6FidIQ7SHaW0CuMsXynj7Q5Kga5KAtp0DNGuexcLDB2Zi5jXzMIPadbWahs5~w__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-0717-7011-8a4a-4a96e9612b0c/output/preview.png?Expires=1797748898&Signature=nfuW2CcwxhdAR6c3pEn6vCtS6A84oHRW-1odKbXtL6krTMqFaynRRBZLd5KqbQe~ejhrQoWnOYMUct3azabxLFAmq2jodoeGLUyzCNW-eRgIiWjZJEn4s~AR8WKSPjWHVUVGEtm3HMa6B7neXmjVAYeqbyAvBmZxbKMVU1T1De1oAsDrOEsAVKX0PpiLrFhjOnWNTR99kXBXn~PgjaZ9HtWdJuIQXTnDkSvd~eEgSMYiqf04WHQfmZ9B0RUIuS~jqbLR84svfUiLsoeEvM3Ab2OvjHGlenGCcQeIyllPDwyYXxxrHH-AjIhFSBSbGeGnRkUxT9m6S8b8aFv0Gyf6jg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797748898244,
+  "input": {
+    "mode": "preview",
+    "pose_mode": "a-pose",
+    "prompt": "rugged female frontier scavenger in insulated padded cold-weather armour, compact jetpack on the back, fur-lined hood down, goggles on forehead, utility belt, gloves, boots, full body, A-pose. Stylized sci-fi game character for a frozen frontier world, hand-painted look, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 20000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1167821073,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-0717-7011-8a4a-4a96e9612b0c/output/model.glb?Expires=1797748898&Signature=WzKPf3B9BTLWc5eX9lS1yhhc0VlUgJewLvW864JNqeAN9iB4CRNPjAgvnPJO4BQ0c3g~AQFsQak5ge4ZE72jKBqoRlyYQXdwILK2PUnVPzGh0iR2x6ct4tbORJf25P2gBGdFtDNbf~FAV9NAqNInL0o7LtwC4EcoQEXvanfDvzjKmZC4y88191XFdB~dhq-cSfrxEdJlQobEZgNSXn-GlKu0XrA3S9W547bzbF5H5RSJIY3CoAy9xoDn4KbXBjzDE0P3XAwHls98k1rbyDQBtjyv6FidIQ7SHaW0CuMsXynj7Q5Kga5KAtp0DNGuexcLDB2Zi5jXzMIPadbWahs5~w__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bb-0717-7011-8a4a-4a96e9612b0c/output/preview.png?Expires=1797748898&Signature=nfuW2CcwxhdAR6c3pEn6vCtS6A84oHRW-1odKbXtL6krTMqFaynRRBZLd5KqbQe~ejhrQoWnOYMUct3azabxLFAmq2jodoeGLUyzCNW-eRgIiWjZJEn4s~AR8WKSPjWHVUVGEtm3HMa6B7neXmjVAYeqbyAvBmZxbKMVU1T1De1oAsDrOEsAVKX0PpiLrFhjOnWNTR99kXBXn~PgjaZ9HtWdJuIQXTnDkSvd~eEgSMYiqf04WHQfmZ9B0RUIuS~jqbLR84svfUiLsoeEvM3Ab2OvjHGlenGCcQeIyllPDwyYXxxrHH-AjIhFSBSbGeGnRkUxT9m6S8b8aFv0Gyf6jg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 20000
+  }
+}

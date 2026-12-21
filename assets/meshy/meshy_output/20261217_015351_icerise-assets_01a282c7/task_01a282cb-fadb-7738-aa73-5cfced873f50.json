@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-fadb-7738-aa73-5cfced873f50",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2211915417,
+  "prompt": "curved armour plating piece, layered metal plates with bolts and a painted stripe, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "curved armour plating piece, layered metal plates with bolts and a painted stripe, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490738771,
+  "progress": 100,
+  "started_at": 1797490738778,
+  "finished_at": 1797490776076,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/model.glb?Expires=1797749976&Signature=q1-nL1s3ZlHcLriSbjE3h2Zu4dDKVFri5~LpXzdnhQi-c1rVMVPvWhBP8xXnsc1XQX1zd9xwq6sBCC8xcpGZDVOaHk9wwShL5zw4mDnAm0d2U-NUgd0Py039E0EnWVgejEH2e2SZvDxvWwKrQTbuu3C0jUwtDUhXRsv3XRERa2J4IzTgkRFyMuRgmH1wET07KtNlO0bTq-6jB5ZUJ4dUrRvx1q~O4ZFBLxA4xGZn0K4SGVPC6EP3Aevlg6edNOy0N1XN0P1-xDcM-qawQ7wcgKg8Pvz8HLeWplD91APMEBhSHj8lFPUlISji3f8pItkb6e5A5vH5Sr4EWq3z74~HNg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/preview.png?Expires=1797749976&Signature=et76ZmCE5s7LyFmN77jXGy8RTkqahJVwySLm-4Fc~8I-2nRTeiKQHNRDBr32g9HX758094FO7H0o0yGjrVCz2maJSwtKJj06toddzol~pY8oPYpabwcSAeT-sWmL6xCUSGHBmPqRxxpfjY-xfj3UHrYrtQ0nN8YPuxV-DaTMCllBt9B1aA6n5vPtLYUGvohS2Do6dB85K51gmsIOrHNm4FgBlMBwthDoJ-mgHtOPc9XhfhjHQ19UiXdnREDxHo1mcRx0FahwNJATExdQZ~mVToPmwrISTPd8XDWQXYOTFQgkfEAiecQAda~5cs30BXCrJ~3X95XwmvnSRN3ZIJUhvw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0.png?Expires=1797749976&Signature=DwLzSUkuDzcN4xJhABVsryFy-sXuq2p~vbNUbNlKcxLF3qz0FBNzorH7iqP7ZcVJqzaLLurnnDKbv97RqcHHkICggEhMATBO42afW8GY~6-jmjAWHdAPvQdoSxqM89nGwYlDVank9miMeVwl-MipLouf1q78uXbfn3zROEUoVgB9BfF5ALprmZhu4arpmWecM7lymByDQUObk~3PHOJA~IU0~JC2r9Ielwssxq3IcxtqHrKo80qnPrOiUjQkSAEgn8TEdYgJWN54J4XEsH-hs4xljISNo8uGbF4Sq8GbVC4wopCNAvOoER6Jw9996UK2B-rS2hMgqZ7gRz1BfymcTA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0_metallic.png?Expires=1797749976&Signature=fV3i-fiTml1HWTY1bl6PVKLD9zwvc550e5OT1f1uoBnNTMTJO9h76K1sp-yXKipztb8D64lPtnYkNFRNNZpZd4Ji~ag9hPWRJn5cedQfCN71m0AqaKmyUlSvaT~MboYnRqVF5q39XsbHlS5j8WQHa-2h7XGYkuhu9SBHRzi--vZvkyzXAJ0DImypbPeuAkRkPBxfFuv2jo5tD37n4NARByfmibXlXijcOCRzv-iRQG-pF~p08jyWHCvqvq0CpxH4YWpwonXx~S0mx2zBZ44NqkM9kI7x-q-svUtFpRbf2FZZPT7blur2Yz2mKhKWBwPwLjiB9rtZHP1Dc40WmLZHPw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0_roughness.png?Expires=1797749976&Signature=J62vf-1cVN7J~EquHLLv7dpmmginjertB96kL7X2s-SBJ3cNrR0tKMZhvES8EsZZOY31KSvp~AKQYPEUrwtvoAm5SQPZR1bhoV1npI0m-6Tja4n55WoRzQtgy3qqZqnM0oGS6iZfKficEAGFsXwUmyDz53ihrF81bvULmDlWYvL62e-z~IqTYWqLXI3EDevPNiL7ryS0BykhVdRjTx3D9FyeGHrUKMxBV~zBzQjph4oeQ4tPB28pCcgdFhdkbtAN26XDFI9QBmb9yUBWfEkwy8UE2Bfb-JT35jELUDRrVw5lRV0mVZlZRu7Fg33J3eHDz4b3mYztesIucxzZmb-dqg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0_normal.png?Expires=1797749976&Signature=LMthDh4S4zILprmNdJ6crd5TOGwDTKogW9EF5MzrOghcfdPEzKd8OO5dYr~FdCyFehpka5QOxRogzBPEloYiQtw-tLhdPA9~blagrvb5KmXOOjCWapU9fn-aRnPOs5--SSv3c4Kw-uyeBgV0VgV0OR~Apgt161k48--qDOTkScA-L1MOmKfYfSO8L1n9G-jTMWbDw9Xo0Ximhwy9x4sFK5gsMa~jM6ELESylSpZTWGKZVOGZEi6EeljLfnfdyC6gIJIC5JIRwDqLUpCu23KRN6akz8b3~KzlgCGXYCZFjW5fRXYCyfVYAuylXaU6Ow9nHOXABbRm2jibTvNDPo72qA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749976076,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-f3e7-7697-af56-f8776aef664f",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "curved armour plating piece, layered metal plates with bolts and a painted stripe, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 2211915417,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/model.glb?Expires=1797749976&Signature=q1-nL1s3ZlHcLriSbjE3h2Zu4dDKVFri5~LpXzdnhQi-c1rVMVPvWhBP8xXnsc1XQX1zd9xwq6sBCC8xcpGZDVOaHk9wwShL5zw4mDnAm0d2U-NUgd0Py039E0EnWVgejEH2e2SZvDxvWwKrQTbuu3C0jUwtDUhXRsv3XRERa2J4IzTgkRFyMuRgmH1wET07KtNlO0bTq-6jB5ZUJ4dUrRvx1q~O4ZFBLxA4xGZn0K4SGVPC6EP3Aevlg6edNOy0N1XN0P1-xDcM-qawQ7wcgKg8Pvz8HLeWplD91APMEBhSHj8lFPUlISji3f8pItkb6e5A5vH5Sr4EWq3z74~HNg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/preview.png?Expires=1797749976&Signature=et76ZmCE5s7LyFmN77jXGy8RTkqahJVwySLm-4Fc~8I-2nRTeiKQHNRDBr32g9HX758094FO7H0o0yGjrVCz2maJSwtKJj06toddzol~pY8oPYpabwcSAeT-sWmL6xCUSGHBmPqRxxpfjY-xfj3UHrYrtQ0nN8YPuxV-DaTMCllBt9B1aA6n5vPtLYUGvohS2Do6dB85K51gmsIOrHNm4FgBlMBwthDoJ-mgHtOPc9XhfhjHQ19UiXdnREDxHo1mcRx0FahwNJATExdQZ~mVToPmwrISTPd8XDWQXYOTFQgkfEAiecQAda~5cs30BXCrJ~3X95XwmvnSRN3ZIJUhvw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0.png?Expires=1797749976&Signature=DwLzSUkuDzcN4xJhABVsryFy-sXuq2p~vbNUbNlKcxLF3qz0FBNzorH7iqP7ZcVJqzaLLurnnDKbv97RqcHHkICggEhMATBO42afW8GY~6-jmjAWHdAPvQdoSxqM89nGwYlDVank9miMeVwl-MipLouf1q78uXbfn3zROEUoVgB9BfF5ALprmZhu4arpmWecM7lymByDQUObk~3PHOJA~IU0~JC2r9Ielwssxq3IcxtqHrKo80qnPrOiUjQkSAEgn8TEdYgJWN54J4XEsH-hs4xljISNo8uGbF4Sq8GbVC4wopCNAvOoER6Jw9996UK2B-rS2hMgqZ7gRz1BfymcTA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0_metallic.png?Expires=1797749976&Signature=fV3i-fiTml1HWTY1bl6PVKLD9zwvc550e5OT1f1uoBnNTMTJO9h76K1sp-yXKipztb8D64lPtnYkNFRNNZpZd4Ji~ag9hPWRJn5cedQfCN71m0AqaKmyUlSvaT~MboYnRqVF5q39XsbHlS5j8WQHa-2h7XGYkuhu9SBHRzi--vZvkyzXAJ0DImypbPeuAkRkPBxfFuv2jo5tD37n4NARByfmibXlXijcOCRzv-iRQG-pF~p08jyWHCvqvq0CpxH4YWpwonXx~S0mx2zBZ44NqkM9kI7x-q-svUtFpRbf2FZZPT7blur2Yz2mKhKWBwPwLjiB9rtZHP1Dc40WmLZHPw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0_roughness.png?Expires=1797749976&Signature=J62vf-1cVN7J~EquHLLv7dpmmginjertB96kL7X2s-SBJ3cNrR0tKMZhvES8EsZZOY31KSvp~AKQYPEUrwtvoAm5SQPZR1bhoV1npI0m-6Tja4n55WoRzQtgy3qqZqnM0oGS6iZfKficEAGFsXwUmyDz53ihrF81bvULmDlWYvL62e-z~IqTYWqLXI3EDevPNiL7ryS0BykhVdRjTx3D9FyeGHrUKMxBV~zBzQjph4oeQ4tPB28pCcgdFhdkbtAN26XDFI9QBmb9yUBWfEkwy8UE2Bfb-JT35jELUDRrVw5lRV0mVZlZRu7Fg33J3eHDz4b3mYztesIucxzZmb-dqg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-fadb-7738-aa73-5cfced873f50/output/texture_0_normal.png?Expires=1797749976&Signature=LMthDh4S4zILprmNdJ6crd5TOGwDTKogW9EF5MzrOghcfdPEzKd8OO5dYr~FdCyFehpka5QOxRogzBPEloYiQtw-tLhdPA9~blagrvb5KmXOOjCWapU9fn-aRnPOs5--SSv3c4Kw-uyeBgV0VgV0OR~Apgt161k48--qDOTkScA-L1MOmKfYfSO8L1n9G-jTMWbDw9Xo0Ximhwy9x4sFK5gsMa~jM6ELESylSpZTWGKZVOGZEi6EeljLfnfdyC6gIJIC5JIRwDqLUpCu23KRN6akz8b3~KzlgCGXYCZFjW5fRXYCyfVYAuylXaU6Ow9nHOXABbRm2jibTvNDPo72qA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-73f2-7671-9c66-a1afe3c651d3",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3432131122,
+  "prompt": "airdropped armoured cargo drop pod, capsule shape with scorched heat shield, landing struts, hatch with hazard stripes. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "airdropped armoured cargo drop pod, capsule shape with scorched heat shield, landing struts, hatch with hazard stripes. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490768899,
+  "progress": 100,
+  "started_at": 1797490768906,
+  "finished_at": 1797490803068,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/model.glb?Expires=1797750003&Signature=V95abS1PlcRMQgpXZbPvSPfG8zMw9cUV8-TS6fZ6ayUsZPowqU2P41JOsfmyywGljBRtje5Xj76ca1UTUT9KpdL1zvcjE~PuBJv8mwSAz5KtdQtcSDQ1ytc48L~27-Lso91jtf9wzPKPHnyS4Sao9kRrZgFxpz8az15mp3lZc7QMRTYO2~KBRY5saP0IIkZDtN4oyOWMeWA~CmikqQS0W~0uTLlaDJ~o4RI4e-1Gr4~-rjZJS~hZK8EbMAjMgjWrWKiFIV-LkWr4N8CIsPnY4OIUQmExTkST~0TJiMzQY8IJ-w10L1EhM-gun6Y8GrxC8yEZv3JgLBAXi47Qh~wUxA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/preview.png?Expires=1797750003&Signature=EHxhGhe09eU1kk-Jzif4unBxpFfg5hcE6-ztAJZuimjmDMujvopSaGaIt2S7yQQ1RYWdH6Q6HCjDb-w4~dlNbpC2txgnbEnlyL-nMI2pOU-Sj2lH2955ohVWlr0AYZSbWPSUKXXlLX1X5TGELY-c4b6F1IkqupZ6WsIVwAvVbNffjm4-wFi89KtKCf1TyTd5ayIaMv9-igHM5j6zs2OmDW-St49Hqmq4-LoQ5GMHwbJnhlb7gneBBsJTlRDaOFmwfJQWPQ84hyNQHDrsOSFTOxwt1~6jGxNe7bZ4ANCx4G--nLSn0Z-~7huC7GgQURdPnGp25j7t2SS3OLShm4itsA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0.png?Expires=1797750003&Signature=IQr62Or2aeFtHnthqOBI9BR2c2UbappOLJoNVKI~arowAM-VEue-V8vVTBQn1o71RTnWfiRR2ee~mS-38SlfymrZawffZReJ2OCRZbg5gRs9qtUUOYsshzES2qfIT-s2Iyj2weJ9zKNIcbpTBeHKkojLqyODvBTEmTtu5pXWSkfaVXn7sM~DQATmwpyVw30PxOnp37UkxAf3DexclsH3AZR9dYFiHODTl6AkvYaGVmrWP-l2CBqCBLSY9neaLDW8IZDNvGhYUiujYSWkMQDX4fAfM3fMG7tl6G~c5r06llKfauRICDsTOJ4naIdOa3m04yM2c3bN9JJnGcBZSzvkXA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0_metallic.png?Expires=1797750003&Signature=BmqqrtPCeNpAMZODEPGnqRPR~fFK-U1yhlTeBQgkGQ3T6vUwqR4RH9VYrN1FHsmd49ukmsKIHMPCUNR0WJT4dEYmyb-ek~7knbD9DoH-8XeuR0V9zP4PfQhZJxu4CAXMdZ9u3ANZt3gTtlXBrldN2LRqmy2NNPzynMvZdAkmf31iAj3L0n8SlGTjQ2WuZV5jbKLg~IxGcOOHmfjQiqfAX4kCCReFCYYDnkeJDjgZZPdl96~zkxvy1Dn2fbL-JKQrej3eWPdVA3mXAP61Zep1xpacvbSI9SCTmhv7Ud~YqD2Fv-ceH9wkIZrjhfUnRX1tJrS3Jv~7YXiOlnBB-opwhA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0_roughness.png?Expires=1797750003&Signature=WN5QXL93ZxgqMhZUMfPjPYIKxBYyoDl~31Q7RdPTVB7IjKmv3a3kBIXeHc~jxJF1-eYihw4R4Vrp7oD6sE46xI~7sdSnwa3r-xqs0En2M-NsMKaGI3CcswRS523s8Da1ZQLF-q2elbZu9R5DlZTPSfb~Wkl6K2ht4fxDpKPzi~1S4Q4hsPiEQuD8xq8x7WPXj8M75fQVi32BhGi7J12V2~mLIv2t1ptalJzx3ts4uyxsmEl-BqGh32DAleL083P-NrgK7DXhs~el668RC3W537aiKvWXY2F8NY2YAL96wotCufU1kH0hP1ZrshuJrJScbUWmjneKgJmaCTbZ6Yw0WA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0_normal.png?Expires=1797750003&Signature=fIGp~nAbNg8IcmqxIAziQRKn0nNH1Sb1gKATdJ-hu2-nC6EYSs2TJewDSLT3Ua3~2kf168zVG0RhxpESsftM016cmlVVMCs4cYKk8WFAIP4aNy6XyGVl4~DEyU7QjRYHpvEMmSBqtkkKSxS0ClUxB3~K2NPBKQ0f7QKMUlp5rsuwKcSs23xvNiQ-jpDdoVyu7VyP533OSXji7lgMNQOzfxXX0Qbhsxaqyutuv-WyCOf~KctLFq2qNryNfwIOggz9T9ACLJGBt83x5YEx9i5RIc8~zFmSJTTrlZ5GpF4ZsSw83NrkC6t3CsZAC3D5w-hL3kM2pYuJQYrBuZSjUwzrFQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750003068,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-3cf3-7798-86ae-72db617234f5",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "airdropped armoured cargo drop pod, capsule shape with scorched heat shield, landing struts, hatch with hazard stripes. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3432131122,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/model.glb?Expires=1797750003&Signature=V95abS1PlcRMQgpXZbPvSPfG8zMw9cUV8-TS6fZ6ayUsZPowqU2P41JOsfmyywGljBRtje5Xj76ca1UTUT9KpdL1zvcjE~PuBJv8mwSAz5KtdQtcSDQ1ytc48L~27-Lso91jtf9wzPKPHnyS4Sao9kRrZgFxpz8az15mp3lZc7QMRTYO2~KBRY5saP0IIkZDtN4oyOWMeWA~CmikqQS0W~0uTLlaDJ~o4RI4e-1Gr4~-rjZJS~hZK8EbMAjMgjWrWKiFIV-LkWr4N8CIsPnY4OIUQmExTkST~0TJiMzQY8IJ-w10L1EhM-gun6Y8GrxC8yEZv3JgLBAXi47Qh~wUxA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/preview.png?Expires=1797750003&Signature=EHxhGhe09eU1kk-Jzif4unBxpFfg5hcE6-ztAJZuimjmDMujvopSaGaIt2S7yQQ1RYWdH6Q6HCjDb-w4~dlNbpC2txgnbEnlyL-nMI2pOU-Sj2lH2955ohVWlr0AYZSbWPSUKXXlLX1X5TGELY-c4b6F1IkqupZ6WsIVwAvVbNffjm4-wFi89KtKCf1TyTd5ayIaMv9-igHM5j6zs2OmDW-St49Hqmq4-LoQ5GMHwbJnhlb7gneBBsJTlRDaOFmwfJQWPQ84hyNQHDrsOSFTOxwt1~6jGxNe7bZ4ANCx4G--nLSn0Z-~7huC7GgQURdPnGp25j7t2SS3OLShm4itsA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0.png?Expires=1797750003&Signature=IQr62Or2aeFtHnthqOBI9BR2c2UbappOLJoNVKI~arowAM-VEue-V8vVTBQn1o71RTnWfiRR2ee~mS-38SlfymrZawffZReJ2OCRZbg5gRs9qtUUOYsshzES2qfIT-s2Iyj2weJ9zKNIcbpTBeHKkojLqyODvBTEmTtu5pXWSkfaVXn7sM~DQATmwpyVw30PxOnp37UkxAf3DexclsH3AZR9dYFiHODTl6AkvYaGVmrWP-l2CBqCBLSY9neaLDW8IZDNvGhYUiujYSWkMQDX4fAfM3fMG7tl6G~c5r06llKfauRICDsTOJ4naIdOa3m04yM2c3bN9JJnGcBZSzvkXA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0_metallic.png?Expires=1797750003&Signature=BmqqrtPCeNpAMZODEPGnqRPR~fFK-U1yhlTeBQgkGQ3T6vUwqR4RH9VYrN1FHsmd49ukmsKIHMPCUNR0WJT4dEYmyb-ek~7knbD9DoH-8XeuR0V9zP4PfQhZJxu4CAXMdZ9u3ANZt3gTtlXBrldN2LRqmy2NNPzynMvZdAkmf31iAj3L0n8SlGTjQ2WuZV5jbKLg~IxGcOOHmfjQiqfAX4kCCReFCYYDnkeJDjgZZPdl96~zkxvy1Dn2fbL-JKQrej3eWPdVA3mXAP61Zep1xpacvbSI9SCTmhv7Ud~YqD2Fv-ceH9wkIZrjhfUnRX1tJrS3Jv~7YXiOlnBB-opwhA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0_roughness.png?Expires=1797750003&Signature=WN5QXL93ZxgqMhZUMfPjPYIKxBYyoDl~31Q7RdPTVB7IjKmv3a3kBIXeHc~jxJF1-eYihw4R4Vrp7oD6sE46xI~7sdSnwa3r-xqs0En2M-NsMKaGI3CcswRS523s8Da1ZQLF-q2elbZu9R5DlZTPSfb~Wkl6K2ht4fxDpKPzi~1S4Q4hsPiEQuD8xq8x7WPXj8M75fQVi32BhGi7J12V2~mLIv2t1ptalJzx3ts4uyxsmEl-BqGh32DAleL083P-NrgK7DXhs~el668RC3W537aiKvWXY2F8NY2YAL96wotCufU1kH0hP1ZrshuJrJScbUWmjneKgJmaCTbZ6Yw0WA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-73f2-7671-9c66-a1afe3c651d3/output/texture_0_normal.png?Expires=1797750003&Signature=fIGp~nAbNg8IcmqxIAziQRKn0nNH1Sb1gKATdJ-hu2-nC6EYSs2TJewDSLT3Ua3~2kf168zVG0RhxpESsftM016cmlVVMCs4cYKk8WFAIP4aNy6XyGVl4~DEyU7QjRYHpvEMmSBqtkkKSxS0ClUxB3~K2NPBKQ0f7QKMUlp5rsuwKcSs23xvNiQ-jpDdoVyu7VyP533OSXji7lgMNQOzfxXX0Qbhsxaqyutuv-WyCOf~KctLFq2qNryNfwIOggz9T9ACLJGBt83x5YEx9i5RIc8~zFmSJTTrlZ5GpF4ZsSw83NrkC6t3CsZAC3D5w-hL3kM2pYuJQYrBuZSjUwzrFQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 6000
+  }
+}

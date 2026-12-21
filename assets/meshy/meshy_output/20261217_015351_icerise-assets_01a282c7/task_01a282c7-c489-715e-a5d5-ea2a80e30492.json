@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-c489-715e-a5d5-ea2a80e30492",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1222536638,
+  "prompt": "heavy sci-fi pump shotgun, thick double barrel shroud, pump grip, shell holder on the side, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490461797,
+  "progress": 100,
+  "started_at": 1797490461805,
+  "finished_at": 1797490492181,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-c489-715e-a5d5-ea2a80e30492/output/model.glb?Expires=1797749692&Signature=GrcVolsDhbgJsm8QwCp~2Cr~yLSjbd36UuK41Mzl2E3f6zkEgcaIPGQLV-~tQB3qlBLFQNPOcPQ2T4U3~INWB6v4k1ZkOylgc3UXHAVQVOBbsmit0Qm6hPSMo3pgCKVYckgzpVLxvdUmH4TOgJR4kUkH3SUtdR38-cAglkCTzjuUDRiuy-3m0QPB8h4MJkNKPB3T4~UciQcIwcC9xE6HvGXSLJruyGZIFloyU4U4XJhlYqYGH~B9ELd1gfuLay8jbu2pSuYF4970yoRJgk4ZcJYOdLPL7RHF9WhRSeDVhbfjn4c9iXNSAEaZAk27Et83PZMXDchWoJIAV4UvzHHZbA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-c489-715e-a5d5-ea2a80e30492/output/preview.png?Expires=1797749692&Signature=lQzOjYTa70uWV38gPl1RjErwLRdjXnrr5dCyOV5Bih0JPoJy37I4vvmb9HHFXzpLeLmDK26bI0utKsz8MDxRANH8q3qv6naa6IokdcviDxIsL~0i4M2rhxPxVlYB0usUhNkXu7xKcvCarBlMykk~ROlsCrBdEqiMxGfNwc6QZn6L3voirwJg7CZsbrbkdkJJroyxXaI5fdTDQkKiWCuMhbTWWe8DT2zV8Wt-8d4t-TyohzYNxUMmGlPqL~6u9xgPd9kFJ9B0~yelo0aJfvtaCUE-wOsQRsqHhpiCDyTLZgZLAw8iIKUf4eDiK0R0qYDTcd6VTeeRuUYnibOpzrC8Wg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749692181,
+  "input": {
+    "mode": "preview",
+    "prompt": "heavy sci-fi pump shotgun, thick double barrel shroud, pump grip, shell holder on the side, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 5000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1222536638,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-c489-715e-a5d5-ea2a80e30492/output/model.glb?Expires=1797749692&Signature=GrcVolsDhbgJsm8QwCp~2Cr~yLSjbd36UuK41Mzl2E3f6zkEgcaIPGQLV-~tQB3qlBLFQNPOcPQ2T4U3~INWB6v4k1ZkOylgc3UXHAVQVOBbsmit0Qm6hPSMo3pgCKVYckgzpVLxvdUmH4TOgJR4kUkH3SUtdR38-cAglkCTzjuUDRiuy-3m0QPB8h4MJkNKPB3T4~UciQcIwcC9xE6HvGXSLJruyGZIFloyU4U4XJhlYqYGH~B9ELd1gfuLay8jbu2pSuYF4970yoRJgk4ZcJYOdLPL7RHF9WhRSeDVhbfjn4c9iXNSAEaZAk27Et83PZMXDchWoJIAV4UvzHHZbA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-c489-715e-a5d5-ea2a80e30492/output/preview.png?Expires=1797749692&Signature=lQzOjYTa70uWV38gPl1RjErwLRdjXnrr5dCyOV5Bih0JPoJy37I4vvmb9HHFXzpLeLmDK26bI0utKsz8MDxRANH8q3qv6naa6IokdcviDxIsL~0i4M2rhxPxVlYB0usUhNkXu7xKcvCarBlMykk~ROlsCrBdEqiMxGfNwc6QZn6L3voirwJg7CZsbrbkdkJJroyxXaI5fdTDQkKiWCuMhbTWWe8DT2zV8Wt-8d4t-TyohzYNxUMmGlPqL~6u9xgPd9kFJ9B0~yelo0aJfvtaCUE-wOsQRsqHhpiCDyTLZgZLAw8iIKUf4eDiK0R0qYDTcd6VTeeRuUYnibOpzrC8Wg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 5000
+  }
+}

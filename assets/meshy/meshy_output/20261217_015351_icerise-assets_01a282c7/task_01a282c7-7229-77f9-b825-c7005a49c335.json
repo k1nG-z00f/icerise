@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-7229-77f9-b825-c7005a49c335",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1309701011,
+  "prompt": "large ice wolf, pale grey-white shaggy fur with dark blue-grey guard hair along the spine, frost crystals on the shoulders, glowing pale blue eyes, standing on all fours, side view neutral stance. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490441213,
+  "progress": 100,
+  "started_at": 1797490441223,
+  "finished_at": 1797490481899,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-7229-77f9-b825-c7005a49c335/output/model.glb?Expires=1797749681&Signature=IntYIgo8BfCv0BGumLX1W2tT94pGHeuRu8QqU9p98w18~YIvuRu-DBRYpNjO5R7tjVM4jbEYY9ZuEWnGv1AaDfwo8t2DsWJF-kYhUwTJhZyEbDRqhxgNPzQNV~BucqXCns-tbaQNIt4zFFmBY6GQh1ZXUIUb~lacKZA0y3AlUFri0cpOJ-mwUgFx9nllIoylHsqsXTxTk-CHWNsLCT3oWKNe~f3shQ7UqqxF-xc6WF88RiI4Dcx5HGAWDeNwEV0ocd~K6SrHYdNb1zEySMU80-9xpsEyRZowtC8JrsCevn2aPyEO6sIKxpU7uhQpMgAFpkNlmNJZs6YULhSck7WwJw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-7229-77f9-b825-c7005a49c335/output/preview.png?Expires=1797749681&Signature=UBTw9Um60TEm83BvxauQe3bL4fF17ccec60X42Gwx3g6JHr~CUk8sURLHnZk-7Vu1ghqpmSrtwcM4irQ9SbzMK-l9PQT0kHtjX5fv9g2B8yjw7nY~qf3JJIZAwJl5HExjfnLfWdui7VouELdVboPv1MtVqQQmib5yIVS1JGMaPE8-pphZKoWKErkbY1dhHrnzU014kMcc~AfBOvn0FxAlio6UtYpnHIHpwxKqMmJdUuKjirQroUCpFomVizlDH~rXZHM9urESY1qFoQpNlwgYFGP8Jbrwbjw2S7QihlFtAvj5k5hx-9RSZdHUtIbI7yhSHBnlmvIKI4MtpacgQo9ew__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749681899,
+  "input": {
+    "mode": "preview",
+    "prompt": "large ice wolf, pale grey-white shaggy fur with dark blue-grey guard hair along the spine, frost crystals on the shoulders, glowing pale blue eyes, standing on all fours, side view neutral stance. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 10000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1309701011,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-7229-77f9-b825-c7005a49c335/output/model.glb?Expires=1797749681&Signature=IntYIgo8BfCv0BGumLX1W2tT94pGHeuRu8QqU9p98w18~YIvuRu-DBRYpNjO5R7tjVM4jbEYY9ZuEWnGv1AaDfwo8t2DsWJF-kYhUwTJhZyEbDRqhxgNPzQNV~BucqXCns-tbaQNIt4zFFmBY6GQh1ZXUIUb~lacKZA0y3AlUFri0cpOJ-mwUgFx9nllIoylHsqsXTxTk-CHWNsLCT3oWKNe~f3shQ7UqqxF-xc6WF88RiI4Dcx5HGAWDeNwEV0ocd~K6SrHYdNb1zEySMU80-9xpsEyRZowtC8JrsCevn2aPyEO6sIKxpU7uhQpMgAFpkNlmNJZs6YULhSck7WwJw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-7229-77f9-b825-c7005a49c335/output/preview.png?Expires=1797749681&Signature=UBTw9Um60TEm83BvxauQe3bL4fF17ccec60X42Gwx3g6JHr~CUk8sURLHnZk-7Vu1ghqpmSrtwcM4irQ9SbzMK-l9PQT0kHtjX5fv9g2B8yjw7nY~qf3JJIZAwJl5HExjfnLfWdui7VouELdVboPv1MtVqQQmib5yIVS1JGMaPE8-pphZKoWKErkbY1dhHrnzU014kMcc~AfBOvn0FxAlio6UtYpnHIHpwxKqMmJdUuKjirQroUCpFomVizlDH~rXZHM9urESY1qFoQpNlwgYFGP8Jbrwbjw2S7QihlFtAvj5k5hx-9RSZdHUtIbI7yhSHBnlmvIKI4MtpacgQo9ew__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 10000
+  }
+}

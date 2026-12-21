@@ -1,0 +1,20 @@
+# Our site block in /etc/caddy/Caddyfile on SRV54 (that file also holds other sites,
+# e.g. mpayette.com; deploy.sh appends this block once and never overwrites the file).
+# Caddy gets the Let's Encrypt cert itself. nginx on SRV54 stays disabled.
+# Caddy redacts Authorization headers in access logs by default.
+
+icerise-api.mpayette.com {
+	request_body {
+		max_size 1MB
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		-Server
+	}
+	reverse_proxy 127.0.0.1:8710
+	log {
+		output file /var/log/caddy/icerise-api.log
+		format json
+	}
+}

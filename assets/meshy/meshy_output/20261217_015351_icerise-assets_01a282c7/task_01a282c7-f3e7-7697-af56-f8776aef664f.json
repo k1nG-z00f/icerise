@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-f3e7-7697-af56-f8776aef664f",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3912084356,
+  "prompt": "curved armour plating piece, layered metal plates with bolts and a painted stripe, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490474299,
+  "progress": 100,
+  "started_at": 1797490474308,
+  "finished_at": 1797490510115,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-f3e7-7697-af56-f8776aef664f/output/model.glb?Expires=1797749710&Signature=Ur9-IUnFf4QZIGUwBzTJtimtXfjDOA1ta3Z2fFebB7fGpYZTKCkZWyDr93tuqsLqHcMCiFe7mdP9T8afBfKZS5DZ2DpwjI~D~VXco5yFRipnAdLy3EIMFD-9qVVyQgKziLnlL7Ula-EjWn0DnqlB8PYais35fSq~ztrvsfy~UK8OxmwyqzI~7PLKXJDxSHgqlizeAPRoi6wGF93B5WAlGFJaEtYKejyM5cfXzFKomlpSHTPXljAp7hZ5znoIy7G-44zDxjRT0cyQ9e5xQAxp8OoHBHhPwRJu8C-QKtrteAIyR7fHKFSMxKHUFn0XNqcgL0CChr~jsrGhYq46599dDw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-f3e7-7697-af56-f8776aef664f/output/preview.png?Expires=1797749710&Signature=MGhNrDrucC0fq7D1yEAM1E4AXTeo~VR9Yqz0cFz2zkZywo8gEQtu2OiA63H7uYgbXCGyoWc34xtJ1It3bbO5lfY3qOusgIW9zUwXiHUX-u8yFVqvytno3wcCqoByamDXYoG5rIPE2H8L0lM3dq59hTmncwbBeLgZHNmpoStEkfFFed54Uj-ZR3CEIFLry1ngLPiME7EHdq1FmA7NZhcQHZg6-~Vu6eYxbbX6J4brTXf4KL~e0dL701JjbNrn4Do7ArhJQAssI9qgSjC8-ShPyAGwuY5INh11uDVTxGzVGJmWNbxFGVVvzNJi1mRq6IiQE6IDTWXKz6eaNyHX6zENgg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749710115,
+  "input": {
+    "mode": "preview",
+    "prompt": "curved armour plating piece, layered metal plates with bolts and a painted stripe, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 3912084356,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-f3e7-7697-af56-f8776aef664f/output/model.glb?Expires=1797749710&Signature=Ur9-IUnFf4QZIGUwBzTJtimtXfjDOA1ta3Z2fFebB7fGpYZTKCkZWyDr93tuqsLqHcMCiFe7mdP9T8afBfKZS5DZ2DpwjI~D~VXco5yFRipnAdLy3EIMFD-9qVVyQgKziLnlL7Ula-EjWn0DnqlB8PYais35fSq~ztrvsfy~UK8OxmwyqzI~7PLKXJDxSHgqlizeAPRoi6wGF93B5WAlGFJaEtYKejyM5cfXzFKomlpSHTPXljAp7hZ5znoIy7G-44zDxjRT0cyQ9e5xQAxp8OoHBHhPwRJu8C-QKtrteAIyR7fHKFSMxKHUFn0XNqcgL0CChr~jsrGhYq46599dDw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-f3e7-7697-af56-f8776aef664f/output/preview.png?Expires=1797749710&Signature=MGhNrDrucC0fq7D1yEAM1E4AXTeo~VR9Yqz0cFz2zkZywo8gEQtu2OiA63H7uYgbXCGyoWc34xtJ1It3bbO5lfY3qOusgIW9zUwXiHUX-u8yFVqvytno3wcCqoByamDXYoG5rIPE2H8L0lM3dq59hTmncwbBeLgZHNmpoStEkfFFed54Uj-ZR3CEIFLry1ngLPiME7EHdq1FmA7NZhcQHZg6-~Vu6eYxbbX6J4brTXf4KL~e0dL701JjbNrn4Do7ArhJQAssI9qgSjC8-ShPyAGwuY5INh11uDVTxGzVGJmWNbxFGVVvzNJi1mRq6IiQE6IDTWXKz6eaNyHX6zENgg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

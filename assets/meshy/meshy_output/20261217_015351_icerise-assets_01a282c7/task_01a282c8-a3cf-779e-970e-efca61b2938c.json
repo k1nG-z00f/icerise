@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-a3cf-779e-970e-efca61b2938c",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 364654268,
+  "prompt": "insulated canvas expedition tent with a front flap, guy ropes and snow piled on the roof. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490518885,
+  "progress": 100,
+  "started_at": 1797490518893,
+  "finished_at": 1797490563097,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-a3cf-779e-970e-efca61b2938c/output/model.glb?Expires=1797749763&Signature=XnQrNIx~pKH5axLloE~k6djHpZGvPC3u0-X4PWAUMBLb6R02bwZm0fpdn4VguJA6Zq5xb3v17kkTorM1y4FLyT65xiIGErqMxD0h5FoE0j6jel-zNcs-xay-gTGCdx3dYXYuiWXzTQXoEE7EZCgxZ18Gw9HVW45hr-ZfgNZLUocHaBPbwNyqSJA59I0kSeBQXvsjHcOpOwUoMFtoRwcEpvD~eJtxz0PVBU4PHGfSXhiiG4D-ihiG4NeiGkSYdf8aPMpg9dA~v7xUHZPcZE-AxA2Tl6MSzp19NzYMNWtP4CvhAmsn5VBq7gYGnFV3ErrrlmtkBIifpRwopUO~m9YhLA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-a3cf-779e-970e-efca61b2938c/output/preview.png?Expires=1797749763&Signature=TuinrpQqGu2cKVAYeba-ut-zmTW~N8L9B8IZMHwOh8Zc7ZjHtCpo0aCw8L8GW1U4E1RX~fML3jMITUJd1PtL0-Sd~7Btygt7byKviYSMciWtkjTANebP9LhGf5qMsea2fbdO0mGS~kf7CPImtqzi7hAZI3RP9yL55c-EYP2S2zaBDpLDX~054McLlSBymTvThpHpU3Ck99njtQFTvIxTBu7~gKbW71a~-0VPHf1KLwJIWRoIhrdEkm~kJ-dxcmOKVqR-JG1deDxDdtYIz54vyJFFj-WcCIQFOFNi4MM6RAB8ho~RuiJw4Bi360vfCfmjUchwHBj23t5RdmmGR6WjKA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749763097,
+  "input": {
+    "mode": "preview",
+    "prompt": "insulated canvas expedition tent with a front flap, guy ropes and snow piled on the roof. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 2000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 364654268,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-a3cf-779e-970e-efca61b2938c/output/model.glb?Expires=1797749763&Signature=XnQrNIx~pKH5axLloE~k6djHpZGvPC3u0-X4PWAUMBLb6R02bwZm0fpdn4VguJA6Zq5xb3v17kkTorM1y4FLyT65xiIGErqMxD0h5FoE0j6jel-zNcs-xay-gTGCdx3dYXYuiWXzTQXoEE7EZCgxZ18Gw9HVW45hr-ZfgNZLUocHaBPbwNyqSJA59I0kSeBQXvsjHcOpOwUoMFtoRwcEpvD~eJtxz0PVBU4PHGfSXhiiG4D-ihiG4NeiGkSYdf8aPMpg9dA~v7xUHZPcZE-AxA2Tl6MSzp19NzYMNWtP4CvhAmsn5VBq7gYGnFV3ErrrlmtkBIifpRwopUO~m9YhLA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-a3cf-779e-970e-efca61b2938c/output/preview.png?Expires=1797749763&Signature=TuinrpQqGu2cKVAYeba-ut-zmTW~N8L9B8IZMHwOh8Zc7ZjHtCpo0aCw8L8GW1U4E1RX~fML3jMITUJd1PtL0-Sd~7Btygt7byKviYSMciWtkjTANebP9LhGf5qMsea2fbdO0mGS~kf7CPImtqzi7hAZI3RP9yL55c-EYP2S2zaBDpLDX~054McLlSBymTvThpHpU3Ck99njtQFTvIxTBu7~gKbW71a~-0VPHf1KLwJIWRoIhrdEkm~kJ-dxcmOKVqR-JG1deDxDdtYIz54vyJFFj-WcCIQFOFNi4MM6RAB8ho~RuiJw4Bi360vfCfmjUchwHBj23t5RdmmGR6WjKA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 2000
+  }
+}

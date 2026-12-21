@@ -1,0 +1,61 @@
+{
+  "id": "01a282bc-e0bd-7174-8bf7-9cb3f3186c76",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1514633625,
+  "prompt": "hostile frost raider bandit, patched scrap-metal armour plates over ragged layered furs, cracked visor helmet with red glowing eye slit, belts and pouches, full body, A-pose. Stylized sci-fi game character for a frozen frontier world, hand-painted look, chunky readable silhouette, worn painted metal with frost accents",
+  "texture_prompt": "rusty scrap metal plates in dark gunmetal with red paint scrawls, dirty grey and brown furs, black leather straps, glowing red visor slit, frost on the edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797489748036,
+  "progress": 100,
+  "started_at": 1797489748044,
+  "finished_at": 1797489779886,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/model.glb?Expires=1797748979&Signature=NSW13~JJ~2C0qF6S814cNLmsPQynJnsEhyu-7q3dlr8RQ59DpmFOpTQGlTEUUpiyBhH4K1NLJTKy2upsTDd4A7ZWqgk~3uz4UVOLTrt98c9Zu7iP2r8XRj0cTrPmHyXKW~BHon5czHept18n5ZnAaUSd5FkMWeAgssRg~Z66fcFM9aMh8cTRw0RpdqrzT90UeWLpxEjoYq6vorxzlr3ZWG1rzOKAol22cFZjWd6YIUhFjei7BYIos17WvY2LrDPiIv4bzNAI5Z-V0Oj6aDFmwYhfoJDQCltli9JmmH8~N1Op4zW1ia55i43WJKpOUzZeQcsWqYYnSL0naJOl6m0OBg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/preview.png?Expires=1797748979&Signature=SbQcTaOLNhNZm6P-890Vc4d7zXcF2YUcOuXeVWpmxT~Je~OApjgaud3~fieCfJu~d-HfLkwR4SqovQ~hsO-PIwAWjY~WMjrF57p7W2k8Qb9hUfS~bRD7qlD8CoqwcZc-oufOYnp1tWtN5A0hpc7Du4X0DyfW72F4YCyqZMjNa7lag748w91b6QDp0RYr7Vd8rRa3Tlwuke92lujEJriYeQtRop7Dry-U0QR1T-crfGqtCzomi72Bm2oGCtuABnm7n7Gpt0RIOcMeDxw6Ivp7Vwh8SpHGvE4e7GzvnrB7NN~6jxwSK7DInF6gqQka2ntBbY00D8YqxehqlFJ1WX~UKA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0.png?Expires=1797748979&Signature=FGcHP5N-uJ8Fgx1hkDu6NmsfndANmHHZHtl~v1wGZ0Qvitf2~UFhYIMV5ZWS1s-H2JLII9rh4co-LidDjaaph7D6G~JLHsq0vHAbsErsZ8pKwog~ci9NnGVaGGfB5lq623hUfFIqrMMiSUBlzcp2IuB9Ightp97d1InCCUezGAPl6X5TZr~Eh--oHi4ItyBWZFgEs2WVviGkcifEwHKT4PlS5Tvags0lSWA4VWYSFNITmlzIoTjfvNL9iS~jWE4XIFkrrwf5prl4vEUeQMpCkPOd88jvSlpbL7dq6-ESXppHbi0gYFwIDSAzeablE9Biia10GEnkCIxPHs3qVDYaZw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0_metallic.png?Expires=1797748979&Signature=EYw2PCx5HFLSof9uIptYxsJqlN86xVtG7A9pkmDsOjTetYphTr~ajfRyTyBJTO17WwsWnVWFL6oMT-6O0-efh-9BlmH~gNnuED1xYlj3YEajtEuRYrR1jfj49WnnOfgLC0qB~h1gdxqJIIWmIVH1uQ~gmgQqMDgkCwIF8bs~yXSgvWgtk2M7v9P9EhEe3iz2x967a8A3OOqTgqDZ9mMUR1OSmXxarXviabp9jLFXx6ruZKkOznlz4yRRJKLA2bJrx3-JCtwqgr45hL3AcP4Tyw1cxTc9b6ptZIaLM1ScPUS51xodVXWUdr0BFQP51UJ41ai~o3EIAsKpWmOlRl~eoQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0_roughness.png?Expires=1797748979&Signature=FrNEwmeAs4KQLOw1VVeU34-pCu7nHvMIw561~EI24u5ZjHqhOuuam8fau8kxjGkCnr2k2ap6EHG6cfdjDBeYiOlmxl2FKlQekmOrKrocnlM71oqVVdxVBMiqJenZEF5v9O6Xdf2NyjOP2rw54iucyuv0qWgfuXtxy79TKcMVaIEi9xBGWkqTGqYFYgL9lZai3Sco~PZuCzsmqI-Y7NvONZT-bEJN~zMAiuzpHFd6NY2-85zi7ppnCm~~3JsKkzH9UeKg~Lo4k9gZZiMe16FOEJJfcJfy-skLMiKx6ndff0~SsGrIxFaAIyNXZZCMw7KG4-mJvPHG8ZMUU5Egj-DUBA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0_normal.png?Expires=1797748979&Signature=eBtM826eQM1AVcOXMt2QW4ZLgS~gDfc5FQkrBdv9quh0j-kOmeEU033YIbQbd6ik09OiH37rwvWUruE2prESs6szFrLeM0~kfPw4-YIb1MIC~w3VC-QxYKHkA0PZCjNU8iCw6RTWswsmzyZl9InA9VPg-fK7N-8~EK9XbQXmWTGmq9FK5mKPlw9nHQkI3~wp3QEkwQVNuRFvPSwc~0sGkynir4yheMrxkbw2bsXdr6OgJZQDLqSTv5eZadbfSHFJMYdgr9kjjp70G0SM95o4pEsCW18E5zaAlkw2~6gbOIo3Oa6WLhmhFlsYvbAWlI1QNrgGujDv4NQzQqCZwDM5Kg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797748979886,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282bb-599f-7596-a534-424d6566427a",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "rusty scrap metal plates in dark gunmetal with red paint scrawls, dirty grey and brown furs, black leather straps, glowing red visor slit, frost on the edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 1514633625,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/model.glb?Expires=1797748979&Signature=NSW13~JJ~2C0qF6S814cNLmsPQynJnsEhyu-7q3dlr8RQ59DpmFOpTQGlTEUUpiyBhH4K1NLJTKy2upsTDd4A7ZWqgk~3uz4UVOLTrt98c9Zu7iP2r8XRj0cTrPmHyXKW~BHon5czHept18n5ZnAaUSd5FkMWeAgssRg~Z66fcFM9aMh8cTRw0RpdqrzT90UeWLpxEjoYq6vorxzlr3ZWG1rzOKAol22cFZjWd6YIUhFjei7BYIos17WvY2LrDPiIv4bzNAI5Z-V0Oj6aDFmwYhfoJDQCltli9JmmH8~N1Op4zW1ia55i43WJKpOUzZeQcsWqYYnSL0naJOl6m0OBg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/preview.png?Expires=1797748979&Signature=SbQcTaOLNhNZm6P-890Vc4d7zXcF2YUcOuXeVWpmxT~Je~OApjgaud3~fieCfJu~d-HfLkwR4SqovQ~hsO-PIwAWjY~WMjrF57p7W2k8Qb9hUfS~bRD7qlD8CoqwcZc-oufOYnp1tWtN5A0hpc7Du4X0DyfW72F4YCyqZMjNa7lag748w91b6QDp0RYr7Vd8rRa3Tlwuke92lujEJriYeQtRop7Dry-U0QR1T-crfGqtCzomi72Bm2oGCtuABnm7n7Gpt0RIOcMeDxw6Ivp7Vwh8SpHGvE4e7GzvnrB7NN~6jxwSK7DInF6gqQka2ntBbY00D8YqxehqlFJ1WX~UKA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0.png?Expires=1797748979&Signature=FGcHP5N-uJ8Fgx1hkDu6NmsfndANmHHZHtl~v1wGZ0Qvitf2~UFhYIMV5ZWS1s-H2JLII9rh4co-LidDjaaph7D6G~JLHsq0vHAbsErsZ8pKwog~ci9NnGVaGGfB5lq623hUfFIqrMMiSUBlzcp2IuB9Ightp97d1InCCUezGAPl6X5TZr~Eh--oHi4ItyBWZFgEs2WVviGkcifEwHKT4PlS5Tvags0lSWA4VWYSFNITmlzIoTjfvNL9iS~jWE4XIFkrrwf5prl4vEUeQMpCkPOd88jvSlpbL7dq6-ESXppHbi0gYFwIDSAzeablE9Biia10GEnkCIxPHs3qVDYaZw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0_metallic.png?Expires=1797748979&Signature=EYw2PCx5HFLSof9uIptYxsJqlN86xVtG7A9pkmDsOjTetYphTr~ajfRyTyBJTO17WwsWnVWFL6oMT-6O0-efh-9BlmH~gNnuED1xYlj3YEajtEuRYrR1jfj49WnnOfgLC0qB~h1gdxqJIIWmIVH1uQ~gmgQqMDgkCwIF8bs~yXSgvWgtk2M7v9P9EhEe3iz2x967a8A3OOqTgqDZ9mMUR1OSmXxarXviabp9jLFXx6ruZKkOznlz4yRRJKLA2bJrx3-JCtwqgr45hL3AcP4Tyw1cxTc9b6ptZIaLM1ScPUS51xodVXWUdr0BFQP51UJ41ai~o3EIAsKpWmOlRl~eoQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0_roughness.png?Expires=1797748979&Signature=FrNEwmeAs4KQLOw1VVeU34-pCu7nHvMIw561~EI24u5ZjHqhOuuam8fau8kxjGkCnr2k2ap6EHG6cfdjDBeYiOlmxl2FKlQekmOrKrocnlM71oqVVdxVBMiqJenZEF5v9O6Xdf2NyjOP2rw54iucyuv0qWgfuXtxy79TKcMVaIEi9xBGWkqTGqYFYgL9lZai3Sco~PZuCzsmqI-Y7NvONZT-bEJN~zMAiuzpHFd6NY2-85zi7ppnCm~~3JsKkzH9UeKg~Lo4k9gZZiMe16FOEJJfcJfy-skLMiKx6ndff0~SsGrIxFaAIyNXZZCMw7KG4-mJvPHG8ZMUU5Egj-DUBA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282bc-e0bd-7174-8bf7-9cb3f3186c76/output/texture_0_normal.png?Expires=1797748979&Signature=eBtM826eQM1AVcOXMt2QW4ZLgS~gDfc5FQkrBdv9quh0j-kOmeEU033YIbQbd6ik09OiH37rwvWUruE2prESs6szFrLeM0~kfPw4-YIb1MIC~w3VC-QxYKHkA0PZCjNU8iCw6RTWswsmzyZl9InA9VPg-fK7N-8~EK9XbQXmWTGmq9FK5mKPlw9nHQkI3~wp3QEkwQVNuRFvPSwc~0sGkynir4yheMrxkbw2bsXdr6OgJZQDLqSTv5eZadbfSHFJMYdgr9kjjp70G0SM95o4pEsCW18E5zaAlkw2~6gbOIo3Oa6WLhmhFlsYvbAWlI1QNrgGujDv4NQzQqCZwDM5Kg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 15000
+  }
+}

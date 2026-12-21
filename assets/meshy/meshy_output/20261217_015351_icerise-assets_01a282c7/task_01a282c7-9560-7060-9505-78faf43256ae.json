@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-9560-7060-9505-78faf43256ae",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 1195019387,
+  "prompt": "compact sci-fi sidearm pistol, boxy slide, short barrel, grip with rubber panels, small glowing energy cell, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490449882,
+  "progress": 100,
+  "started_at": 1797490449889,
+  "finished_at": 1797490487195,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-9560-7060-9505-78faf43256ae/output/model.glb?Expires=1797749687&Signature=R-WBYD3OoGCc0ogZOQfv-aKWnyxuvJegcqiyadP9EYV31KljueyRM91WqQF3jDOtVOVafY6rWdXxjGa2nbdnNzRTYWTFHmtsK2G4Xu8NsnZa9EZ48DqxOJD~B82Z7qhxFciCVPcEs63ho5MXgMDEel9dENJNnQ7bK2pugStaRxHVNqG0WgpuedgqZmcMKtogYDdISeqS~XZZgGbAgc7UcjC5PxEtpR2uciZb6yu9BWuubM66pNmoj~PHNib3ClEA8cjgMCvLW2JQgEVEOw2JoNhmb3KqohB6leFLe2NDNpbtk8kvpjpCEP4Pnn2OsWanc9UVh6Bfl~9Hv-pMLnbK9g__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-9560-7060-9505-78faf43256ae/output/preview.png?Expires=1797749687&Signature=hlB65YDvMJ-pgwAaJgkcgby6TIEebYWmZiw1Bdo0n6GM9iACkG0wEjuK3ztGhPtDlFExQoNQLOgE7~4gW0OpzW966sqUwwSHnwsWi-OtGIJeK8vvZ97AAwQgid1odrlwLnwtZzge4jpdMRytPXptfXciek9UOwm24eEEYkqJvo1xvzspqLOa-D13c~ZxULCQ7oCnK0FMJXEbMDolBktoP97biKUnkUOoYDd9gxQEOYzWAU2GKK9gQ7dOlrsvo2gjNaPxdbkaifuJvU1cXLBZiqJtEv~UzDfdR7X1OCC6f92FyxmM56zEDxcUyeUWKitnYv1o8Wbm38j5ZJ3PUJNjzg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749687195,
+  "input": {
+    "mode": "preview",
+    "prompt": "compact sci-fi sidearm pistol, boxy slide, short barrel, grip with rubber panels, small glowing energy cell, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 4000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 1195019387,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-9560-7060-9505-78faf43256ae/output/model.glb?Expires=1797749687&Signature=R-WBYD3OoGCc0ogZOQfv-aKWnyxuvJegcqiyadP9EYV31KljueyRM91WqQF3jDOtVOVafY6rWdXxjGa2nbdnNzRTYWTFHmtsK2G4Xu8NsnZa9EZ48DqxOJD~B82Z7qhxFciCVPcEs63ho5MXgMDEel9dENJNnQ7bK2pugStaRxHVNqG0WgpuedgqZmcMKtogYDdISeqS~XZZgGbAgc7UcjC5PxEtpR2uciZb6yu9BWuubM66pNmoj~PHNib3ClEA8cjgMCvLW2JQgEVEOw2JoNhmb3KqohB6leFLe2NDNpbtk8kvpjpCEP4Pnn2OsWanc9UVh6Bfl~9Hv-pMLnbK9g__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-9560-7060-9505-78faf43256ae/output/preview.png?Expires=1797749687&Signature=hlB65YDvMJ-pgwAaJgkcgby6TIEebYWmZiw1Bdo0n6GM9iACkG0wEjuK3ztGhPtDlFExQoNQLOgE7~4gW0OpzW966sqUwwSHnwsWi-OtGIJeK8vvZ97AAwQgid1odrlwLnwtZzge4jpdMRytPXptfXciek9UOwm24eEEYkqJvo1xvzspqLOa-D13c~ZxULCQ7oCnK0FMJXEbMDolBktoP97biKUnkUOoYDd9gxQEOYzWAU2GKK9gQ7dOlrsvo2gjNaPxdbkaifuJvU1cXLBZiqJtEv~UzDfdR7X1OCC6f92FyxmM56zEDxcUyeUWKitnYv1o8Wbm38j5ZJ3PUJNjzg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 4000
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-d27c-77f3-8179-b5686d3efacd",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2207041049,
+  "prompt": "small glowing power core module, cylindrical metal housing with a bright teal energy crystal visible through vents, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490465445,
+  "progress": 100,
+  "started_at": 1797490465456,
+  "finished_at": 1797490510428,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-d27c-77f3-8179-b5686d3efacd/output/model.glb?Expires=1797749710&Signature=dKhjdv6h4cl1qk460C0AiHn-41KXGwGJu8dZmgdhxTe9z8-fdbL565tTflcVOFDCv6we1tcZb3ocbJCiTwomQ7pTDIKJO8mHhpUJCX7ULv67T2vjRqtkuMjsn3MyteP5y0gt2lP0AJlX6hZN0ChFHFp4wxAoYNOn2piJs252I3weqxxnDTZkXT1vB4yo9ES-oNpn-J6gMSEiVZ2SQpKpTNkU8X4zRP--GPyhwLsUPfUkDz2bXoPa1o-SVrTHKwd8Gl7QMmcxmHeZKASo~z4pv5unPjMFADCaBRT-i9gJ24FksHz54B~RTNPpb2lTODHD9UY3lANPKPqo3Z4KFipB4A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-d27c-77f3-8179-b5686d3efacd/output/preview.png?Expires=1797749710&Signature=KUpIKgvxkybYKROtS4xC8FM-w2OqMtLNZ71sMqEnx9JTjGl4BcieZpPIpiVO3cCRJ5LPPWb45nhE4bn2AOZHAhMUFeZUIMY5CALPPiL4IR2htHOGadtImeGkgvhkFfOkcLgsttwwa3zYoTjTIegnel2dCySY4gPIl8z-7kulyAeoI9DGBI3bK8ruPzbseGYLE1m5iWIqrgMrjTo8g~x-~rFiO4G6DF2l6Rx-6qOU9j-QCfjFw0X6Y16ANng6eAe-~VLbd41myZo2asmRNBl6FXZUVCrR-gWYlFIa6t7~tSgM~dl71Xz2VLMaq5WPd6PQ80AxlnRwg9EFyEJL45gvEA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749710428,
+  "input": {
+    "mode": "preview",
+    "prompt": "small glowing power core module, cylindrical metal housing with a bright teal energy crystal visible through vents, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2207041049,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-d27c-77f3-8179-b5686d3efacd/output/model.glb?Expires=1797749710&Signature=dKhjdv6h4cl1qk460C0AiHn-41KXGwGJu8dZmgdhxTe9z8-fdbL565tTflcVOFDCv6we1tcZb3ocbJCiTwomQ7pTDIKJO8mHhpUJCX7ULv67T2vjRqtkuMjsn3MyteP5y0gt2lP0AJlX6hZN0ChFHFp4wxAoYNOn2piJs252I3weqxxnDTZkXT1vB4yo9ES-oNpn-J6gMSEiVZ2SQpKpTNkU8X4zRP--GPyhwLsUPfUkDz2bXoPa1o-SVrTHKwd8Gl7QMmcxmHeZKASo~z4pv5unPjMFADCaBRT-i9gJ24FksHz54B~RTNPpb2lTODHD9UY3lANPKPqo3Z4KFipB4A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-d27c-77f3-8179-b5686d3efacd/output/preview.png?Expires=1797749710&Signature=KUpIKgvxkybYKROtS4xC8FM-w2OqMtLNZ71sMqEnx9JTjGl4BcieZpPIpiVO3cCRJ5LPPWb45nhE4bn2AOZHAhMUFeZUIMY5CALPPiL4IR2htHOGadtImeGkgvhkFfOkcLgsttwwa3zYoTjTIegnel2dCySY4gPIl8z-7kulyAeoI9DGBI3bK8ruPzbseGYLE1m5iWIqrgMrjTo8g~x-~rFiO4G6DF2l6Rx-6qOU9j-QCfjFw0X6Y16ANng6eAe-~VLbd41myZo2asmRNBl6FXZUVCrR-gWYlFIa6t7~tSgM~dl71Xz2VLMaq5WPd6PQ80AxlnRwg9EFyEJL45gvEA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

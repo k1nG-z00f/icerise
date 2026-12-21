@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-bc2f-76c9-a849-4e564fce1d81",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2063912444,
+  "prompt": "sci-fi assault rifle, long barrel with muzzle brake, scope rail with compact optic, curved magazine, solid stock, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "sci-fi assault rifle, long barrel with muzzle brake, scope rail with compact optic, curved magazine, solid stock, side view, barrel pointing forward. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490722140,
+  "progress": 100,
+  "started_at": 1797490722148,
+  "finished_at": 1797490752229,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/model.glb?Expires=1797749952&Signature=JXgbI0MpMHBzl~I~sYtba6HkP~8VPjClfbcfwJ-IeQtJlxqmB1GZQHC1ECsCRunkdnrUbwTSn-j0e~anSS5-lNzxsKz2lrCyHTkcSuuQn2Puj5bolfKGtfTdD-QRkgsh~DCyXBgezbQ~iMJx5otECno3mfexPPbGrrFcPtNeHv4SLKOBji1iQCx8xRknbgruHy6X7yToVyFackg2QvalxDKFHcuxVgf7T3Z3slrd0WykWynKPR3laTqGaoAM1z4HrYU-q7e0AN4SLya15bbxTQDNFxgF8f-ZztWk-OT~B57PYDoRTS~ZGMGlzk2-2wOMnoX0FLvxgfyOHm0cOr8lfw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/preview.png?Expires=1797749952&Signature=G1CyPLrqhmaJpkgfX2HJ9bqJMMsTEgU-x6AO4eYlJyCnCShi9~aKTq-KsgA9DUfcoIVb8FYzUdZU3SugumsiWK5yaiokEEGunrEfoZfZnlk4kI08~vl817E3OQAozj118GHOuHrzFBSp0cp5cRInFKw1VBFzznii833ZAsTxM-RqOrLaPyrIM0UQhMAwftcFLkBZqe9BrSuw38bIDA2s0axlkYWOwIwOE4php-VhV4hAkAbQx2RzfNDT68em9BUDb3gN3TDtgYt3CGbAUSPEhqvO-ecKWfImEtcASWSotYTWjhNs-4WoMjZTxw0hKbMFuD3giSSWC8y6hxSKFp0kbw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0.png?Expires=1797749952&Signature=bRo3Uh18E~cazkf8MT~EEoNdnGNBtu0PFtNu8JEqKLKqgBOpXANEEoB-3VDC-fgfF1436brfj1sZTxf34wYXUFA3qh04fvqheO1zhLn4DfRRsABFt0hi6OBdok0xApTf1W74xv3LZfWXMlzZOKdwGsW81xW6wCaUr9qHJnpJkG5yNfuXKJqVIWGAOByOZTA3PUv5srb8YxDHbrYu2iTb-GZQDLw~S818zzu7MLnvsG4rdnX999Lor7ixt-POKfbP0Bls-abNHzni1kzxxiTCAGHXCqydIxl3bon4KRUwnzkpulh7TVMjg~eklueAUg7lQYbXlKNkvZLVL3RxhrOYpA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0_metallic.png?Expires=1797749952&Signature=csapKlO1SHGT9cmVoozIApodw2HNEfhrtldY0FiqQiaq31gLW3gjkD9anVlugLpyScFqxdneuXojIeWx~~vWilF9kXRPc0AXscBbLEgB2tRqggTjfxPNiuVyo7~LG4kU0kgDvcs5Fh7bQIzhCp46qdslOXfXRoHIPPHLJnd2mF7REuHQVYc1GUzOwLXMAVU-3oQRvv8noH-4Q4ygF0zUH~r4gtDKbQKQufDsP85QHqm1eDb3UHIOE6Kji2pF3KkGoAs~oeyHQEzk3yU0Mm62BzGDzpAssR6al1uJEhc8-KHCkjSOERFC-ED1WygLSIS~HsdZiidNWm8D3eYihzLhyg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0_roughness.png?Expires=1797749952&Signature=gNWBx92XLSg2dPXmO0fQ5Jm17caYHEPyy3qAN7NIqPEOI~am8BLH8JZCa0aBbnFXReSV3XZeCG5Cor3BFqcncMom9gy1xFATulb7sWBiz7MPvxiIYO6~rEe6zVGvmh~oS0Ks6-YFVfLAs2zR9ZbDdAIgwnIAB0E1ToE6xaxsi6v~8d8poKK2Pt6AME~Nbbhh6Tv-C1jx60TdKYqn41zgY0uBSW84HDWWO36K5V7IdscBcymmxKBgr2wieoyKvPfHct9K5b3FqQ9Vo7izX77QHhBOpgAMX4bQnklIXSvQAY1J~bMrWj1-BvTAl86Ap~mhs6s-LRiidWdzw8JJigsttQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0_normal.png?Expires=1797749952&Signature=Ia6SvU~~oMDQbrrtkPzZgcCQn6xkD0eof2Czyh7iHHYjVSUV6K49zEHdGsUzb55wSpGO~X5PuKrg3FMe7n~HoCH9yQ82hgertBbHE52GVorCEpjVFEsS6Un7ZURTiZmfIDs~kBo5FhBEZjFPADm5tKcqGi2RsDon3~kcrsrzff5U7E~Hwha5kexyUaHkPjJucS~TNv-8dRUR3Yr9kbiPZbslkrdQSljKcnV88vUw7b-KDHNEUq9c-q6ZUq6cv1E3Zu6ZcLozDSQl65bl8ugjR3VCZL89W9hecfC3UBr4GMTSQ95mkqH3CsoVh8Cg1Cwq39AEXynffwqvOxllbQD~ow__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749952229,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-b2f7-7490-b40b-5412452198bb",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "sci-fi assault rifle, long barrel with muzzle brake, scope rail with compact optic, curved magazine, solid stock, side view, barrel pointing forward. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 2063912444,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/model.glb?Expires=1797749952&Signature=JXgbI0MpMHBzl~I~sYtba6HkP~8VPjClfbcfwJ-IeQtJlxqmB1GZQHC1ECsCRunkdnrUbwTSn-j0e~anSS5-lNzxsKz2lrCyHTkcSuuQn2Puj5bolfKGtfTdD-QRkgsh~DCyXBgezbQ~iMJx5otECno3mfexPPbGrrFcPtNeHv4SLKOBji1iQCx8xRknbgruHy6X7yToVyFackg2QvalxDKFHcuxVgf7T3Z3slrd0WykWynKPR3laTqGaoAM1z4HrYU-q7e0AN4SLya15bbxTQDNFxgF8f-ZztWk-OT~B57PYDoRTS~ZGMGlzk2-2wOMnoX0FLvxgfyOHm0cOr8lfw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/preview.png?Expires=1797749952&Signature=G1CyPLrqhmaJpkgfX2HJ9bqJMMsTEgU-x6AO4eYlJyCnCShi9~aKTq-KsgA9DUfcoIVb8FYzUdZU3SugumsiWK5yaiokEEGunrEfoZfZnlk4kI08~vl817E3OQAozj118GHOuHrzFBSp0cp5cRInFKw1VBFzznii833ZAsTxM-RqOrLaPyrIM0UQhMAwftcFLkBZqe9BrSuw38bIDA2s0axlkYWOwIwOE4php-VhV4hAkAbQx2RzfNDT68em9BUDb3gN3TDtgYt3CGbAUSPEhqvO-ecKWfImEtcASWSotYTWjhNs-4WoMjZTxw0hKbMFuD3giSSWC8y6hxSKFp0kbw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0.png?Expires=1797749952&Signature=bRo3Uh18E~cazkf8MT~EEoNdnGNBtu0PFtNu8JEqKLKqgBOpXANEEoB-3VDC-fgfF1436brfj1sZTxf34wYXUFA3qh04fvqheO1zhLn4DfRRsABFt0hi6OBdok0xApTf1W74xv3LZfWXMlzZOKdwGsW81xW6wCaUr9qHJnpJkG5yNfuXKJqVIWGAOByOZTA3PUv5srb8YxDHbrYu2iTb-GZQDLw~S818zzu7MLnvsG4rdnX999Lor7ixt-POKfbP0Bls-abNHzni1kzxxiTCAGHXCqydIxl3bon4KRUwnzkpulh7TVMjg~eklueAUg7lQYbXlKNkvZLVL3RxhrOYpA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0_metallic.png?Expires=1797749952&Signature=csapKlO1SHGT9cmVoozIApodw2HNEfhrtldY0FiqQiaq31gLW3gjkD9anVlugLpyScFqxdneuXojIeWx~~vWilF9kXRPc0AXscBbLEgB2tRqggTjfxPNiuVyo7~LG4kU0kgDvcs5Fh7bQIzhCp46qdslOXfXRoHIPPHLJnd2mF7REuHQVYc1GUzOwLXMAVU-3oQRvv8noH-4Q4ygF0zUH~r4gtDKbQKQufDsP85QHqm1eDb3UHIOE6Kji2pF3KkGoAs~oeyHQEzk3yU0Mm62BzGDzpAssR6al1uJEhc8-KHCkjSOERFC-ED1WygLSIS~HsdZiidNWm8D3eYihzLhyg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0_roughness.png?Expires=1797749952&Signature=gNWBx92XLSg2dPXmO0fQ5Jm17caYHEPyy3qAN7NIqPEOI~am8BLH8JZCa0aBbnFXReSV3XZeCG5Cor3BFqcncMom9gy1xFATulb7sWBiz7MPvxiIYO6~rEe6zVGvmh~oS0Ks6-YFVfLAs2zR9ZbDdAIgwnIAB0E1ToE6xaxsi6v~8d8poKK2Pt6AME~Nbbhh6Tv-C1jx60TdKYqn41zgY0uBSW84HDWWO36K5V7IdscBcymmxKBgr2wieoyKvPfHct9K5b3FqQ9Vo7izX77QHhBOpgAMX4bQnklIXSvQAY1J~bMrWj1-BvTAl86Ap~mhs6s-LRiidWdzw8JJigsttQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-bc2f-76c9-a849-4e564fce1d81/output/texture_0_normal.png?Expires=1797749952&Signature=Ia6SvU~~oMDQbrrtkPzZgcCQn6xkD0eof2Czyh7iHHYjVSUV6K49zEHdGsUzb55wSpGO~X5PuKrg3FMe7n~HoCH9yQ82hgertBbHE52GVorCEpjVFEsS6Un7ZURTiZmfIDs~kBo5FhBEZjFPADm5tKcqGi2RsDon3~kcrsrzff5U7E~Hwha5kexyUaHkPjJucS~TNv-8dRUR3Yr9kbiPZbslkrdQSljKcnV88vUw7b-KDHNEUq9c-q6ZUq6cv1E3Zu6ZcLozDSQl65bl8ugjR3VCZL89W9hecfC3UBr4GMTSQ95mkqH3CsoVh8Cg1Cwq39AEXynffwqvOxllbQD~ow__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 6000
+  }
+}

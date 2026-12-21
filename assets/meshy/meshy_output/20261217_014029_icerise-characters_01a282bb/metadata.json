@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "project_name": "icerise-characters",
+  "folder": "20261217_014029_icerise-characters_01a282bb",
+  "root_task_id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+  "created_at": "2026-12-17T06:40:29.901Z",
+  "updated_at": "2026-12-17T06:44:15.556Z",
+  "tasks": [
+    {
+      "task_id": "01a282bb-599f-7596-a534-424d6566427a",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "raider-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a282bb-599f-7596-a534-424d6566427a.json",
+      "operation_id": "16f57777-bd8e-4bf1-9a36-09ba215cc6ac",
+      "created_at": "2026-12-17T06:40:46.213Z",
+      "updated_at": "2026-12-17T06:41:57.929Z"
+    },
+    {
+      "task_id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "player-preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a282bb-0717-7011-8a4a-4a96e9612b0c.json",
+      "operation_id": null,
+      "created_at": "2026-12-17T06:41:52.120Z",
+      "updated_at": "2026-12-17T06:41:52.120Z"
+    },
+    {
+      "task_id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_0717.png"
+      ],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:41:59.691Z",
+      "updated_at": "2026-12-17T06:41:59.691Z"
+    },
+    {
+      "task_id": "01a282bb-599f-7596-a534-424d6566427a",
+      "task_type": "text-to-3d-preview",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [
+        "preview_599f.png"
+      ],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:42:01.347Z",
+      "updated_at": "2026-12-17T06:42:01.347Z"
+    },
+    {
+      "task_id": "01a282bc-d198-76ea-9483-31abe9792cbe",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "player-refine",
+      "parent_task_id": "01a282bb-0717-7011-8a4a-4a96e9612b0c",
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a282bc-d198-76ea-9483-31abe9792cbe.json",
+      "operation_id": "4ea1bbb0-68e8-44bc-804e-f14c4c550893",
+      "created_at": "2026-12-17T06:42:22.768Z",
+      "updated_at": "2026-12-17T06:42:59.090Z"
+    },
+    {
+      "task_id": "01a282bc-e0bd-7174-8bf7-9cb3f3186c76",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "raider-refine",
+      "parent_task_id": "01a282bb-599f-7596-a534-424d6566427a",
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a282bc-e0bd-7174-8bf7-9cb3f3186c76.json",
+      "operation_id": "cb6f08c7-79d2-4320-aedb-15ad28c4154b",
+      "created_at": "2026-12-17T06:42:26.219Z",
+      "updated_at": "2026-12-17T06:43:02.362Z"
+    },
+    {
+      "task_id": "01a282bc-d198-76ea-9483-31abe9792cbe",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [
+        "player-refine.png"
+      ],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:43:00.844Z",
+      "updated_at": "2026-12-17T06:43:00.844Z"
+    },
+    {
+      "task_id": "01a282bc-e0bd-7174-8bf7-9cb3f3186c76",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "preview",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [
+        "raider-refine.png"
+      ],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:43:04.011Z",
+      "updated_at": "2026-12-17T06:43:04.011Z"
+    },
+    {
+      "task_id": "01a282bc-d198-76ea-9483-31abe9792cbe",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "refine-download",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [
+        "player_textured.glb"
+      ],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:43:28.572Z",
+      "updated_at": "2026-12-17T06:43:28.572Z"
+    },
+    {
+      "task_id": "01a282bc-e0bd-7174-8bf7-9cb3f3186c76",
+      "task_type": "text-to-3d-refine",
+      "resource": "text-to-3d",
+      "endpoint": "/openapi/v2/text-to-3d",
+      "stage": "refine-download",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [
+        "raider_textured.glb"
+      ],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:43:31.187Z",
+      "updated_at": "2026-12-17T06:43:31.187Z"
+    },
+    {
+      "task_id": "01a282be-0102-725d-96c8-2b8408a1c68c",
+      "task_type": "rig",
+      "resource": "rigging",
+      "endpoint": "/openapi/v1/rigging",
+      "stage": "player-rig",
+      "parent_task_id": "01a282bc-d198-76ea-9483-31abe9792cbe",
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a282be-0102-725d-96c8-2b8408a1c68c.json",
+      "operation_id": "561ede5f-852b-4302-9a99-5d982c03d1f4",
+      "created_at": "2026-12-17T06:43:42.637Z",
+      "updated_at": "2026-12-17T06:43:54.753Z"
+    },
+    {
+      "task_id": "01a282be-18ab-7456-a441-a2c0b4b5549d",
+      "task_type": "rig",
+      "resource": "rigging",
+      "endpoint": "/openapi/v1/rigging",
+      "stage": "raider-rig",
+      "parent_task_id": "01a282bc-e0bd-7174-8bf7-9cb3f3186c76",
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": "task_01a282be-18ab-7456-a441-a2c0b4b5549d.json",
+      "operation_id": "1b3d2227-8aea-4e23-b17e-fbc95145157d",
+      "created_at": "2026-12-17T06:43:48.255Z",
+      "updated_at": "2026-12-17T06:44:00.620Z"
+    },
+    {
+      "task_id": "01a282be-0102-725d-96c8-2b8408a1c68c",
+      "task_type": "rig",
+      "resource": "rigging",
+      "endpoint": "/openapi/v1/rigging",
+      "stage": "delivered",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:44:12.776Z",
+      "updated_at": "2026-12-17T06:44:12.776Z"
+    },
+    {
+      "task_id": "01a282be-18ab-7456-a441-a2c0b4b5549d",
+      "task_type": "rig",
+      "resource": "rigging",
+      "endpoint": "/openapi/v1/rigging",
+      "stage": "delivered",
+      "parent_task_id": null,
+      "status": "SUCCEEDED",
+      "files": [],
+      "task_json": null,
+      "operation_id": null,
+      "created_at": "2026-12-17T06:44:15.556Z",
+      "updated_at": "2026-12-17T06:44:15.556Z"
+    }
+  ]
+}

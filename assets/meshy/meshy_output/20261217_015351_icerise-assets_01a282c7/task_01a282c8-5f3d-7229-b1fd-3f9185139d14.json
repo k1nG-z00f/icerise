@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-5f3d-7229-b1fd-3f9185139d14",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 400432131,
+  "prompt": "frontier outpost lamp post, metal pole with a caged warm light and power cable. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490501367,
+  "progress": 100,
+  "started_at": 1797490501375,
+  "finished_at": 1797490528513,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-5f3d-7229-b1fd-3f9185139d14/output/model.glb?Expires=1797749728&Signature=URwmFVtOr6xSlJVS39dG7BS87OK6VfIznpcw1WbQeCTM1ulaVpHWswo2Al19mbxXmW2ZZCfFQ80CgvMrEMc0q0~RgTGqcydyHpdJDGAaydjvrCICKYduh3Te~iYhKr9ocNA5RigsZ9mjlBqHHP0bkxenSoc2HUYm~Ygi-X5vhw74gWsf~QqsGOYfgM6ISrQcSAWzCo8fRkaORiFOM9zE5TlU2iGWrvUS3lVu-Zu4DZYDIRbSwiR4wukeKaGKM8O0-MnBwlxK0Ok6019WI~VUnB4ejwV563NDRmSx2wAA378~pMIGi949lCpsDZBuPlUjoVw7cmvyU2JiNz04aCJgAA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-5f3d-7229-b1fd-3f9185139d14/output/preview.png?Expires=1797749728&Signature=XAWs7qDJ-rNWl2YuSMWi2I8Il6-QIgAB6hpbSrbl8WHqtNS32NCTjRlMBtDZASJuRVpfFzBqL6h7FZYEOOk2QeafecDhJ6sU8G7FnxGNgdw35PZCKoNlRK2~xjFcUgoicWN3WlUTMqsaVUatcGpOZrbSZjKCoeulHYK81HH3RIfOtBZ9uBF9IqPNUhJuxL5NmaEpqU87PvSlYcjXwIeF~W5FrdQmUWynrBKPBgDSFIyp1eX7qpzbzbuSkVjQBt-mB-O6YYmcrVBZgV-8nSFWZi5SJVNITSGdZItNIuV3urS4Ckhu56vMHOXTvFZvso9IWNrq1FhAXQOdRiCTajiOMQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749728513,
+  "input": {
+    "mode": "preview",
+    "prompt": "frontier outpost lamp post, metal pole with a caged warm light and power cable. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 2000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 400432131,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-5f3d-7229-b1fd-3f9185139d14/output/model.glb?Expires=1797749728&Signature=URwmFVtOr6xSlJVS39dG7BS87OK6VfIznpcw1WbQeCTM1ulaVpHWswo2Al19mbxXmW2ZZCfFQ80CgvMrEMc0q0~RgTGqcydyHpdJDGAaydjvrCICKYduh3Te~iYhKr9ocNA5RigsZ9mjlBqHHP0bkxenSoc2HUYm~Ygi-X5vhw74gWsf~QqsGOYfgM6ISrQcSAWzCo8fRkaORiFOM9zE5TlU2iGWrvUS3lVu-Zu4DZYDIRbSwiR4wukeKaGKM8O0-MnBwlxK0Ok6019WI~VUnB4ejwV563NDRmSx2wAA378~pMIGi949lCpsDZBuPlUjoVw7cmvyU2JiNz04aCJgAA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-5f3d-7229-b1fd-3f9185139d14/output/preview.png?Expires=1797749728&Signature=XAWs7qDJ-rNWl2YuSMWi2I8Il6-QIgAB6hpbSrbl8WHqtNS32NCTjRlMBtDZASJuRVpfFzBqL6h7FZYEOOk2QeafecDhJ6sU8G7FnxGNgdw35PZCKoNlRK2~xjFcUgoicWN3WlUTMqsaVUatcGpOZrbSZjKCoeulHYK81HH3RIfOtBZ9uBF9IqPNUhJuxL5NmaEpqU87PvSlYcjXwIeF~W5FrdQmUWynrBKPBgDSFIyp1eX7qpzbzbuSkVjQBt-mB-O6YYmcrVBZgV-8nSFWZi5SJVNITSGdZItNIuV3urS4Ckhu56vMHOXTvFZvso9IWNrq1FhAXQOdRiCTajiOMQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 2000
+  }
+}

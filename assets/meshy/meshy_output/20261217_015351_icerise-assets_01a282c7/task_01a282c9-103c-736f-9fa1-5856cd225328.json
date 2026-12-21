@@ -1,0 +1,44 @@
+{
+  "id": "01a282c9-103c-736f-9fa1-5856cd225328",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 4121478353,
+  "prompt": "makeshift scrap barricade, welded metal sheets and wooden planks with snow on top, wide low cover wall. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490545601,
+  "progress": 100,
+  "started_at": 1797490545611,
+  "finished_at": 1797490583899,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-103c-736f-9fa1-5856cd225328/output/model.glb?Expires=1797749783&Signature=Le5F2NNXK4RZFXY9NSY9L3J0B-O7SfZ3kFoqhMQxyQlRS6bhAVp0eZ-MnFb9DJZFfUKLv~5PGK6r6n7FaQExIYPzq1ab3rc-rigE41QuYeLARpiKIDWI-qC6xHkX-m6UYCPVETM1qmi6NRi6TvLMp-ur5TRU~w3AbgLVMxnaxgcePFZ0cNd8P65uOmQk4V3LkpnjsludtvBwL4s~eOO5TZi8jr4mC2GAjleTtgzcvsEZoB2VFq2eOJahp3iD-XXcVXnJputPMVIYgleBSem5SSID~5rhV4jz3gXOQFia0esKflb6CwTqPwF0cO-ZTUjrpaQprdKUA-8jth4mYiRjXg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-103c-736f-9fa1-5856cd225328/output/preview.png?Expires=1797749783&Signature=IBbyhnCH8iTPZVbt2q7KUqQgixrQe9ct7d2P6B8YvLBMtBUT~RavpQJt77XxRsewiHQDZUikXeRxxmVY5a-4VDJ-pKFmEVbDE7ygPqzVEHfK~2qI9DuH7MxIVQACcthVpERnHHnHDLcAHjPSZxz~JyeDjrj1TqYC3NpCxa9AIhpUFaSNhlzFzVZFDo1nd2vGQqj2fI0osF~BsdiKWHbhKqQ32CFd2qv59QPQykZm~KXu-o9mI0LetzmJQkZ3x9ckMsf~qlplimtboTsXAlfaxznuiREPLDSwf0xB8-HpURmDZ6~hwyFzqr~Pw4WT6631qT4FmPIeuPvDLVklaQFneg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749783899,
+  "input": {
+    "mode": "preview",
+    "prompt": "makeshift scrap barricade, welded metal sheets and wooden planks with snow on top, wide low cover wall. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 4121478353,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-103c-736f-9fa1-5856cd225328/output/model.glb?Expires=1797749783&Signature=Le5F2NNXK4RZFXY9NSY9L3J0B-O7SfZ3kFoqhMQxyQlRS6bhAVp0eZ-MnFb9DJZFfUKLv~5PGK6r6n7FaQExIYPzq1ab3rc-rigE41QuYeLARpiKIDWI-qC6xHkX-m6UYCPVETM1qmi6NRi6TvLMp-ur5TRU~w3AbgLVMxnaxgcePFZ0cNd8P65uOmQk4V3LkpnjsludtvBwL4s~eOO5TZi8jr4mC2GAjleTtgzcvsEZoB2VFq2eOJahp3iD-XXcVXnJputPMVIYgleBSem5SSID~5rhV4jz3gXOQFia0esKflb6CwTqPwF0cO-ZTUjrpaQprdKUA-8jth4mYiRjXg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-103c-736f-9fa1-5856cd225328/output/preview.png?Expires=1797749783&Signature=IBbyhnCH8iTPZVbt2q7KUqQgixrQe9ct7d2P6B8YvLBMtBUT~RavpQJt77XxRsewiHQDZUikXeRxxmVY5a-4VDJ-pKFmEVbDE7ygPqzVEHfK~2qI9DuH7MxIVQACcthVpERnHHnHDLcAHjPSZxz~JyeDjrj1TqYC3NpCxa9AIhpUFaSNhlzFzVZFDo1nd2vGQqj2fI0osF~BsdiKWHbhKqQ32CFd2qv59QPQykZm~KXu-o9mI0LetzmJQkZ3x9ckMsf~qlplimtboTsXAlfaxznuiREPLDSwf0xB8-HpURmDZ6~hwyFzqr~Pw4WT6631qT4FmPIeuPvDLVklaQFneg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

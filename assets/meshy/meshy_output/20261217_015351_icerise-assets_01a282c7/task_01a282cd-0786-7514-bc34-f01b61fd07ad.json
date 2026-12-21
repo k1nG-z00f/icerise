@@ -1,0 +1,61 @@
+{
+  "id": "01a282cd-0786-7514-bc34-f01b61fd07ad",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3775296322,
+  "prompt": "outpost crafting workbench, heavy metal table with a vice, tool pegboard at the back, scattered parts. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "outpost crafting workbench, heavy metal table with a vice, tool pegboard at the back, scattered parts. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490807914,
+  "progress": 100,
+  "started_at": 1797490807923,
+  "finished_at": 1797490837175,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/model.glb?Expires=1797750037&Signature=kzTVg2GubeUmDKF3gz5Mde5yFPpUxVHTvQtdX2Od4BFkTs6gucecku1UUVDQlmLG--jaPa~IlgQHauzz7kLoLdHR1U2DNblWjkQLhYMUoZVbb8jmvr4OWuavLxCBtGr0EQ~xm7CBDMjXJ~EQMJyYPxBkxD8jwPQttBIvMDvnJhe13REyhxtsGPGHx-OcKw1iurcnlMd5ItDRa-2EpJNHzndoTHnoWmgCdvKMaF143iBlZAFVuKr2dh48rgP1xUpPRujp6~7HxeGQ69yKLNcBlRBtf9kt9J7zS10SfmJBA45qa2EKgEzwIxZ~UZps-sQamxLyGoSIGV8OV1IjOoJxTA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/preview.png?Expires=1797750037&Signature=Y0JToEuyY7zatvRdt199AOyDav0foLk82ZdVcXDCGlUq4--KM-dBDVLcRhDKiG~fn3mVsMz4w00BVWEScTgz9ipknH4xk~7RNtuNwPhZyfsOyF0Kn7KtyW6vpHfyppm8fmPYNWlaDuJLYR9wB6w0SAHAwqorBNfQawMVpZy3H157tvOCESXcuIR7jPA5klZeh23a7kIHfy4f2ymtgbqMuHJbgizWkTX1vaDUEpGsGhdqMgwuwQ5EamxeH1UOCTvrUz8JZ~CdRSa7CSEjsIQ1c6RpgTUnWXgRicEADnzKarXbIJ1i3lB0HWpuIsnuOplEJPplaWP2~1-uNnKqPws3DA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0.png?Expires=1797750037&Signature=MScmqccCfci-j5J5HrBa63-cB6PATMk8T714D~624xEdpTAafC9QqHqGU2ViHSo3-eOIEgicsElOkFDdu-ChcIsifhnWUIR3kYmqarQ6xwzhuI5dq2QTNnDSJXUvtSrzwLRCQzzTO758Q1goSIhF0AnhrP4pfUGEl~LqiRMUo1eTneT31sGR603GlUwC0lL2XE~qd~ndiEj9NcueNcGdbv10EpSuq2E6t7LbDA2~eC28PKHH4lTCEnNWaczCIcuDE39o3ZLMhR5P4-NpIKXiWgaJVa20GVNkEndbT0kihlISDEDv5SBrj5ZWW2qP8kre0GFwH8nFxkLhj0axpzzNLw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0_metallic.png?Expires=1797750037&Signature=AMeSwX2OD3p2-rs3baWzY9Y69ColSMWwlolWWLoxkNK~ampGTUtPe9AnIDgwJCQNVJy~nCsGoRFY1N21je3cD6tvAqWbVry2GorS-FvfrBLOvMriMUPgcnqEzE~Ld8KFf-ZUy6781mR4tWyG5rQ-7f7pECRA~eWwJdcBVL1sPre-kwrjGeWxZEqZ3Nj-mie2ZKkjJShRGiR19BtVjsrGrBFGjlyED25NbxDOjGoCxj~GIOsOhc1wKL58SMstcCzFMZDmVU34EejQgTezn19ZED3Oklnw~U2I6K-pnHt~bS1bIUrWjVCWLlNunCq2cIhiBNYEBpQA0QJvQjOFcc0J3Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0_roughness.png?Expires=1797750037&Signature=ObO5~3oSOc81dCvM4Z3j~FsvZVUQY0ELdFXiG-78IOP5Lu8ISAAioIkC7GXMyB2ati62NOkRf5PG0548tXnyODiukDuK-~mM-E6GZo~YSEDtQ289LygnsjEId7TnSTaQlGhX7Tt-RA~vc~La2vRDcO~t9lld-6Ylsp4fRTN55FmA0Pz5ILzgDgg1UNs5pXjXsSukG0EkrBuOKzgjFx6jZkq-BMVcwtspwYXfLIMJktyeNLSingeC05TcOjXj7xMHxvLZ477NReFvudks5pOvDtqdZ5WxJAiX9krUpjCpqBqCRFNWMpLCbuvRP1~LdgKEd26baqfE8eWmpDpitenCkQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0_normal.png?Expires=1797750037&Signature=SBbATAt-kkV4tkgh6~4izRhzkMSPXs3n72sDdYEyqnL09JWuZTY9VdfDY6j4rRzCTlZNuSmo4zPT92jOBiLzvWffYRj4~~ArKg4lP5GjGmZk6KDFuPnRFHZn1DaYOU-rwozLKZ-zAap4T6SKZqrkcPrC-buTYof3FmWzqePByiszQnhc02PD71~w6ItAEuDs7~FofyQAQtd647t~3tPaCo3Te-YhsHXiSsnwVezOmZRo2AzRAoTNPgpJHrQ1WVTNsUWL5Q55ZXz1-3Vg6~~hRpUsnJJNAtJvuJkc62k7hXzhQ0tUSKe5Tjm5qQRCqQZRlfEjhtSoqHSALmovn0a~gQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750037175,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-c367-7575-bc73-6e5afae07d97",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "outpost crafting workbench, heavy metal table with a vice, tool pegboard at the back, scattered parts. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3775296322,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/model.glb?Expires=1797750037&Signature=kzTVg2GubeUmDKF3gz5Mde5yFPpUxVHTvQtdX2Od4BFkTs6gucecku1UUVDQlmLG--jaPa~IlgQHauzz7kLoLdHR1U2DNblWjkQLhYMUoZVbb8jmvr4OWuavLxCBtGr0EQ~xm7CBDMjXJ~EQMJyYPxBkxD8jwPQttBIvMDvnJhe13REyhxtsGPGHx-OcKw1iurcnlMd5ItDRa-2EpJNHzndoTHnoWmgCdvKMaF143iBlZAFVuKr2dh48rgP1xUpPRujp6~7HxeGQ69yKLNcBlRBtf9kt9J7zS10SfmJBA45qa2EKgEzwIxZ~UZps-sQamxLyGoSIGV8OV1IjOoJxTA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/preview.png?Expires=1797750037&Signature=Y0JToEuyY7zatvRdt199AOyDav0foLk82ZdVcXDCGlUq4--KM-dBDVLcRhDKiG~fn3mVsMz4w00BVWEScTgz9ipknH4xk~7RNtuNwPhZyfsOyF0Kn7KtyW6vpHfyppm8fmPYNWlaDuJLYR9wB6w0SAHAwqorBNfQawMVpZy3H157tvOCESXcuIR7jPA5klZeh23a7kIHfy4f2ymtgbqMuHJbgizWkTX1vaDUEpGsGhdqMgwuwQ5EamxeH1UOCTvrUz8JZ~CdRSa7CSEjsIQ1c6RpgTUnWXgRicEADnzKarXbIJ1i3lB0HWpuIsnuOplEJPplaWP2~1-uNnKqPws3DA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0.png?Expires=1797750037&Signature=MScmqccCfci-j5J5HrBa63-cB6PATMk8T714D~624xEdpTAafC9QqHqGU2ViHSo3-eOIEgicsElOkFDdu-ChcIsifhnWUIR3kYmqarQ6xwzhuI5dq2QTNnDSJXUvtSrzwLRCQzzTO758Q1goSIhF0AnhrP4pfUGEl~LqiRMUo1eTneT31sGR603GlUwC0lL2XE~qd~ndiEj9NcueNcGdbv10EpSuq2E6t7LbDA2~eC28PKHH4lTCEnNWaczCIcuDE39o3ZLMhR5P4-NpIKXiWgaJVa20GVNkEndbT0kihlISDEDv5SBrj5ZWW2qP8kre0GFwH8nFxkLhj0axpzzNLw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0_metallic.png?Expires=1797750037&Signature=AMeSwX2OD3p2-rs3baWzY9Y69ColSMWwlolWWLoxkNK~ampGTUtPe9AnIDgwJCQNVJy~nCsGoRFY1N21je3cD6tvAqWbVry2GorS-FvfrBLOvMriMUPgcnqEzE~Ld8KFf-ZUy6781mR4tWyG5rQ-7f7pECRA~eWwJdcBVL1sPre-kwrjGeWxZEqZ3Nj-mie2ZKkjJShRGiR19BtVjsrGrBFGjlyED25NbxDOjGoCxj~GIOsOhc1wKL58SMstcCzFMZDmVU34EejQgTezn19ZED3Oklnw~U2I6K-pnHt~bS1bIUrWjVCWLlNunCq2cIhiBNYEBpQA0QJvQjOFcc0J3Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0_roughness.png?Expires=1797750037&Signature=ObO5~3oSOc81dCvM4Z3j~FsvZVUQY0ELdFXiG-78IOP5Lu8ISAAioIkC7GXMyB2ati62NOkRf5PG0548tXnyODiukDuK-~mM-E6GZo~YSEDtQ289LygnsjEId7TnSTaQlGhX7Tt-RA~vc~La2vRDcO~t9lld-6Ylsp4fRTN55FmA0Pz5ILzgDgg1UNs5pXjXsSukG0EkrBuOKzgjFx6jZkq-BMVcwtspwYXfLIMJktyeNLSingeC05TcOjXj7xMHxvLZ477NReFvudks5pOvDtqdZ5WxJAiX9krUpjCpqBqCRFNWMpLCbuvRP1~LdgKEd26baqfE8eWmpDpitenCkQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cd-0786-7514-bc34-f01b61fd07ad/output/texture_0_normal.png?Expires=1797750037&Signature=SBbATAt-kkV4tkgh6~4izRhzkMSPXs3n72sDdYEyqnL09JWuZTY9VdfDY6j4rRzCTlZNuSmo4zPT92jOBiLzvWffYRj4~~ArKg4lP5GjGmZk6KDFuPnRFHZn1DaYOU-rwozLKZ-zAap4T6SKZqrkcPrC-buTYof3FmWzqePByiszQnhc02PD71~w6ItAEuDs7~FofyQAQtd647t~3tPaCo3Te-YhsHXiSsnwVezOmZRo2AzRAoTNPgpJHrQ1WVTNsUWL5Q55ZXz1-3Vg6~~hRpUsnJJNAtJvuJkc62k7hXzhQ0tUSKe5Tjm5qQRCqQZRlfEjhtSoqHSALmovn0a~gQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 5000
+  }
+}

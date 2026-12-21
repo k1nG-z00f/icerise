@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-f785-71d0-b59a-6d7cfc04c14f",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 794344123,
+  "prompt": "deployable sentry gun turret on a tripod base, boxy armoured head with twin barrels and a sensor eye. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "deployable sentry gun turret on a tripod base, boxy armoured head with twin barrels and a sensor eye. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490803019,
+  "progress": 100,
+  "started_at": 1797490803027,
+  "finished_at": 1797490831687,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/model.glb?Expires=1797750031&Signature=F4KCZmZOvSyYIcUT-S0aRSebyAah-Ob6nKOhi~ysa1~6HSlQsGRoM3l5xBKWTlyyRjD8Rz-1TXEdqlqdJyObey64Tx8gryvsejoKBeAKDbxu5CD5d3b0~MWplZqyDeN4-yRdSKrwMOZKLtYjiRKztB1j0OGhoK-mh29eAoeab41lWI5pbWnGfNI2v5tbodV-l3C5zd7WoorVOvKWSy9Lhy01qzWsKNljUvsVX0f-oFZCWa1ZH889vquPopqEHKauykPolJ5zdteuakaDv4N2-AngNgQ2bkjxWoNnFG7NCqkP285Mwcgf5eJbOwEGHOgGGHUywh0ZqONGfms3EjMFAg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/preview.png?Expires=1797750031&Signature=fZDnSKJ7o404ZgJJKz7Dtuit~ntHH5HD9J2lCsOejeIlBKsomROpmJaWk7q6fNThn6FDrxWxwBp3GL9uTEV7u6nV8wv-uDm8MooeEvkHGVXDxzj31gyCFFrQYVfFF~UIUOqCKl4cLD-yjqbYPxkWSurTQbj6vafp42Br8R3q3eG1cqXh~E57~993hS9BxJkn~JvlyFtW3sk2pm6qQLpOD2nODbYnDCy51Nz-k3Ub4dpGcbeK4CZunkCUaCzXX146w67PBM~6Hu0KfMGsofwTJ2rWnO3t5B4bfwaiJx9LNAoPsWKIdmL5gCP7zQYXmdt6z4czUqXkdqxfjbvcvC1XjA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0.png?Expires=1797750031&Signature=NV7y-hun217EV3Ad6RUKJgSoJdKJHTHQEsmc66-KH~EelCTF51c0xkTyNGXMPAQO-9fQ-4C7vzMM0C3Ay2aAp1VjIoG-B6bipehvKv7ipjcha3~gkCdevHVYy9asXHufKJdAC8A0mHdiICNwPE~1uH-gC0Ke0UTPoF6NllHAn4km3vPI1XlK9t2vhfFTWrs68gISkIyFHiGE9GVbgml90WvZvbqeM5w89dOWXBnE9vrpOyigEWyPJm7itGVaJq1k5WgV8YrrROQ0wJPa~OdexYPa4oIO97w~HxF1RZfLZdiRRZmAsW17d1seFvp2wzc20FpgVNLPYLp1XJXlvf2dBw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0_metallic.png?Expires=1797750031&Signature=d3-44lwRLffEBfVezzQfIz56XMU19J1~BCRl9FsEqT8CqWhSauTJz4omXOrhuR1mn9c2gkOoV25g86py7sOt5pubpz4bEcTuX421I~R7jEfrdE9vE7v9X5CJxXXaNRa7zEm5IRNqFJZbEhabtR~xqvyCnNkuqNdUtDEp6X3m6a4CkcFV-zqItF9UvyncUuKpwUUYaNbBLnHDsXRg585sDqS3OnC4DhRiXqlcVgwDYrPP-voyK60kzWOsbgUo2mBfEf2101brt-WkZDFSmOLkdHIzgYSnQ33xOcQ14b9M9IJ4cV4Xcn9JKpz7q~0nezgfkt60FzYjIW3OZyznHBTTqw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0_roughness.png?Expires=1797750031&Signature=h-yjez-0aPSUbiA4TWrsJMQBxrbwEH9Hmg5-mev8Fusa8HgW5Sbep0m1BgLCK7QcBaFe2-SwimjqemNxkWFmUQHY8~nXhUbEPgxVRqsvJqVZZHHJn2lZuvixXw9kzFSjaPHMLmrgYKR36zSJ6zuFS~YICjYz~m4JlzF6qfPdzDmt4grnALiIyoMMqNk3Deo7ZMA6uqSFbdBlYcesJDYuZsjxyaiQCNm9VvkALViCinuo-lAnhhl6kAoFjyz0-at1-t76JRCUUFVBwlf0yiY13McH1aI-RSjXEjuWGhsr1DkxPxUjJfe-ZWQxxlku6JWvIvX9FEM7wJNJIr-NmKe6kw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0_normal.png?Expires=1797750031&Signature=Algk2Qxo8ZuOLZ-X0d6KtKFfjVIZ954IJK-ZYLwY8UJl-aByvhaj5VntR0HTt5kJ11cpVB3z~v6LTwWsNeMw4H7lmqvv2qpf8jXg~VynrmRcFybms7yqLc2h8Izf8TAxie~2PXxJpFAnm~VuGQrlzqJ5X~EdAc6jlvUS3QYVFTJ1wHGOri2b5iVV3xV5~u2CvYXUhCvv1mw18CbIjCaKQnMt-uVbty-883U-~6FPd2XBTkqfKVs8B4rfvzTl-CfoSYP6CbcynLyB5CgicWk9XZQmPw5~1NDO5V3hVm9GO6Z3DGA07GUipEy~4Y497EEYbZkYuU8S35WDONGieywiDw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750031687,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-b1c5-75c1-891c-6f9795ac7219",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "deployable sentry gun turret on a tripod base, boxy armoured head with twin barrels and a sensor eye. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 794344123,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/model.glb?Expires=1797750031&Signature=F4KCZmZOvSyYIcUT-S0aRSebyAah-Ob6nKOhi~ysa1~6HSlQsGRoM3l5xBKWTlyyRjD8Rz-1TXEdqlqdJyObey64Tx8gryvsejoKBeAKDbxu5CD5d3b0~MWplZqyDeN4-yRdSKrwMOZKLtYjiRKztB1j0OGhoK-mh29eAoeab41lWI5pbWnGfNI2v5tbodV-l3C5zd7WoorVOvKWSy9Lhy01qzWsKNljUvsVX0f-oFZCWa1ZH889vquPopqEHKauykPolJ5zdteuakaDv4N2-AngNgQ2bkjxWoNnFG7NCqkP285Mwcgf5eJbOwEGHOgGGHUywh0ZqONGfms3EjMFAg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/preview.png?Expires=1797750031&Signature=fZDnSKJ7o404ZgJJKz7Dtuit~ntHH5HD9J2lCsOejeIlBKsomROpmJaWk7q6fNThn6FDrxWxwBp3GL9uTEV7u6nV8wv-uDm8MooeEvkHGVXDxzj31gyCFFrQYVfFF~UIUOqCKl4cLD-yjqbYPxkWSurTQbj6vafp42Br8R3q3eG1cqXh~E57~993hS9BxJkn~JvlyFtW3sk2pm6qQLpOD2nODbYnDCy51Nz-k3Ub4dpGcbeK4CZunkCUaCzXX146w67PBM~6Hu0KfMGsofwTJ2rWnO3t5B4bfwaiJx9LNAoPsWKIdmL5gCP7zQYXmdt6z4czUqXkdqxfjbvcvC1XjA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0.png?Expires=1797750031&Signature=NV7y-hun217EV3Ad6RUKJgSoJdKJHTHQEsmc66-KH~EelCTF51c0xkTyNGXMPAQO-9fQ-4C7vzMM0C3Ay2aAp1VjIoG-B6bipehvKv7ipjcha3~gkCdevHVYy9asXHufKJdAC8A0mHdiICNwPE~1uH-gC0Ke0UTPoF6NllHAn4km3vPI1XlK9t2vhfFTWrs68gISkIyFHiGE9GVbgml90WvZvbqeM5w89dOWXBnE9vrpOyigEWyPJm7itGVaJq1k5WgV8YrrROQ0wJPa~OdexYPa4oIO97w~HxF1RZfLZdiRRZmAsW17d1seFvp2wzc20FpgVNLPYLp1XJXlvf2dBw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0_metallic.png?Expires=1797750031&Signature=d3-44lwRLffEBfVezzQfIz56XMU19J1~BCRl9FsEqT8CqWhSauTJz4omXOrhuR1mn9c2gkOoV25g86py7sOt5pubpz4bEcTuX421I~R7jEfrdE9vE7v9X5CJxXXaNRa7zEm5IRNqFJZbEhabtR~xqvyCnNkuqNdUtDEp6X3m6a4CkcFV-zqItF9UvyncUuKpwUUYaNbBLnHDsXRg585sDqS3OnC4DhRiXqlcVgwDYrPP-voyK60kzWOsbgUo2mBfEf2101brt-WkZDFSmOLkdHIzgYSnQ33xOcQ14b9M9IJ4cV4Xcn9JKpz7q~0nezgfkt60FzYjIW3OZyznHBTTqw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0_roughness.png?Expires=1797750031&Signature=h-yjez-0aPSUbiA4TWrsJMQBxrbwEH9Hmg5-mev8Fusa8HgW5Sbep0m1BgLCK7QcBaFe2-SwimjqemNxkWFmUQHY8~nXhUbEPgxVRqsvJqVZZHHJn2lZuvixXw9kzFSjaPHMLmrgYKR36zSJ6zuFS~YICjYz~m4JlzF6qfPdzDmt4grnALiIyoMMqNk3Deo7ZMA6uqSFbdBlYcesJDYuZsjxyaiQCNm9VvkALViCinuo-lAnhhl6kAoFjyz0-at1-t76JRCUUFVBwlf0yiY13McH1aI-RSjXEjuWGhsr1DkxPxUjJfe-ZWQxxlku6JWvIvX9FEM7wJNJIr-NmKe6kw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-f785-71d0-b59a-6d7cfc04c14f/output/texture_0_normal.png?Expires=1797750031&Signature=Algk2Qxo8ZuOLZ-X0d6KtKFfjVIZ954IJK-ZYLwY8UJl-aByvhaj5VntR0HTt5kJ11cpVB3z~v6LTwWsNeMw4H7lmqvv2qpf8jXg~VynrmRcFybms7yqLc2h8Izf8TAxie~2PXxJpFAnm~VuGQrlzqJ5X~EdAc6jlvUS3QYVFTJ1wHGOri2b5iVV3xV5~u2CvYXUhCvv1mw18CbIjCaKQnMt-uVbty-883U-~6FPd2XBTkqfKVs8B4rfvzTl-CfoSYP6CbcynLyB5CgicWk9XZQmPw5~1NDO5V3hVm9GO6Z3DGA07GUipEy~4Y497EEYbZkYuU8S35WDONGieywiDw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 5000
+  }
+}

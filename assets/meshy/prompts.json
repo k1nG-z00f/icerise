@@ -1,0 +1,32 @@
+{
+  "_style": "Shared look appended to every prompt so the set matches.",
+  "style": "stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "_polycount": "Passed as should_remesh/target_polycount at generation so no separate remesh is needed.",
+  "models": [
+    {"id": "player",          "dir": "characters", "rig": true,  "height": 1.75, "poly": 20000, "prompt": "rugged female frontier scavenger in insulated padded cold-weather armour, compact jetpack on the back, fur-lined hood down, goggles on forehead, utility belt, gloves, boots, full body, A-pose"},
+    {"id": "raider",          "dir": "characters", "rig": true,  "height": 1.8,  "poly": 15000, "prompt": "hostile frost raider bandit, patched scrap-metal armour plates over ragged layered furs, cracked visor helmet with red glowing eye slit, belts and pouches, full body, A-pose"},
+    {"id": "warden",          "dir": "characters", "rig": true,  "height": 2.3,  "poly": 20000, "prompt": "hulking armoured reactor guardian, heavy riveted industrial exosuit with glowing orange heat vents on shoulders and chest, faceless round helmet, massive gauntlets, full body, A-pose"},
+    {"id": "ice_wolf",        "dir": "creatures",  "rig": false, "poly": 10000, "prompt": "large ice wolf, pale grey-white shaggy fur with dark blue-grey guard hair along the spine, frost crystals on the shoulders, glowing pale blue eyes, standing on all fours, side view neutral stance"},
+    {"id": "rimewyrm",        "dir": "creatures",  "rig": false, "poly": 20000, "prompt": "giant serpentine frost wyrm boss, long segmented body covered in jagged blue ice plates, horned armoured head with glowing cyan eyes and open jaws, coiled pose"},
+    {"id": "pistol",          "dir": "weapons",    "rig": false, "poly": 4000,  "prompt": "compact sci-fi sidearm pistol, boxy slide, short barrel, grip with rubber panels, small glowing energy cell, side view, barrel pointing forward"},
+    {"id": "smg",             "dir": "weapons",    "rig": false, "poly": 5000,  "prompt": "sci-fi submachine gun, short barrel, vertical foregrip, box magazine, folding stock, side view, barrel pointing forward"},
+    {"id": "rifle",           "dir": "weapons",    "rig": false, "poly": 6000,  "prompt": "sci-fi assault rifle, long barrel with muzzle brake, scope rail with compact optic, curved magazine, solid stock, side view, barrel pointing forward"},
+    {"id": "shotgun",         "dir": "weapons",    "rig": false, "poly": 5000,  "prompt": "heavy sci-fi pump shotgun, thick double barrel shroud, pump grip, shell holder on the side, side view, barrel pointing forward"},
+    {"id": "core",            "dir": "gear",       "rig": false, "poly": 3000,  "prompt": "small glowing power core module, cylindrical metal housing with a bright teal energy crystal visible through vents, loot item"},
+    {"id": "module",          "dir": "gear",       "rig": false, "poly": 3000,  "prompt": "compact square circuit upgrade module, chunky metal casing with connector pins and small indicator lights, loot item"},
+    {"id": "plating",         "dir": "gear",       "rig": false, "poly": 3000,  "prompt": "curved armour plating piece, layered metal plates with bolts and a painted stripe, loot item"},
+    {"id": "thrusters",       "dir": "gear",       "rig": false, "poly": 3000,  "prompt": "pair of small jetpack thruster nozzles on a bracket, scorched exhaust bells, loot item"},
+    {"id": "barricade",       "dir": "props",      "rig": false, "poly": 3000,  "prompt": "makeshift scrap barricade, welded metal sheets and wooden planks with snow on top, wide low cover wall"},
+    {"id": "barrier_emitter", "dir": "props",      "rig": false, "poly": 3000,  "prompt": "deployable energy shield emitter, short tripod base with a glowing projector dish on top"},
+    {"id": "campfire",        "dir": "props",      "rig": false, "poly": 3000,  "prompt": "frontier campfire, ring of stones with charred logs and embers, a cooking tripod"},
+    {"id": "cargo_pod",       "dir": "props",      "rig": false, "poly": 6000,  "prompt": "airdropped armoured cargo drop pod, capsule shape with scorched heat shield, landing struts, hatch with hazard stripes"},
+    {"id": "crate",           "dir": "props",      "rig": false, "poly": 2000,  "prompt": "sturdy wooden supply crate reinforced with metal corners and straps, frost on the edges"},
+    {"id": "lamp_post",       "dir": "props",      "rig": false, "poly": 2000,  "prompt": "frontier outpost lamp post, metal pole with a caged warm light and power cable"},
+    {"id": "mend_beacon",     "dir": "props",      "rig": false, "poly": 3000,  "prompt": "deployable healing beacon, slim metal pole on a weighted base with a glowing green medical light ring at the top"},
+    {"id": "relay_mast",      "dir": "props",      "rig": false, "poly": 5000,  "prompt": "tall lattice radio relay mast with dish antennas and blinking lights, guy wires, concrete footing"},
+    {"id": "supply_crate",    "dir": "props",      "rig": false, "poly": 4000,  "prompt": "high-tech metal supply container, ribbed sides, glowing status panel, carry handles"},
+    {"id": "tent",            "dir": "props",      "rig": false, "poly": 2000,  "prompt": "insulated canvas expedition tent with a front flap, guy ropes and snow piled on the roof"},
+    {"id": "turret",          "dir": "props",      "rig": false, "poly": 5000,  "prompt": "deployable sentry gun turret on a tripod base, boxy armoured head with twin barrels and a sensor eye"},
+    {"id": "workbench",       "dir": "props",      "rig": false, "poly": 5000,  "prompt": "outpost crafting workbench, heavy metal table with a vice, tool pegboard at the back, scattered parts"}
+  ]
+}

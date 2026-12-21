@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-8239-774f-91af-8dd8e0798bc5",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 4232392271,
+  "prompt": "giant serpentine frost wyrm boss, long segmented body covered in jagged blue ice plates, horned armoured head with glowing cyan eyes and open jaws, coiled pose. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490446125,
+  "progress": 100,
+  "started_at": 1797490446134,
+  "finished_at": 1797490490086,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-8239-774f-91af-8dd8e0798bc5/output/model.glb?Expires=1797749690&Signature=VZ9XPrvuy7hUwWq0KhcNXHTtv01naPQSEqKiMAZmQbxUgVmtESNDySA~4fGZTekyTyJ~~rnyVPk3ieT8z48jXbUM2K4VAflEClhOZROgaBWM82ud3lWdn0XK65aYP5LRzPAqQ0JNXbIBVxc9EZWfOKe~TQNsBF~b2mlr7U3kL3pZALIpvvK0uSMQ0Nv86oA3KPpHpRveNWhg7aEk~3BdvyvjQgl~Jcwepa7TGUSfNlVXibFTWeB-TqiiolaXAfOXWgbjmYbL-R3URSI-q--j7Q7BfIyfFhClqAXFrWRotPOu0vfG2~edLrJjzWWaRDDvVdCJS2~U4LEp56VeDmeGjw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-8239-774f-91af-8dd8e0798bc5/output/preview.png?Expires=1797749690&Signature=hOLoIJ1vKCSMKOGejkXGBYS~csgFP-dq3Gsoe4J9SReSWrYHmjCkee6prYeLeSfxU763K7ek9Cn8ZOkQB2peupoyqlHMxit-L-ZWUdDiJoklx2hQ2ShVWd~7ufYt6Wq8MIe9H7Cyx8RQGt-YlNROisWaY5G~PhuXckcBQ9ZR74D7ZeqaFGmZMIj7yu9FmYWzdQEvc906bo2Z~9CYwqETVxgirOHPbia6rPF7obK-bTTn3JhDAbhj8U5ZoDgNd-aP5yUjEaA9eoatgzldQL2N94LhbaUD7qCr4Y5xgEHZ9dUYd1OyuQgwCt3kHEQWxLY3AEuYYGf6C2BtmLFHBZc6OQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749690086,
+  "input": {
+    "mode": "preview",
+    "prompt": "giant serpentine frost wyrm boss, long segmented body covered in jagged blue ice plates, horned armoured head with glowing cyan eyes and open jaws, coiled pose. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 20000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 4232392271,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-8239-774f-91af-8dd8e0798bc5/output/model.glb?Expires=1797749690&Signature=VZ9XPrvuy7hUwWq0KhcNXHTtv01naPQSEqKiMAZmQbxUgVmtESNDySA~4fGZTekyTyJ~~rnyVPk3ieT8z48jXbUM2K4VAflEClhOZROgaBWM82ud3lWdn0XK65aYP5LRzPAqQ0JNXbIBVxc9EZWfOKe~TQNsBF~b2mlr7U3kL3pZALIpvvK0uSMQ0Nv86oA3KPpHpRveNWhg7aEk~3BdvyvjQgl~Jcwepa7TGUSfNlVXibFTWeB-TqiiolaXAfOXWgbjmYbL-R3URSI-q--j7Q7BfIyfFhClqAXFrWRotPOu0vfG2~edLrJjzWWaRDDvVdCJS2~U4LEp56VeDmeGjw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-8239-774f-91af-8dd8e0798bc5/output/preview.png?Expires=1797749690&Signature=hOLoIJ1vKCSMKOGejkXGBYS~csgFP-dq3Gsoe4J9SReSWrYHmjCkee6prYeLeSfxU763K7ek9Cn8ZOkQB2peupoyqlHMxit-L-ZWUdDiJoklx2hQ2ShVWd~7ufYt6Wq8MIe9H7Cyx8RQGt-YlNROisWaY5G~PhuXckcBQ9ZR74D7ZeqaFGmZMIj7yu9FmYWzdQEvc906bo2Z~9CYwqETVxgirOHPbia6rPF7obK-bTTn3JhDAbhj8U5ZoDgNd-aP5yUjEaA9eoatgzldQL2N94LhbaUD7qCr4Y5xgEHZ9dUYd1OyuQgwCt3kHEQWxLY3AEuYYGf6C2BtmLFHBZc6OQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 20000
+  }
+}

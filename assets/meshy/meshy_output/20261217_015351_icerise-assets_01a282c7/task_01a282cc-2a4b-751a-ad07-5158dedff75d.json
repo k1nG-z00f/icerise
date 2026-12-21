@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-2a4b-751a-ad07-5158dedff75d",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2295134351,
+  "prompt": "makeshift scrap barricade, welded metal sheets and wooden planks with snow on top, wide low cover wall. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "makeshift scrap barricade, welded metal sheets and wooden planks with snow on top, wide low cover wall. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490756408,
+  "progress": 100,
+  "started_at": 1797490756418,
+  "finished_at": 1797490804568,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/model.glb?Expires=1797750004&Signature=iNgJUk9NODl3GqNIOjhoWWyl3YCicCyhFZAsEpXZTE5ZN~a1mlaL6za-aEG2XqavfK01Xfco3Cnn2goV~3tTtVv5NpyT1NVYy1beIdpOkbUCii1s1a3aeHdjLJA-sS6TlItn-t8dptPJPqLBYJATbP5lOeznFQMcO6UlNaWOyg2XK~Pv6QEdQHzF-jKsDMK2c~RUOjY1NkoCr9oUNw16D2gUCaqHzqlkcysIgfVdbgMA4oLIpXi~MZFIN8soHazhrROwFGaU0h2gYO9lkwMu7fOD-XG0g2E0U1713lZovcUAw59oCyEghrPwAhxNK5IbWRZQpQ8GJy3pIZF6BwB6Rw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/preview.png?Expires=1797750004&Signature=W1bBY0ZLkh~D6D5md8OROdYG4ajSAp3oH32uwPOs654pepo7PvXTqMsqlTRTUUn2PsKp-B2H6ZoFsnqwuMi3uYG8xYMpcqIxyvB0MkPSsgaK18-wJdL2x9FyWpoTp2UZsyJog0Z2qbmQuvoHx65spi1XhfUtBElk7ZcVlkTI5fte7uiR14m19tTXHZII1Vnj88dQ~DE2FsCW5IRb4AFWla0vfgKVSpjTvcNRct7n62S~UeCWmsEYAwxZ9PF29nVDG1N3k1bbMM8cEDQ5afee3yBmWsOX-ZAEv6-xnNkS2RryaurIG89ilUCC5cpbgK99yKHLH8IpGgvcT5NWTcaxFQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0.png?Expires=1797750004&Signature=MGF313phK44Wj4zpqZ-oZhX8Lj~nPlgPWigzuCnT7DjFpCniyUIUeCgsedXK5ZzZeN8R~vDbc5FZDnj65gga6IP2I-O5IKvFnKW59rYTQ8MY0fa-tmzo6QIWCxkcEZ1zyLXrT7VJ1YPvK3RgymHj61CMGwQIWUjgEziVMzFvqkgcXSYBYEcZtG3oYkyu1AVaXdxo1lQGSmwc3nLVpH7rZGHL59l9dMZzqkqtOMEUxUi3kM04QhPwWlFdC~M-o7tJMblootUSbkWVRN4U5jDxCjVgHCrptDLMGNhD9E3CH5l5yymfadrgFXU9mgKA3kHACjPXnMahsWtgY5GjdNwP7A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0_metallic.png?Expires=1797750004&Signature=bwtMTQonz~oq1HiWO-9PicJa4gg~wOM~r2Vs8yql7XlX0u77UFiavcSgJfFGoUGkzR9FQwuL0RcbQMkpddeiyIoAu7W-Uxa~hN7ASVzSUF4fe1jD2Z~B4HNJMA2hf-wMEk1srcQ9syD0MdYV4igbo28TkEP4tERySM5TmX~Mq1he25XZpZpi9xUxOBJSPmAbW3k1rS9wSUrzW2NwinTHRAhj9Z8v-oz-F2OcZj6fbv2Po5buK9MSZ3Inrc3SGX4~oR1GkkHHCIs75boFcPhGlApEeguARkdZBb5-vt6NNM4hOIpaZKdpwIJSvqkIjXxxYO2AZU3O8qzlWiuYpRAUTg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0_roughness.png?Expires=1797750004&Signature=jw0ENtc7KKCRR3omd9fBGBrsLToWDOBcGqdM~xJtdoo7h-oZElvi8HPaHeISndJ7fGOQgknazT3-gLzT1IatcXu3uTJD4gAQssU2CJdYCYqIIeikJK-OFBpnQ2aAjXWW2Zdh9ZpovSoi7Hm4xoI70VsxzMUn~I6hY9EdOcvTjyPXx7LuGFVNUIwfpe53n9gfp4ff~bt6kejvohBUt9EsXIQDUqAXUfEUELjBFu72NdCL-pTMV0Dc~enDtT1xbCSvcrlDKKiTJyoNj8W9WFK~k1ImUHxSKrGT-A-oV02PoaGbyxQj~Uh~vxef0UvFLHLvG53NqJD0H11ehUH7P4dJJg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0_normal.png?Expires=1797750004&Signature=ilrxuJYrIGPdw6OQaaMcPBbFO~fkNbdRFzSLHZkHq7jBR4zs70VHhdxUwtvab3ogxJwgYTPeLgA0qAxnJ1RrXxnFhrCHXDbZ-c3xZDPPlk~HkKCHrHq6FEgh8VdmR~dSU2Kha2AONoGLDV5lADnpz9lXYfDMPswly-wVDQdTjk2Uik4w8rLxeXLf~M6jNj-MhJRcNlUTWTcPcUVM8saViyyvn2EFIW1MFDlvU7CIlyzNIFDNoJN1BRKjBe-dQpX4RLZG0TJgtmGl28yYLN7Zxw8o2RWdixivotRXnazzS9Wa6KtV5hlNoaMmRvJ0TBFscS1PlO27gFejkZ-8LZ8LTA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797750004568,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c9-103c-736f-9fa1-5856cd225328",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "makeshift scrap barricade, welded metal sheets and wooden planks with snow on top, wide low cover wall. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 2295134351,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/model.glb?Expires=1797750004&Signature=iNgJUk9NODl3GqNIOjhoWWyl3YCicCyhFZAsEpXZTE5ZN~a1mlaL6za-aEG2XqavfK01Xfco3Cnn2goV~3tTtVv5NpyT1NVYy1beIdpOkbUCii1s1a3aeHdjLJA-sS6TlItn-t8dptPJPqLBYJATbP5lOeznFQMcO6UlNaWOyg2XK~Pv6QEdQHzF-jKsDMK2c~RUOjY1NkoCr9oUNw16D2gUCaqHzqlkcysIgfVdbgMA4oLIpXi~MZFIN8soHazhrROwFGaU0h2gYO9lkwMu7fOD-XG0g2E0U1713lZovcUAw59oCyEghrPwAhxNK5IbWRZQpQ8GJy3pIZF6BwB6Rw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/preview.png?Expires=1797750004&Signature=W1bBY0ZLkh~D6D5md8OROdYG4ajSAp3oH32uwPOs654pepo7PvXTqMsqlTRTUUn2PsKp-B2H6ZoFsnqwuMi3uYG8xYMpcqIxyvB0MkPSsgaK18-wJdL2x9FyWpoTp2UZsyJog0Z2qbmQuvoHx65spi1XhfUtBElk7ZcVlkTI5fte7uiR14m19tTXHZII1Vnj88dQ~DE2FsCW5IRb4AFWla0vfgKVSpjTvcNRct7n62S~UeCWmsEYAwxZ9PF29nVDG1N3k1bbMM8cEDQ5afee3yBmWsOX-ZAEv6-xnNkS2RryaurIG89ilUCC5cpbgK99yKHLH8IpGgvcT5NWTcaxFQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0.png?Expires=1797750004&Signature=MGF313phK44Wj4zpqZ-oZhX8Lj~nPlgPWigzuCnT7DjFpCniyUIUeCgsedXK5ZzZeN8R~vDbc5FZDnj65gga6IP2I-O5IKvFnKW59rYTQ8MY0fa-tmzo6QIWCxkcEZ1zyLXrT7VJ1YPvK3RgymHj61CMGwQIWUjgEziVMzFvqkgcXSYBYEcZtG3oYkyu1AVaXdxo1lQGSmwc3nLVpH7rZGHL59l9dMZzqkqtOMEUxUi3kM04QhPwWlFdC~M-o7tJMblootUSbkWVRN4U5jDxCjVgHCrptDLMGNhD9E3CH5l5yymfadrgFXU9mgKA3kHACjPXnMahsWtgY5GjdNwP7A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0_metallic.png?Expires=1797750004&Signature=bwtMTQonz~oq1HiWO-9PicJa4gg~wOM~r2Vs8yql7XlX0u77UFiavcSgJfFGoUGkzR9FQwuL0RcbQMkpddeiyIoAu7W-Uxa~hN7ASVzSUF4fe1jD2Z~B4HNJMA2hf-wMEk1srcQ9syD0MdYV4igbo28TkEP4tERySM5TmX~Mq1he25XZpZpi9xUxOBJSPmAbW3k1rS9wSUrzW2NwinTHRAhj9Z8v-oz-F2OcZj6fbv2Po5buK9MSZ3Inrc3SGX4~oR1GkkHHCIs75boFcPhGlApEeguARkdZBb5-vt6NNM4hOIpaZKdpwIJSvqkIjXxxYO2AZU3O8qzlWiuYpRAUTg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0_roughness.png?Expires=1797750004&Signature=jw0ENtc7KKCRR3omd9fBGBrsLToWDOBcGqdM~xJtdoo7h-oZElvi8HPaHeISndJ7fGOQgknazT3-gLzT1IatcXu3uTJD4gAQssU2CJdYCYqIIeikJK-OFBpnQ2aAjXWW2Zdh9ZpovSoi7Hm4xoI70VsxzMUn~I6hY9EdOcvTjyPXx7LuGFVNUIwfpe53n9gfp4ff~bt6kejvohBUt9EsXIQDUqAXUfEUELjBFu72NdCL-pTMV0Dc~enDtT1xbCSvcrlDKKiTJyoNj8W9WFK~k1ImUHxSKrGT-A-oV02PoaGbyxQj~Uh~vxef0UvFLHLvG53NqJD0H11ehUH7P4dJJg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-2a4b-751a-ad07-5158dedff75d/output/texture_0_normal.png?Expires=1797750004&Signature=ilrxuJYrIGPdw6OQaaMcPBbFO~fkNbdRFzSLHZkHq7jBR4zs70VHhdxUwtvab3ogxJwgYTPeLgA0qAxnJ1RrXxnFhrCHXDbZ-c3xZDPPlk~HkKCHrHq6FEgh8VdmR~dSU2Kha2AONoGLDV5lADnpz9lXYfDMPswly-wVDQdTjk2Uik4w8rLxeXLf~M6jNj-MhJRcNlUTWTcPcUVM8saViyyvn2EFIW1MFDlvU7CIlyzNIFDNoJN1BRKjBe-dQpX4RLZG0TJgtmGl28yYLN7Zxw8o2RWdixivotRXnazzS9Wa6KtV5hlNoaMmRvJ0TBFscS1PlO27gFejkZ-8LZ8LTA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

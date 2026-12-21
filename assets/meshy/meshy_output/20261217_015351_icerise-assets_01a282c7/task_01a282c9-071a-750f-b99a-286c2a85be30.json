@@ -1,0 +1,44 @@
+{
+  "id": "01a282c9-071a-750f-b99a-286c2a85be30",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2905295849,
+  "prompt": "pair of small jetpack thruster nozzles on a bracket, scorched exhaust bells, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490543162,
+  "progress": 100,
+  "started_at": 1797490543172,
+  "finished_at": 1797490584985,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-071a-750f-b99a-286c2a85be30/output/model.glb?Expires=1797749784&Signature=fiL22E5HyxJY8TPE4wQRvrUCMkjkqHaTH49HA96Rz3VhN2cc812cJe4za~pUP4-UPDNiwDRKgbQGdF00iWqmeZc6C26CRCyreq94JmkGdi5KDq62v9dp59aWsUVaVzJTO417HWa61L8Ob3mZTyzrWX~HN~IXCsvg2KMPt4z0vJgvxvlWv9axswwfxJSLe6Re9Kgn7bn8UFQZY28tm3DxugmK218-REfKvyuJQqF5P9C4bbn~WUn8n0EA~PM4Z-pn7lcrqJTbUPXaZZQUQ32AKFd-snzI0eakFTBtL8dhF27yRbVrOm1ppDe4ka2f4y2d~7GXICZD5TQHoFOYYJsaWA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-071a-750f-b99a-286c2a85be30/output/preview.png?Expires=1797749784&Signature=e6FRk8aTajANlliLDBQPwrivwVSQbEXQHuRmREOVK0OBMKQcX-cIvBXF8P1v05YbHfNVwlA9n95epbuAS62x8En3bHkDPqVLqjyBA9~I33ytKLkM3AY-A3cgzrgueJe48akhY84IFOopysRTlzRdjWHM5JvEbVTcyj~QXOMD7iXgQzHqQlWovE5wmpWAJqv8EzUNjCXS9OxkDZaI9Ia-gudjFijwRkyHi1LrZETTjGgb9Bta5rkQYWRMVEdN1hM~CtkNkpYRfqMr5WnUq~10ngq6QNUA~RH~QKHw09IbPbqwvZgSrNRt6XBdUltamrtmHAsMlYcJerZ8rnFLD~iSJQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749784985,
+  "input": {
+    "mode": "preview",
+    "prompt": "pair of small jetpack thruster nozzles on a bracket, scorched exhaust bells, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2905295849,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-071a-750f-b99a-286c2a85be30/output/model.glb?Expires=1797749784&Signature=fiL22E5HyxJY8TPE4wQRvrUCMkjkqHaTH49HA96Rz3VhN2cc812cJe4za~pUP4-UPDNiwDRKgbQGdF00iWqmeZc6C26CRCyreq94JmkGdi5KDq62v9dp59aWsUVaVzJTO417HWa61L8Ob3mZTyzrWX~HN~IXCsvg2KMPt4z0vJgvxvlWv9axswwfxJSLe6Re9Kgn7bn8UFQZY28tm3DxugmK218-REfKvyuJQqF5P9C4bbn~WUn8n0EA~PM4Z-pn7lcrqJTbUPXaZZQUQ32AKFd-snzI0eakFTBtL8dhF27yRbVrOm1ppDe4ka2f4y2d~7GXICZD5TQHoFOYYJsaWA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c9-071a-750f-b99a-286c2a85be30/output/preview.png?Expires=1797749784&Signature=e6FRk8aTajANlliLDBQPwrivwVSQbEXQHuRmREOVK0OBMKQcX-cIvBXF8P1v05YbHfNVwlA9n95epbuAS62x8En3bHkDPqVLqjyBA9~I33ytKLkM3AY-A3cgzrgueJe48akhY84IFOopysRTlzRdjWHM5JvEbVTcyj~QXOMD7iXgQzHqQlWovE5wmpWAJqv8EzUNjCXS9OxkDZaI9Ia-gudjFijwRkyHi1LrZETTjGgb9Bta5rkQYWRMVEdN1hM~CtkNkpYRfqMr5WnUq~10ngq6QNUA~RH~QKHw09IbPbqwvZgSrNRt6XBdUltamrtmHAsMlYcJerZ8rnFLD~iSJQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}

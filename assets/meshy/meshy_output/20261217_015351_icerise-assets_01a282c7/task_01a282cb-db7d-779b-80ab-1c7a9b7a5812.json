@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-db7d-779b-80ab-1c7a9b7a5812",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3607341053,
+  "prompt": "small glowing power core module, cylindrical metal housing with a bright teal energy crystal visible through vents, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "small glowing power core module, cylindrical metal housing with a bright teal energy crystal visible through vents, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490731163,
+  "progress": 100,
+  "started_at": 1797490731172,
+  "finished_at": 1797490764686,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/model.glb?Expires=1797749964&Signature=lCLkKN6Mo2QzEPJ-GJ4LKP5PjpfI~2nsJZ-hqkWOBD6C4qBPQcwV~VKpjkID80qi24k8tviTH2a6uUh8H-InHlFDzzFeXbH1v7zPJnkSyem~XQltSb~YEb3Dn3xEPtO~qKbK-g2Z2ea8XgssF~E~9JFmmdcJO2oWTXYUJoWkyVM8EwkcXMqPyeRTKdXMGaKbWNifvlvx38CuePT-Hkags5Q-5vu2fZo22simDv8qJNLowlQHpSsO-ENLq~ENtHTqkFOk2pckYerrv87T~swnyJYAheFT9~-tyfcpNW4VaWzOSgX~X7ZXRdTjMewgW0meKYEJ-~szstzCQ7SaZ-SQMQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/preview.png?Expires=1797749964&Signature=JshPoEO0tejZUAfkPSOsrZ8Xg1HjV8jNc3X5HO~ydFWmFcndyN5zt3ySUaII2kLXe3XoPqs5M7WkpVnmTkQPXHDIW1kYRSHP6--42Rk-F4k6-hPWPaI54dDEvq-~BBGADueA-lYpdInww3PRKVgURnwmkuThRrT6WYf9lfpIrrmel21Qz~~ym79dcXAjwxg-gAmfifDjcthf6xkYDhWRlzWeGIIAhJP7z8BKLkmjnqycpmyX2x4SeurqxsKRRON~QzAlb6UFfiYnWzgzE0RNX2iT5XgBRB~-1K~Bs0Rc9GBVuNO0pXlzf0yP-ZyHuZslqvfxnO7NQ4zC-3vHVM6eNA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0.png?Expires=1797749964&Signature=pH9eTx3gk7u3tht8rC7-4OaYqkpAQYVbpViqz5HnF7XLBwQhbqLniurNbpZCp2qOEVqqKMFKAqt2OQ7SX0ovo9LbHa2szPRnLUhxXOzh21-hN-ZtnpzgcMU-3iRgN6fIvsTXwBtyqv0HWX1Ltk2cTLYD33dqN8YTkaqBy0C99d4tbyPtAamWRtxj1whLbHPJLRvH5cu6OuLsgrgnKUsymut6iPbfeudwTxYLUziFjgvjWWhB6suiSdCbaLIecdUEQVZf2HrXu-ItjQvRvlnzaGVr3vyWZZb9l3nLj-NMmV0Z62z21ClTknsjTjGb36esMzBdIiBjAuK5kqvpnlxnhw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0_metallic.png?Expires=1797749964&Signature=Be7JUntsGq0V3CNPJ-KPhCJ6vieBTx5mKY-OltdqkyCqK~xWMaE2YGzHe~tYdmViJPBH6lY3~X8tWq0wL3yRJK2cp3t2UHoZrhFyQ81JLZwC87VQ6I5HjYZVsF9ryX1zU4zeWg4LpsaEAfJBrnRGzOeS3WUJTPVUUctnYZW04-tV7iiFGitrfbielF4Nyo4LXRYiHlwJsiw3nVDNqz3JIsNUh4krp781T3xHawczp28VAqTN3dLKZJouXLXoe3nQEgklADhqyqXmesoZo2ekOrW4iF~Mvx1v9rsknfobp~g86-fqt82AvmdwxA4DKX8bPCHiU-B7QPn2GVyi9irsIw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0_roughness.png?Expires=1797749964&Signature=hiJfLibG87D9dg5bgEIBvfE1~pyBBMYAHnwwh09fIcYyfPBEZgVV4tluknpga1beSCwmWyZP9ypZrZrkRQEHpOwojKO6~pV~yq74igsw53gFMKNYkNIA2fz4YhRHuzm5gv3uKIXiEUBax15z8dY3~Zqgh52afBWMHWAZLy-1KJ3cxx6w8ndVbzaYj2YWxbx57db6IngAOoTzRNbzX64AtdQCwFs8Waa3cuzQx2AhO~WVAavGU80xnp6szpuhf5YbCgdFlIdgP1LE5RhAz9J8oUP2fxwxk4iukD6bvsvW-8YAV3suHneMom~PSQKBbZBxyX0eDgDKbGa5utvNoAxPIw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0_normal.png?Expires=1797749964&Signature=PV7lfnelisg5qjcGmiCDhqZZi7Jd1jRNC-2O~~t3J~dJ5BjYXEErp~pn-arQQFtdey2i1Na74~WY1KXDyXioz3QfQqxpiLODz9frbdYvv7iyh9qnnp29g~HYn96yYL7yrVIUOxYiOsjGW4rCSVKRN28epIhW98kJANMkhOOdyULM9OSXQw4LeRSaXwhNhls~HrCcJ1VA-u1IsSojyu10AfBZSCwHz5dy8LERboJVn3kBp4ZavNbKXd6ogva9MnMJu-qNNbm73PkuzJ1e3IrNPYsRs7EZEo9YTsIivhq9eF8j2bxcEX5GTXbh8qZhFE92Q0JggxT3gGtmlzARnFfDLQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749964686,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-d27c-77f3-8179-b5686d3efacd",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "small glowing power core module, cylindrical metal housing with a bright teal energy crystal visible through vents, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3607341053,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/model.glb?Expires=1797749964&Signature=lCLkKN6Mo2QzEPJ-GJ4LKP5PjpfI~2nsJZ-hqkWOBD6C4qBPQcwV~VKpjkID80qi24k8tviTH2a6uUh8H-InHlFDzzFeXbH1v7zPJnkSyem~XQltSb~YEb3Dn3xEPtO~qKbK-g2Z2ea8XgssF~E~9JFmmdcJO2oWTXYUJoWkyVM8EwkcXMqPyeRTKdXMGaKbWNifvlvx38CuePT-Hkags5Q-5vu2fZo22simDv8qJNLowlQHpSsO-ENLq~ENtHTqkFOk2pckYerrv87T~swnyJYAheFT9~-tyfcpNW4VaWzOSgX~X7ZXRdTjMewgW0meKYEJ-~szstzCQ7SaZ-SQMQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/preview.png?Expires=1797749964&Signature=JshPoEO0tejZUAfkPSOsrZ8Xg1HjV8jNc3X5HO~ydFWmFcndyN5zt3ySUaII2kLXe3XoPqs5M7WkpVnmTkQPXHDIW1kYRSHP6--42Rk-F4k6-hPWPaI54dDEvq-~BBGADueA-lYpdInww3PRKVgURnwmkuThRrT6WYf9lfpIrrmel21Qz~~ym79dcXAjwxg-gAmfifDjcthf6xkYDhWRlzWeGIIAhJP7z8BKLkmjnqycpmyX2x4SeurqxsKRRON~QzAlb6UFfiYnWzgzE0RNX2iT5XgBRB~-1K~Bs0Rc9GBVuNO0pXlzf0yP-ZyHuZslqvfxnO7NQ4zC-3vHVM6eNA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0.png?Expires=1797749964&Signature=pH9eTx3gk7u3tht8rC7-4OaYqkpAQYVbpViqz5HnF7XLBwQhbqLniurNbpZCp2qOEVqqKMFKAqt2OQ7SX0ovo9LbHa2szPRnLUhxXOzh21-hN-ZtnpzgcMU-3iRgN6fIvsTXwBtyqv0HWX1Ltk2cTLYD33dqN8YTkaqBy0C99d4tbyPtAamWRtxj1whLbHPJLRvH5cu6OuLsgrgnKUsymut6iPbfeudwTxYLUziFjgvjWWhB6suiSdCbaLIecdUEQVZf2HrXu-ItjQvRvlnzaGVr3vyWZZb9l3nLj-NMmV0Z62z21ClTknsjTjGb36esMzBdIiBjAuK5kqvpnlxnhw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0_metallic.png?Expires=1797749964&Signature=Be7JUntsGq0V3CNPJ-KPhCJ6vieBTx5mKY-OltdqkyCqK~xWMaE2YGzHe~tYdmViJPBH6lY3~X8tWq0wL3yRJK2cp3t2UHoZrhFyQ81JLZwC87VQ6I5HjYZVsF9ryX1zU4zeWg4LpsaEAfJBrnRGzOeS3WUJTPVUUctnYZW04-tV7iiFGitrfbielF4Nyo4LXRYiHlwJsiw3nVDNqz3JIsNUh4krp781T3xHawczp28VAqTN3dLKZJouXLXoe3nQEgklADhqyqXmesoZo2ekOrW4iF~Mvx1v9rsknfobp~g86-fqt82AvmdwxA4DKX8bPCHiU-B7QPn2GVyi9irsIw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0_roughness.png?Expires=1797749964&Signature=hiJfLibG87D9dg5bgEIBvfE1~pyBBMYAHnwwh09fIcYyfPBEZgVV4tluknpga1beSCwmWyZP9ypZrZrkRQEHpOwojKO6~pV~yq74igsw53gFMKNYkNIA2fz4YhRHuzm5gv3uKIXiEUBax15z8dY3~Zqgh52afBWMHWAZLy-1KJ3cxx6w8ndVbzaYj2YWxbx57db6IngAOoTzRNbzX64AtdQCwFs8Waa3cuzQx2AhO~WVAavGU80xnp6szpuhf5YbCgdFlIdgP1LE5RhAz9J8oUP2fxwxk4iukD6bvsvW-8YAV3suHneMom~PSQKBbZBxyX0eDgDKbGa5utvNoAxPIw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-db7d-779b-80ab-1c7a9b7a5812/output/texture_0_normal.png?Expires=1797749964&Signature=PV7lfnelisg5qjcGmiCDhqZZi7Jd1jRNC-2O~~t3J~dJ5BjYXEErp~pn-arQQFtdey2i1Na74~WY1KXDyXioz3QfQqxpiLODz9frbdYvv7iyh9qnnp29g~HYn96yYL7yrVIUOxYiOsjGW4rCSVKRN28epIhW98kJANMkhOOdyULM9OSXQw4LeRSaXwhNhls~HrCcJ1VA-u1IsSojyu10AfBZSCwHz5dy8LERboJVn3kBp4ZavNbKXd6ogva9MnMJu-qNNbm73PkuzJ1e3IrNPYsRs7EZEo9YTsIivhq9eF8j2bxcEX5GTXbh8qZhFE92Q0JggxT3gGtmlzARnFfDLQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "01a282cb-ee9b-7011-8b6b-90ea646f6dc2",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 874386467,
+  "prompt": "compact square circuit upgrade module, chunky metal casing with connector pins and small indicator lights, loot item. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "compact square circuit upgrade module, chunky metal casing with connector pins and small indicator lights, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490734343,
+  "progress": 100,
+  "started_at": 1797490734351,
+  "finished_at": 1797490772576,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/model.glb?Expires=1797749972&Signature=f596w90xKaORV1oTcZMt02A326F53NrLwmOfz4djExHvrF8se9p6-SqeBTEhUpQxkikjZ~nZv1zRSYWqza0jbwTVvC6hmWdk~q0Q33itg-q7Pbz8xWStAjkmyF8tXLheAcBeA1OsVn1Gzeo8XtVh1AFKTaj8a0kZu48Vs9cEV5s1hH7qVbluEQEJl~C5raBZUGPPVM7fXup76YFUl~B5fZEiRcLSDL9al~1gfMALAdul79o6UXdPb1CwnR8uosq3gWXW5rNKvsQV9jlt3ALkDDUshF53jNifrxeIBDUeAFlQfUVY5MSw6ZVuftAHnNSaN-55RVrcOB2lMIOb9E0vBw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/preview.png?Expires=1797749972&Signature=bNOyglASwiTVUqwzLBQFXju2Ld8sbaGifSzHl7LfS9Bw7WdwonK46JrU09PXg6nyW3ZEKPdE1rUVfLP6B5knniXZz3wUxFXFpHKBleCM2pq95qGIWK9tbqRSIvdhVvDhcDvLeSiuwy7MxOV2k-82W2iQZq7Do~mxoy-jNrl7vbZlEun-GqfyDjLA7RbMClV1xApkNPt07I5F4gVt9rd4DI~NOJurBZcbtvzAcLHXg37fjd0bwkF5yvi7YprcaYDW9w3rrvOc~u3jGlJGRYaCr1PiAUXbk-N0M46iCzpyTTvjmi74irc9y4Qy5e8L2awUaXANZJAt-lsSTiKaXw-i1A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0.png?Expires=1797749972&Signature=fR55la5dJ6YvXe8~H2wTelbdmyhrDxLOwsnbcRsXZH8lbkhEzewgCyTx58E4MgG79Yg7j50956ISRtVInoOpml8stZsGx5sksLDIoP-5JrtbgC1xs7fcp9W8LrFUTPANoHodhAIIcCDqxPk6WprGoifOMRkDpakthlLf0gFdRhVUJIhzbLdIWTXheAFiB9cxmjOPKvTj6hFC-cgURPZdwKR4tWcDcxq3fG4QmfJ9KizDNNdTDmGNePkzUlPXxcHMbpRakD4oI2qXFiqTNXnRCrylzVIeNRaR-tf4PNravltbCWrRQjCzuzmtGKeS1Jl-cpezUoIhRwp7jaf9zlUy6Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0_metallic.png?Expires=1797749972&Signature=kUA1bkcDL1oatb0q4vTe~uNPW3hSwpi8jj~FDniNEO5UfX6Hoh6BbXjnqGLqoH0c1FOmO408zDv1YQzYFS4DGGA2PqG4bJLd76GD5HsIVdAVPvji7kLnh0JBbLSEyGL8BZVloS2go6tmoBWaXr4dumTEJxLZtvnrZRdnJOs44jyEDmm9cJ-J57aaGZfmtGworFC29FkpcLzJyUONPlSfPJEQvvXpvJOajdluZee-1EkiprAeXC0CLJPZpYFolhkaUdU4xPoljUt8vwH7t5pIOskhoB39qjkMHgRfYMgww9znuQ~xNmUP2cgR0QBEZmML3gDIIyhWYTozZL2IB~iCwA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0_roughness.png?Expires=1797749972&Signature=PqO~O6uzAPvC2LgY84~zkYCXMEoLcVJcsnGztcZcY0hG30w8-1lzEql3cFhZCDaxdr1CfoztaRgYeaCRTemQufoyhJSyicruQeNA-hYRzzqtfloVy0lldpXf1~f3feP3OEAgHO3mIduBAohWHR908swWCsj5hXrM~jEa8yoz30Gm8DfAJK5Y1NNaHJcdZW0QZVpxNKjyo3SNoSU8UQjuwA5MC7pvlx5uViQ~9i8icT3zJLrDhUz4w2nnkWRCu4nWCqV81m8g6I89XkwymAjRCBHInl3enQfXHx09ylEy1rRuxyD798eYYhMsmxwPib2prUsbLGF8BtxXbfoaOSoZpA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0_normal.png?Expires=1797749972&Signature=q0WsiPASlI7HEOgUJBm8~XoTANPVTsuCGe9G8RcZdp2TZKD-Cnuc3cfXVY5OYdxt~js0zlQSbg~oPAeP4rVCkj1H~YqUDXDOrW1dH91XCON~KkJXmhuy9ck-UqMo8YKBz25IFNgnDzRdup1JTm6Q-eektL1q48BR3Gv1EOF6LAXWXiBJ0SHBbOPNB7UUkYBqrMnteVLHByvaL1VhHP4qtVjFJFh4x5NmvSidqyMgWoBbFbQgTpd12NH7KjgRRwk-we38Sn8hoDvrOFTDzCwXxFNiXTgj8oVvrbkuvLLS5XtZppcD4z5IGUTa2nlswCJOXoreMp3zZTb914XyLRopZA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749972576,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c7-e0e5-767b-874d-bc361ab78a54",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "compact square circuit upgrade module, chunky metal casing with connector pins and small indicator lights, loot item. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 874386467,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/model.glb?Expires=1797749972&Signature=f596w90xKaORV1oTcZMt02A326F53NrLwmOfz4djExHvrF8se9p6-SqeBTEhUpQxkikjZ~nZv1zRSYWqza0jbwTVvC6hmWdk~q0Q33itg-q7Pbz8xWStAjkmyF8tXLheAcBeA1OsVn1Gzeo8XtVh1AFKTaj8a0kZu48Vs9cEV5s1hH7qVbluEQEJl~C5raBZUGPPVM7fXup76YFUl~B5fZEiRcLSDL9al~1gfMALAdul79o6UXdPb1CwnR8uosq3gWXW5rNKvsQV9jlt3ALkDDUshF53jNifrxeIBDUeAFlQfUVY5MSw6ZVuftAHnNSaN-55RVrcOB2lMIOb9E0vBw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/preview.png?Expires=1797749972&Signature=bNOyglASwiTVUqwzLBQFXju2Ld8sbaGifSzHl7LfS9Bw7WdwonK46JrU09PXg6nyW3ZEKPdE1rUVfLP6B5knniXZz3wUxFXFpHKBleCM2pq95qGIWK9tbqRSIvdhVvDhcDvLeSiuwy7MxOV2k-82W2iQZq7Do~mxoy-jNrl7vbZlEun-GqfyDjLA7RbMClV1xApkNPt07I5F4gVt9rd4DI~NOJurBZcbtvzAcLHXg37fjd0bwkF5yvi7YprcaYDW9w3rrvOc~u3jGlJGRYaCr1PiAUXbk-N0M46iCzpyTTvjmi74irc9y4Qy5e8L2awUaXANZJAt-lsSTiKaXw-i1A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0.png?Expires=1797749972&Signature=fR55la5dJ6YvXe8~H2wTelbdmyhrDxLOwsnbcRsXZH8lbkhEzewgCyTx58E4MgG79Yg7j50956ISRtVInoOpml8stZsGx5sksLDIoP-5JrtbgC1xs7fcp9W8LrFUTPANoHodhAIIcCDqxPk6WprGoifOMRkDpakthlLf0gFdRhVUJIhzbLdIWTXheAFiB9cxmjOPKvTj6hFC-cgURPZdwKR4tWcDcxq3fG4QmfJ9KizDNNdTDmGNePkzUlPXxcHMbpRakD4oI2qXFiqTNXnRCrylzVIeNRaR-tf4PNravltbCWrRQjCzuzmtGKeS1Jl-cpezUoIhRwp7jaf9zlUy6Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0_metallic.png?Expires=1797749972&Signature=kUA1bkcDL1oatb0q4vTe~uNPW3hSwpi8jj~FDniNEO5UfX6Hoh6BbXjnqGLqoH0c1FOmO408zDv1YQzYFS4DGGA2PqG4bJLd76GD5HsIVdAVPvji7kLnh0JBbLSEyGL8BZVloS2go6tmoBWaXr4dumTEJxLZtvnrZRdnJOs44jyEDmm9cJ-J57aaGZfmtGworFC29FkpcLzJyUONPlSfPJEQvvXpvJOajdluZee-1EkiprAeXC0CLJPZpYFolhkaUdU4xPoljUt8vwH7t5pIOskhoB39qjkMHgRfYMgww9znuQ~xNmUP2cgR0QBEZmML3gDIIyhWYTozZL2IB~iCwA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0_roughness.png?Expires=1797749972&Signature=PqO~O6uzAPvC2LgY84~zkYCXMEoLcVJcsnGztcZcY0hG30w8-1lzEql3cFhZCDaxdr1CfoztaRgYeaCRTemQufoyhJSyicruQeNA-hYRzzqtfloVy0lldpXf1~f3feP3OEAgHO3mIduBAohWHR908swWCsj5hXrM~jEa8yoz30Gm8DfAJK5Y1NNaHJcdZW0QZVpxNKjyo3SNoSU8UQjuwA5MC7pvlx5uViQ~9i8icT3zJLrDhUz4w2nnkWRCu4nWCqV81m8g6I89XkwymAjRCBHInl3enQfXHx09ylEy1rRuxyD798eYYhMsmxwPib2prUsbLGF8BtxXbfoaOSoZpA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cb-ee9b-7011-8b6b-90ea646f6dc2/output/texture_0_normal.png?Expires=1797749972&Signature=q0WsiPASlI7HEOgUJBm8~XoTANPVTsuCGe9G8RcZdp2TZKD-Cnuc3cfXVY5OYdxt~js0zlQSbg~oPAeP4rVCkj1H~YqUDXDOrW1dH91XCON~KkJXmhuy9ck-UqMo8YKBz25IFNgnDzRdup1JTm6Q-eektL1q48BR3Gv1EOF6LAXWXiBJ0SHBbOPNB7UUkYBqrMnteVLHByvaL1VhHP4qtVjFJFh4x5NmvSidqyMgWoBbFbQgTpd12NH7KjgRRwk-we38Sn8hoDvrOFTDzCwXxFNiXTgj8oVvrbkuvLLS5XtZppcD4z5IGUTa2nlswCJOXoreMp3zZTb914XyLRopZA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

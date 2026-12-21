@@ -1,0 +1,61 @@
+{
+  "id": "01a282cc-5f42-768a-91d5-75f01348bc96",
+  "type": "text-to-3d-refine",
+  "mode": "refine",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3503612146,
+  "prompt": "frontier campfire, ring of stones with charred logs and embers, a cooking tripod. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "frontier campfire, ring of stones with charred logs and embers, a cooking tripod. Hand-painted stylized game textures, readable colours, frost on edges",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490765297,
+  "progress": 100,
+  "started_at": 1797490765310,
+  "finished_at": 1797490793410,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/model.glb?Expires=1797749993&Signature=WEhcJNZdUwwSmCnsL~2vBkolCP5AxC4E0FG9DV8eIDog5Rqj6Zp4p2wp24jhP1xWurCIUwNfFpgF1p4nrpp7pVijU3~6YAuVEcD3-YXIgmRSdzcBEXjHaDq-1KUGo~IYr8WSiToZZUPB4LOYaIsv70sBtl0~nAik8PZeVwaVyWOMUPrCEbR6U42k1kBqVtEbgSSanksYJ7cFDMyuwtxh0rycIe3Li7bjw7OPqrI8UeqPB1aQqvZBltEmvS29-eLWCySrRviHGPE9ZCzoa9qA9byB8c4os9jyfyG1ZJv0RczEQ5D7BkNXvkW8a0KbQct-sCCbmC1QiER9izidNfT~GA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/preview.png?Expires=1797749993&Signature=GoEAVNh8Az7xMHHn1RB36TyvQqHiX68O9aGNfQj81AaBAkp1-jOGijQd4v7ocEfmWl8yMkJOTtHTN5DQn4JYzrqFjxJNIsk~rJ3FlDQn6ni4JzDcvvQvKw5ounDYZTewqqUQ-Um2fCxaqzsY4Yi-2BDyriuPdlG2zqHzwE2vdFaJyZX6raZg1-BD~Ks1KujLyO5NcnRKC6rTFIRY80b6vOVDYYlS31auXbleDocKpKu~WU-Js5~OPO9jhgitmwt7pWIOtyhaKXKQ~rVpl0Cg0Jh3N8p4HuMCjkGeRA-CtzoU06GIBKhGxH1BBM7aD2thwG3ockiBpBPpmxF~56skVg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [
+    {
+      "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0.png?Expires=1797749993&Signature=ZZjEZkThPTGGHm5mHwVGdLlTnVVZZXDxpJL1PTbRACiPlTOqNqFRmusf-7mtbf-B~hQccctO7Oa0AacZniE37ZlUTfL9iYn6Ro9f11wLdQZFw7Ej1ePTgXaWdhUTlIL98MgJ9XU-8KgVW3ot3mOSYFSnqUWc~NbbFcJdRA8koIbyLfLK4lB-6PhRzb1MjIfcx~Nrcjp7aOZSXHxDdlQel7yj~no3zTn4B~Rc1RKwGcnd18UxQWkY9Me8a5PGSEV4SW6I4m-gtlJsKRaGc4WQX0dx8uRC8nRbHKXno05dKRxuNaZdWjNri35BDKR6-zKiPOTiWVofhQ7SwhSje62HSQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0_metallic.png?Expires=1797749993&Signature=mM8ze2VntbBRjzm3vjDS-NKfdTb12pJ2kcjd0u-Re1yFG81X8R795UbQqb5d70uX3E1h60u4nrpGXb~ZJ2gsYszv15hxjwNqekfeO2H1A42JSkYmtKqENjlMGUf6gQOA3nfgPRm3nlTXHtRFaBqiHdvuAjRV~KYJ-LX2wvG8Z~vjegU6VP0MbRJ1Omonm3FLao4hBXa2fXvI2UhINjE66Iszbbm22ORsPb8N3Mo0hxOxCq2NxzJzBjqOJrIkXKT4qaYF5WaGdyClQ16rchcDZLZM-9C3jsYijh8v~HFLx5Xib1ulfoFIlEO6Lu~u2PAble9mWznQ3p-rjxcwHuVShg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0_roughness.png?Expires=1797749993&Signature=llOXeaeFMCuHN1q4ImZjMqgzVuEyW4G9GUSW9wTUy47w2MAbMZwmV2MltNw3XASVXt5uHAkhNmqlPWmbFVAaxf5GFtUO-QQBbsAQcMYc6YmlWNTTLW3Wz87TaXClXZNAu~KEu8af-a-uEZgOTibclb1qNouAIYOrGv2ySODhlp3DV0u3qrNN5e1tOFX5Tov4Qwr8IrNhTSzHjHx~PIcMGGWuV1T6xTp0Aqf06QG0SYUYsiTiAeY68Yqrc32Uto0-VSgKngjNa5SMt8HualiVpgVN4qzCJNp6VOY443rx64ViQdcCL73oKdtC0AVSmzLsAviTM4o3sDC75-EtRzr8Vw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0_normal.png?Expires=1797749993&Signature=P~XHA8qilAHDlGX2Wt51MHe9i-NyzRRnnEzNIoZpDmoXWlCUGlH445y4xZltoUz9e~OASDA057bY8Li~11qS8Eau-zLns~b92DWQgyW4JK2KD4Q0BQYF4w~WciTnpwrt2nRrSiXG15m~lCKhsaKmIk-7Nn86w5sby-dfzkgthlCUnSaGptgZzkCSdu~T5cGk0qrSLfFsUcPbcKjjusvb-nFe9nI-RC47dQtK0yQSCQjTdXMN11F5JhZD1Wwa7aZPJJrR~MH5oGLWqYzmuEgzcxeSoaF4VmeKZCljZgYQWTqFLaXvO~2QSq85i6dKJPY-Ymp3e-yzjRvyUGNMJSXmTA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    }
+  ],
+  "consumed_credits": 10,
+  "task_error": null,
+  "expires_at": 1797749993410,
+  "input": {
+    "enable_pbr": true,
+    "mode": "refine",
+    "preview_task_id": "01a282c8-2eb4-7102-9638-c88a44c7816e",
+    "remove_lighting": true,
+    "target_formats": [
+      "glb"
+    ],
+    "texture_prompt": "frontier campfire, ring of stones with charred logs and embers, a cooking tripod. Hand-painted stylized game textures, readable colours, frost on edges",
+    "texture_resolution": "2k"
+  },
+  "output": {
+    "seed": 3503612146,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/model.glb?Expires=1797749993&Signature=WEhcJNZdUwwSmCnsL~2vBkolCP5AxC4E0FG9DV8eIDog5Rqj6Zp4p2wp24jhP1xWurCIUwNfFpgF1p4nrpp7pVijU3~6YAuVEcD3-YXIgmRSdzcBEXjHaDq-1KUGo~IYr8WSiToZZUPB4LOYaIsv70sBtl0~nAik8PZeVwaVyWOMUPrCEbR6U42k1kBqVtEbgSSanksYJ7cFDMyuwtxh0rycIe3Li7bjw7OPqrI8UeqPB1aQqvZBltEmvS29-eLWCySrRviHGPE9ZCzoa9qA9byB8c4os9jyfyG1ZJv0RczEQ5D7BkNXvkW8a0KbQct-sCCbmC1QiER9izidNfT~GA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/preview.png?Expires=1797749993&Signature=GoEAVNh8Az7xMHHn1RB36TyvQqHiX68O9aGNfQj81AaBAkp1-jOGijQd4v7ocEfmWl8yMkJOTtHTN5DQn4JYzrqFjxJNIsk~rJ3FlDQn6ni4JzDcvvQvKw5ounDYZTewqqUQ-Um2fCxaqzsY4Yi-2BDyriuPdlG2zqHzwE2vdFaJyZX6raZg1-BD~Ks1KujLyO5NcnRKC6rTFIRY80b6vOVDYYlS31auXbleDocKpKu~WU-Js5~OPO9jhgitmwt7pWIOtyhaKXKQ~rVpl0Cg0Jh3N8p4HuMCjkGeRA-CtzoU06GIBKhGxH1BBM7aD2thwG3ockiBpBPpmxF~56skVg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0.png?Expires=1797749993&Signature=ZZjEZkThPTGGHm5mHwVGdLlTnVVZZXDxpJL1PTbRACiPlTOqNqFRmusf-7mtbf-B~hQccctO7Oa0AacZniE37ZlUTfL9iYn6Ro9f11wLdQZFw7Ej1ePTgXaWdhUTlIL98MgJ9XU-8KgVW3ot3mOSYFSnqUWc~NbbFcJdRA8koIbyLfLK4lB-6PhRzb1MjIfcx~Nrcjp7aOZSXHxDdlQel7yj~no3zTn4B~Rc1RKwGcnd18UxQWkY9Me8a5PGSEV4SW6I4m-gtlJsKRaGc4WQX0dx8uRC8nRbHKXno05dKRxuNaZdWjNri35BDKR6-zKiPOTiWVofhQ7SwhSje62HSQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0_metallic.png?Expires=1797749993&Signature=mM8ze2VntbBRjzm3vjDS-NKfdTb12pJ2kcjd0u-Re1yFG81X8R795UbQqb5d70uX3E1h60u4nrpGXb~ZJ2gsYszv15hxjwNqekfeO2H1A42JSkYmtKqENjlMGUf6gQOA3nfgPRm3nlTXHtRFaBqiHdvuAjRV~KYJ-LX2wvG8Z~vjegU6VP0MbRJ1Omonm3FLao4hBXa2fXvI2UhINjE66Iszbbm22ORsPb8N3Mo0hxOxCq2NxzJzBjqOJrIkXKT4qaYF5WaGdyClQ16rchcDZLZM-9C3jsYijh8v~HFLx5Xib1ulfoFIlEO6Lu~u2PAble9mWznQ3p-rjxcwHuVShg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0_roughness.png?Expires=1797749993&Signature=llOXeaeFMCuHN1q4ImZjMqgzVuEyW4G9GUSW9wTUy47w2MAbMZwmV2MltNw3XASVXt5uHAkhNmqlPWmbFVAaxf5GFtUO-QQBbsAQcMYc6YmlWNTTLW3Wz87TaXClXZNAu~KEu8af-a-uEZgOTibclb1qNouAIYOrGv2ySODhlp3DV0u3qrNN5e1tOFX5Tov4Qwr8IrNhTSzHjHx~PIcMGGWuV1T6xTp0Aqf06QG0SYUYsiTiAeY68Yqrc32Uto0-VSgKngjNa5SMt8HualiVpgVN4qzCJNp6VOY443rx64ViQdcCL73oKdtC0AVSmzLsAviTM4o3sDC75-EtRzr8Vw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282cc-5f42-768a-91d5-75f01348bc96/output/texture_0_normal.png?Expires=1797749993&Signature=P~XHA8qilAHDlGX2Wt51MHe9i-NyzRRnnEzNIoZpDmoXWlCUGlH445y4xZltoUz9e~OASDA057bY8Li~11qS8Eau-zLns~b92DWQgyW4JK2KD4Q0BQYF4w~WciTnpwrt2nRrSiXG15m~lCKhsaKmIk-7Nn86w5sby-dfzkgthlCUnSaGptgZzkCSdu~T5cGk0qrSLfFsUcPbcKjjusvb-nFe9nI-RC47dQtK0yQSCQjTdXMN11F5JhZD1Wwa7aZPJJrR~MH5oGLWqYzmuEgzcxeSoaF4VmeKZCljZgYQWTqFLaXvO~2QSq85i6dKJPY-Ymp3e-yzjRvyUGNMJSXmTA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": null,
+        "emission": null
+      }
+    ],
+    "face_count": 3000
+  }
+}

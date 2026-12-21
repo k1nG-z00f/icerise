@@ -1,0 +1,44 @@
+{
+  "id": "01a282c7-b2f7-7490-b40b-5412452198bb",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 172207095,
+  "prompt": "sci-fi assault rifle, long barrel with muzzle brake, scope rail with compact optic, curved magazine, solid stock, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490457994,
+  "progress": 100,
+  "started_at": 1797490458002,
+  "finished_at": 1797490489461,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-b2f7-7490-b40b-5412452198bb/output/model.glb?Expires=1797749689&Signature=LtAJMD1RWvXIBsRKgLUmPPg8f0WNp67imQmLiKYjEpiUwMdGVZCZER~brCki9LRPk-W7lfB8XzSNQWDMP0n-mrmZvUqiCWiQM2Me9QQ3OysTc0Fne2zTRGjDJOhVrKJ0W-ZzveL71vY95XBB8RWKIXxmSUM-xlZU1AYESA63VffLB1pdE5wA9kCr6rBSEJsa9KYNlaRFtt08GgPtudKxTJy1hXaP6iPaVAEcz06rk2Wi4wFYaMoi64VUc7t~EyExCBJuo3bL1GM4MEo1aqUDNAEA3rEZcewSobAIRZgpWgVgZKgO9yfiLrU3t76xnC424b8YPP~xSg4vOg3zScHnsg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-b2f7-7490-b40b-5412452198bb/output/preview.png?Expires=1797749689&Signature=iC1rl1Ws3O4P9Fx~C3ukT2dh2B9ZJdaDm5sEKQhhSDAgIATTUsr5aOwiIsSQ36gQ7mfQG67S80AcBxYPe16mN30Es9wZ5YWtMGBcVT6xYV7lb8neYRAMdPs4Vsken2DWKq~8OZdbg65mIH5CqaDorYKywsXNsUCUqCMwEj23O~jrQGkKRZz1KD33Xs8zZus5Op-fV7XKoA6zOTkA7wXiIUnjBz5JWJjKQ9kY9bj6pVCOreAEyNAsZbf15QP37qTXDcYGhomydQIdFf47TIkh5uRLTzsUqSWAuXriZWiifCMhi-x7OdRnsQqY0pz6OWVhoCFSnGtSUabKRPV7nJGAXg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749689461,
+  "input": {
+    "mode": "preview",
+    "prompt": "sci-fi assault rifle, long barrel with muzzle brake, scope rail with compact optic, curved magazine, solid stock, side view, barrel pointing forward. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 6000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 172207095,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-b2f7-7490-b40b-5412452198bb/output/model.glb?Expires=1797749689&Signature=LtAJMD1RWvXIBsRKgLUmPPg8f0WNp67imQmLiKYjEpiUwMdGVZCZER~brCki9LRPk-W7lfB8XzSNQWDMP0n-mrmZvUqiCWiQM2Me9QQ3OysTc0Fne2zTRGjDJOhVrKJ0W-ZzveL71vY95XBB8RWKIXxmSUM-xlZU1AYESA63VffLB1pdE5wA9kCr6rBSEJsa9KYNlaRFtt08GgPtudKxTJy1hXaP6iPaVAEcz06rk2Wi4wFYaMoi64VUc7t~EyExCBJuo3bL1GM4MEo1aqUDNAEA3rEZcewSobAIRZgpWgVgZKgO9yfiLrU3t76xnC424b8YPP~xSg4vOg3zScHnsg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c7-b2f7-7490-b40b-5412452198bb/output/preview.png?Expires=1797749689&Signature=iC1rl1Ws3O4P9Fx~C3ukT2dh2B9ZJdaDm5sEKQhhSDAgIATTUsr5aOwiIsSQ36gQ7mfQG67S80AcBxYPe16mN30Es9wZ5YWtMGBcVT6xYV7lb8neYRAMdPs4Vsken2DWKq~8OZdbg65mIH5CqaDorYKywsXNsUCUqCMwEj23O~jrQGkKRZz1KD33Xs8zZus5Op-fV7XKoA6zOTkA7wXiIUnjBz5JWJjKQ9kY9bj6pVCOreAEyNAsZbf15QP37qTXDcYGhomydQIdFf47TIkh5uRLTzsUqSWAuXriZWiifCMhi-x7OdRnsQqY0pz6OWVhoCFSnGtSUabKRPV7nJGAXg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 6000
+  }
+}

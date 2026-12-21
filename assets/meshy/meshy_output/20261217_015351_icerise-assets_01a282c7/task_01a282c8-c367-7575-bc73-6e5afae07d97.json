@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-c367-7575-bc73-6e5afae07d97",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 3170221701,
+  "prompt": "outpost crafting workbench, heavy metal table with a vice, tool pegboard at the back, scattered parts. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490527421,
+  "progress": 100,
+  "started_at": 1797490527431,
+  "finished_at": 1797490582017,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-c367-7575-bc73-6e5afae07d97/output/model.glb?Expires=1797749782&Signature=ge1xzaokVLmgrhusuSGylwYWZNVxXI-0E4cScajdR~dpXyb9aVMBxT-K37JT3BVQ5Aiw-8rnf54sM54JlwV66DcXQro1BdPo874Da7qLyZQrBy5AWzg5sSjPijuAuFMTIK1pZzSz6dOkNYiSO5TjU7MLytqnNIt8xTZYI4OaahceymU~GewXPu-NuNRx~nvyT7Eq-HiMjzYksJYSGHAFTPU5c0ePFgWqvd0tSPFLY2b2ATYAv17uCbOCGvmyLzghBKM4LaIVOmu-eCpJn3sCECW8FZyY6G2hnucDieCIv77kOFUa~WXaSdcT5Mpr8AbeQZyxXiNK5ilLpiAnaIsUiQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-c367-7575-bc73-6e5afae07d97/output/preview.png?Expires=1797749782&Signature=Wqnmusk6PT5GVDBRnGqqgkhBX39Kyi9tpra22Y-EBNlEz3hNCBKqOmHeaOkoRNi019~g8mD72qBFZKN-rJGLcB41TIMdKtE3V1CDY9KifJxAB3n8m2De8f86iH6NJKdPAk9kJNJfaErbCUK8NDu37tDAl~jwcRbzsyrR~CqPyZORdnDnkQpExsKmFEZTUAIIAU7FuHKu~lPyhfiEfEiyHwW0OeSvSMDmg2HFQhw8obkZF7H73z8qfJod6zY6Z54ICybcvz0Az6Ou80Z-c~u3RGSvTCHLpcXkACAZj8ctZp8co7bdgZk~pssvH-vpflQ1HXMY0kZETLsXT1rwT9BPWg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749782017,
+  "input": {
+    "mode": "preview",
+    "prompt": "outpost crafting workbench, heavy metal table with a vice, tool pegboard at the back, scattered parts. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 5000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 3170221701,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-c367-7575-bc73-6e5afae07d97/output/model.glb?Expires=1797749782&Signature=ge1xzaokVLmgrhusuSGylwYWZNVxXI-0E4cScajdR~dpXyb9aVMBxT-K37JT3BVQ5Aiw-8rnf54sM54JlwV66DcXQro1BdPo874Da7qLyZQrBy5AWzg5sSjPijuAuFMTIK1pZzSz6dOkNYiSO5TjU7MLytqnNIt8xTZYI4OaahceymU~GewXPu-NuNRx~nvyT7Eq-HiMjzYksJYSGHAFTPU5c0ePFgWqvd0tSPFLY2b2ATYAv17uCbOCGvmyLzghBKM4LaIVOmu-eCpJn3sCECW8FZyY6G2hnucDieCIv77kOFUa~WXaSdcT5Mpr8AbeQZyxXiNK5ilLpiAnaIsUiQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-c367-7575-bc73-6e5afae07d97/output/preview.png?Expires=1797749782&Signature=Wqnmusk6PT5GVDBRnGqqgkhBX39Kyi9tpra22Y-EBNlEz3hNCBKqOmHeaOkoRNi019~g8mD72qBFZKN-rJGLcB41TIMdKtE3V1CDY9KifJxAB3n8m2De8f86iH6NJKdPAk9kJNJfaErbCUK8NDu37tDAl~jwcRbzsyrR~CqPyZORdnDnkQpExsKmFEZTUAIIAU7FuHKu~lPyhfiEfEiyHwW0OeSvSMDmg2HFQhw8obkZF7H73z8qfJod6zY6Z54ICybcvz0Az6Ou80Z-c~u3RGSvTCHLpcXkACAZj8ctZp8co7bdgZk~pssvH-vpflQ1HXMY0kZETLsXT1rwT9BPWg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 5000
+  }
+}

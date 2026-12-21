@@ -1,0 +1,44 @@
+{
+  "id": "01a282c8-2eb4-7102-9638-c88a44c7816e",
+  "type": "text-to-3d-preview",
+  "mode": "preview",
+  "name": "",
+  "model_type": "standard",
+  "seed": 2537312249,
+  "prompt": "frontier campfire, ring of stones with charred logs and embers, a cooking tripod. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+  "texture_prompt": "",
+  "texture_image_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797490489039,
+  "progress": 100,
+  "started_at": 1797490489049,
+  "finished_at": 1797490536800,
+  "model_urls": {
+    "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-2eb4-7102-9638-c88a44c7816e/output/model.glb?Expires=1797749736&Signature=D2eQhgaKgjWBdEOsG27mhs556lcurJd-pNDnsZ~iIjojyR9ZFF8b1bTOEBCjCRqMSi6pWx1vr~42XIn31z5ficaWLlVSrcjeLVk~O3pw4kIhl162KReVExCeMwfxSoWahScPLLcO1Yy5i1F7q6Jh1afBAytygc~kUC3IC2qhyn4YsosIflpNS3L1D3iZ1myVHrExm96JFMdTgDAWVtLo76sHIhBoTUb9y2LDt6CWRaO2vJNyTLnQ7z0FJRgBrHoFrituEiMsO2sx3OE42tmolU2Xk1zXuzdRljDZU16YiQNWRFK6rBshRO0t6vjvL4HCOOSXQ~DglLtdIrRL7npEbg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-2eb4-7102-9638-c88a44c7816e/output/preview.png?Expires=1797749736&Signature=ksd9K3Oxt~oRuAk-i2aO8IrTF8AXC68HqDTrxN379lhaX01YX8ZudRNTkhu2wdeyvST2gLc3aMk49Fi8-Kz7Ogrk2l7oImHp2XV1J-0QzOXtQOhf3QFiKgxOtpbYKVw7Ok7GF8amrr6bN11VyC~DsFSFNX~TVmQbK-eSfGJKSRSwtTAVCNFNj4rwW8QMpqZcal0TuXifSx6bp~fjD9~Xg0wfFLT9NUxk~xQcQepRRcfPwxODW0JuWoGXM5k2lz8ciP0FVmYHy4kx7HOrRmNChMt-sKEScB7Gp4hK24o2WbQfq4kEuKIiSG825KSnta5hK79k6t5UHtunVfow9kLi5A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+  "texture_urls": [],
+  "consumed_credits": 20,
+  "task_error": null,
+  "expires_at": 1797749736800,
+  "input": {
+    "mode": "preview",
+    "prompt": "frontier campfire, ring of stones with charred logs and embers, a cooking tripod. stylized sci-fi game asset for a frozen frontier world, hand-painted PBR textures, chunky readable silhouette, worn painted metal with frost and teal accent lights",
+    "should_remesh": true,
+    "target_formats": [
+      "glb"
+    ],
+    "target_polycount": 3000,
+    "topology": "triangle"
+  },
+  "output": {
+    "seed": 2537312249,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-2eb4-7102-9638-c88a44c7816e/output/model.glb?Expires=1797749736&Signature=D2eQhgaKgjWBdEOsG27mhs556lcurJd-pNDnsZ~iIjojyR9ZFF8b1bTOEBCjCRqMSi6pWx1vr~42XIn31z5ficaWLlVSrcjeLVk~O3pw4kIhl162KReVExCeMwfxSoWahScPLLcO1Yy5i1F7q6Jh1afBAytygc~kUC3IC2qhyn4YsosIflpNS3L1D3iZ1myVHrExm96JFMdTgDAWVtLo76sHIhBoTUb9y2LDt6CWRaO2vJNyTLnQ7z0FJRgBrHoFrituEiMsO2sx3OE42tmolU2Xk1zXuzdRljDZU16YiQNWRFK6rBshRO0t6vjvL4HCOOSXQ~DglLtdIrRL7npEbg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "thumbnail_url": "https://assets.meshy.ai/6d6f5729-2dd6-4707-b806-8bc4037a0d51/tasks/01a282c8-2eb4-7102-9638-c88a44c7816e/output/preview.png?Expires=1797749736&Signature=ksd9K3Oxt~oRuAk-i2aO8IrTF8AXC68HqDTrxN379lhaX01YX8ZudRNTkhu2wdeyvST2gLc3aMk49Fi8-Kz7Ogrk2l7oImHp2XV1J-0QzOXtQOhf3QFiKgxOtpbYKVw7Ok7GF8amrr6bN11VyC~DsFSFNX~TVmQbK-eSfGJKSRSwtTAVCNFNj4rwW8QMpqZcal0TuXifSx6bp~fjD9~Xg0wfFLT9NUxk~xQcQepRRcfPwxODW0JuWoGXM5k2lz8ciP0FVmYHy4kx7HOrRmNChMt-sKEScB7Gp4hK24o2WbQfq4kEuKIiSG825KSnta5hK79k6t5UHtunVfow9kLi5A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "alpha_thumbnail_url": null,
+    "texture_urls": [],
+    "face_count": 3000
+  }
+}
