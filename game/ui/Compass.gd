@@ -73,6 +73,12 @@ func _draw() -> void:
 	draw_line(Vector2(WIDTH * 0.5, 0), Vector2(WIDTH * 0.5, 24), Color(1, 0.9, 0.4), 2.0)
 	var me := player.global_position
 	_marker(font, me, OUTPOST, C_OUTPOST, "house", true)
+	# Settlements: cities and capitals always, towns and villages when near.
+	if world.builder:
+		for st in world.builder.sites:
+			var sd: float = Vector2(st.pos.x - me.x, st.pos.z - me.z).length()
+			if st.kind in ["city", "capital"] or sd < 500.0:
+				_marker(font, me, st.pos, Color(1.0, 0.85, 0.55), "house", st.kind in ["city", "capital"] and sd > float(st.radius))
 	for c in world.camps:
 		var d: float = me.distance_to(c.pos)
 		if d < CAMP_RANGE and d > 15.0:

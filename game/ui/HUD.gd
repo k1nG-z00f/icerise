@@ -20,7 +20,13 @@ var _ammo_label: Label
 var _slots_label: Label
 var _cash_label: Label
 var _info_label: Label
+var _zone_id := ""
+var _place_name := ""
 var _feed: VBoxContainer
+var _banner: VBoxContainer
+var _banner_title: Label
+var _banner_sub: Label
+var _banner_tween: Tween
 var _prompt: PanelContainer
 var _prompt_label: RichTextLabel
 var _damage_flash: ColorRect
@@ -29,6 +35,9 @@ var _inv_slots: GridContainer
 var _inv_grid: GridContainer
 var _inv_detail: RichTextLabel
 var _pause_panel: PanelContainer
+var _pause_center: CenterContainer
+var _pause_card: PanelContainer
+var _pause_info: Label
 var _dead_label: Label
 var _ability_bar: AbilityBar
 var _rig_picker: RigPicker
@@ -145,6 +154,21 @@ func _ready() -> void:
 	_feed.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(_feed)
 
+	# Upper centre: zone / settlement banner
+	_banner = VBoxContainer.new()
+	_banner.set_anchors_preset(Control.PRESET_CENTER_TOP)
+	_banner.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	_banner.position.y = 120
+	_banner.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_banner.modulate.a = 0.0
+	root.add_child(_banner)
+	_banner_title = _label(_banner, "", 34)
+	_banner_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_banner_title.add_theme_constant_override("outline_size", 8)
+	_banner_sub = _label(_banner, "", 17)
+	_banner_sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_banner_sub.add_theme_constant_override("outline_size", 6)
+
 	# Centre-bottom: loot prompt / compare card
 	_prompt = PanelContainer.new()
 	_prompt.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
@@ -230,10 +254,9 @@ func _bar(parent: Control, c: Color, h: int) -> ProgressBar:
 	var b := ProgressBar.new()
 	b.show_percentage = false
 	b.custom_minimum_size = Vector2(300, h)
-	var fill := StyleBoxFlat.new()
-	fill.bg_color = c
-	var bg := StyleBoxFlat.new()
-	bg.bg_color = Color(0, 0, 0, 0.5)
+	var fill := UITheme.box(c, c.lightened(0.35), 0, 3, 0.0)
+	fill.border_width_top = 1
+	var bg := UITheme.box(Color(0.02, 0.03, 0.05, 0.6), Color(1, 1, 1, 0.12), 1, 3, 0.0)
 	b.add_theme_stylebox_override("fill", fill)
 	b.add_theme_stylebox_override("background", bg)
 	b.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -261,7 +284,19 @@ func _process(delta: float) -> void:
 	_crosshair.visible = not _inv_panel.visible and not player.dead
 	var online := "Solo" if not Net.is_online() else "%s  -  %d players%s" % [Net.world_name(), get_tree().get_nodes_in_group("players").size(), "  (host)" if Net.is_host() else ""]
 	var p := player.global_position
-	_info_label.text = "%s\n%d, %d  alt %dm" % [online, p.x, p.z, p.y]
+	var zone := Zones.at(p.x, p.z)
+	var place: Dictionary = world.builder.site_at(p.x, p.z) if world and world.builder and Net.instance == "" else {}
+	_info_label.text = "%s\n%s%s\n%d, %d  alt %dm" % [online, Zones.label(zone),
+		("\n" + str(place.name)) if not place.is_empty() else "", p.x, p.z, p.y]
+	if zone.id != _zone_id and Net.instance == "":
+		if true:
+			banner(zone.name, "Recommended level %d-%d" % [int(zone.min), int(zone.max)], zone.color)
+		_zone_id = zone.id
+	var place_name: String = place.get("name", "")
+	if place_name != _place_name:
+		if place_name != "":
+			banner(place_name, Settlements.KINDS[place.kind].label, Color(1.0, 0.88, 0.6))
+		_place_name = place_name
 	_update_prompt()
 	_update_event_tracker()
 
@@ -467,6 +502,20 @@ func _close_rig_picker() -> void:
 func _on_rig_picked(rig_id: String) -> void:
 	player.set_rig(rig_id)
 	_close_rig_picker()
+
+
+## Big centred title that fades in and out (entering a zone or a settlement).
+func banner(title: String, sub: String, color := Color.WHITE) -> void:
+	_banner_title.text = title
+	_banner_title.add_theme_color_override("font_color", color)
+	_banner_sub.text = sub
+	if _banner_tween:
+		_banner_tween.kill()
+	_banner_tween = create_tween()
+	_banner_tween.tween_property(_banner, "modulate:a", 1.0, 0.5)
+	_banner_tween.tween_interval(3.0)
+	_banner_tween.tween_property(_banner, "modulate:a", 0.0, 1.2)
+	GameData.play_ui("ui_notify", -14.0)
 
 
 func message(text: String, color := Color.WHITE) -> void:
@@ -677,33 +726,48 @@ func _on_backpack_input(event: InputEvent, index: int) -> void:
 
 # ---------------------------------------------------------------- pause
 func _build_pause(root: Control) -> void:
+	# Full-screen dim layer; the card (or the settings panel) sits centred on it.
 	_pause_panel = PanelContainer.new()
-	_pause_panel.set_anchors_preset(Control.PRESET_CENTER)
-	_pause_panel.position = Vector2(-140, -110)
-	_pause_panel.custom_minimum_size = Vector2(280, 220)
+	_pause_panel.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_pause_panel.add_theme_stylebox_override("panel", UITheme.box(Color(0.01, 0.02, 0.04, 0.6), Color(0, 0, 0, 0), 0, 0, 0.0))
 	_pause_panel.visible = false
 	root.add_child(_pause_panel)
+	_pause_center = CenterContainer.new()
+	_pause_panel.add_child(_pause_center)
+	_pause_card = PanelContainer.new()
+	_pause_card.custom_minimum_size = Vector2(340, 0)
+	_pause_center.add_child(_pause_card)
 	var v := VBoxContainer.new()
-	v.alignment = BoxContainer.ALIGNMENT_CENTER
-	v.add_theme_constant_override("separation", 12)
-	_pause_panel.add_child(v)
+	v.add_theme_constant_override("separation", 10)
+	_pause_card.add_child(v)
 	var t := Label.new()
-	t.text = "PAUSED"
+	t.text = "Paused"
 	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	t.add_theme_font_size_override("font_size", 26)
+	t.add_theme_font_size_override("font_size", 30)
 	v.add_child(t)
-	var hint := Label.new()
-	hint.text = "The world keeps running online."
-	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(hint)
-	var resume := Button.new()
-	resume.text = "Resume"
-	resume.pressed.connect(toggle_pause)
-	v.add_child(resume)
-	var quit := Button.new()
-	quit.text = "Quit to menu"
-	quit.pressed.connect(func(): world.quit_to_menu())
-	v.add_child(quit)
+	_pause_info = UITheme.dim("", 14)
+	_pause_info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	v.add_child(_pause_info)
+	v.add_child(HSeparator.new())
+	for spec in [["Resume", toggle_pause], ["Settings", _pause_settings], ["World map", func():
+			toggle_pause()
+			_map.toggle()], ["Quit to menu", func(): world.quit_to_menu()]]:
+		var b := Button.new()
+		b.text = spec[0]
+		b.custom_minimum_size = Vector2(0, 42)
+		b.pressed.connect(spec[1])
+		v.add_child(b)
+	UITheme.wire_sounds(_pause_panel)
+
+
+func _pause_settings() -> void:
+	GameData.play_ui("ui_click")
+	_pause_card.visible = false
+	var holder := [null]
+	holder[0] = Settings.make_panel(func():
+		holder[0].queue_free()
+		_pause_card.visible = true)
+	_pause_center.add_child(holder[0])
 
 
 func toggle_pause() -> void:
@@ -711,6 +775,15 @@ func toggle_pause() -> void:
 		toggle_inventory()
 		return
 	_pause_panel.visible = not _pause_panel.visible
+	if _pause_panel.visible:
+		for c in _pause_center.get_children():
+			if c != _pause_card:
+				c.queue_free()
+		_pause_card.visible = true
+		var p := player.global_position
+		_pause_info.text = "%s\n%s" % [Net.world_name() if Net.is_online() else "Solo world",
+			Zones.label(Zones.at(p.x, p.z)) if Net.instance == "" else "Instance"]
+		GameData.play_ui("ui_open", -12.0)
 	player.ui_open = _pause_panel.visible
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if player.ui_open else Input.MOUSE_MODE_CAPTURED
 

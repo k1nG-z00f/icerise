@@ -257,7 +257,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if not is_local:
 		return
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		var sens := MOUSE_SENS * (0.55 if aiming else 1.0)
+		var sens := MOUSE_SENS * Settings.sensitivity * (0.55 if aiming else 1.0)
 		cam_yaw.rotation.y -= event.relative.x * sens
 		cam_pitch.rotation.x = clampf(cam_pitch.rotation.x - event.relative.y * sens, deg_to_rad(-70), deg_to_rad(55))
 	elif event is InputEventMouseButton and event.pressed and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and not ui_open:

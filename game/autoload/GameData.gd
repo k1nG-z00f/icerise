@@ -33,6 +33,11 @@ const SFX := {
 	"level_up": "Jingles & Stingers/Level Up.wav",
 	"ui_click": "UI & Menus/Select.wav",
 	"ui_open": "UI & Menus/Inventory.wav",
+	"ui_hover": "UI & Menus/Hover Over.wav",
+	"ui_start": "UI & Menus/Start.wav",
+	"ui_back": "UI & Menus/Quit Out.wav",
+	"ui_map": "UI & Menus/Map.wav",
+	"ui_notify": "UI & Menus/Notification.wav",
 	"empty": "UI & Menus/Error.wav",
 	"respawn": "Jingles & Stingers/Load In.wav",
 	"ambient": "Environment/Grassy Field Loop.wav",
@@ -45,6 +50,11 @@ var _next_item_id := 0
 func _ready() -> void:
 	_migrate_old_user_data()
 	_setup_input()
+	if DisplayServer.get_name() != "headless":
+		# Merged into the engine default so Controls under CanvasLayers (the HUD) get it too.
+		ThemeDB.get_default_theme().merge_with(UITheme.get_theme())
+		ThemeDB.fallback_font_size = 16
+		Settings.apply()
 
 
 ## The game was renamed (GD_Firefall -> IceRise), which moved Godot's user:// folder.

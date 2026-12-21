@@ -23,7 +23,7 @@ func toggle() -> void:
 	visible = not visible
 	if visible and _tex == null:
 		_tex = ImageTexture.create_from_image(_render_terrain())
-	GameData.play_ui("ui_open", -10.0)
+	GameData.play_ui("ui_map", -10.0)
 
 
 func _process(_delta: float) -> void:
@@ -53,6 +53,11 @@ func _render_terrain() -> Image:
 				c = mid.lerp(high, clampf((h - 45.0) / 60.0, 0.0, 1.0))
 			# Cheap hillshade from the north-west.
 			var shade := clampf(1.0 + (h - b.ground(x - step, z - step)) * 0.04, 0.7, 1.25)
+			# Tint by zone, with a dark line where the zone changes.
+			var zi := Zones.index_at(x, z)
+			c = c.lerp(Zones.LIST[zi].color, 0.14)
+			if zi != Zones.index_at(x + step, z) or zi != Zones.index_at(x, z + step):
+				c = c.darkened(0.45)
 			var sc := c * shade
 			sc.a = 1.0
 			img.set_pixel(px, py, sc)
@@ -60,9 +65,11 @@ func _render_terrain() -> Image:
 
 
 func _map_rect() -> Rect2:
+	# Map square plus a 230 px legend column to its right, centred together.
 	var vp := get_viewport_rect().size
-	var s := minf(vp.x, vp.y) * 0.8
-	return Rect2((vp - Vector2(s, s)) * 0.5, Vector2(s, s))
+	var s := minf(vp.y * 0.86, vp.x - 300.0)
+	var left := (vp.x - (s + 230.0)) * 0.5
+	return Rect2(Vector2(left, (vp.y - s) * 0.5 + 8.0), Vector2(s, s))
 
 
 func _to_map(r: Rect2, p: Vector3) -> Vector2:
@@ -78,17 +85,32 @@ func _draw() -> void:
 	draw_texture_rect(_tex, r, false)
 	draw_rect(r, Color(0.8, 0.9, 1.0, 0.6), false, 2.0)
 	_text(font, r.position + Vector2(0, -10), "THE GREENMELT   (M to close)", 18, Color(0.75, 0.9, 1.0))
+	# Zone names with their level ranges.
+	var centres := [Vector3(-40, 0, 250), Vector3(700, 0, -130), Vector3(120, 0, 700), Vector3(-700, 0, -130), Vector3(-120, 0, -700),
+		Vector3(780, 0, 780), Vector3(-780, 0, -780)]
+	for zi in Zones.LIST.size():
+		var zd: Dictionary = Zones.LIST[zi]
+		var at := _to_map(r, centres[zi])
+		_text_c(font, at + Vector2(0, -16), zd.name.to_upper(), 14, Color(zd.color.lightened(0.2), 0.75))
+		_text_c(font, at + Vector2(0, 0), "Lv %d-%d" % [int(zd.min), int(zd.max)], 12, Color(1, 1, 1, 0.65))
+	if world.settlements:
+		for st in world.builder.sites:
+			var at := _to_map(r, st.pos)
+			var big: bool = st.kind in ["city", "capital"]
+			Compass.draw_shape(self, at, "house", Color(1.0, 0.85, 0.55) if big else Color(0.95, 0.9, 0.75), 11.0 if st.kind == "capital" else (9.0 if big else 6.0))
+			if st.kind != "village":
+				_text(font, at + Vector2(11, 4), st.name + (" *" if st.kind == "capital" else ""), 13 if big else 11, Color(1.0, 0.9, 0.65))
 	for v in world.vents:
 		var tappable: bool = v.is_ready()
 		Compass.draw_shape(self, _to_map(r, v.global_position), "diamond", Compass.C_VENT if tappable else Color(0.45, 0.4, 0.35), 5.0)
 	for d in world.dens:
 		var at := _to_map(r, d.pos)
 		Compass.draw_shape(self, at, "dot", C_DEN if not d.alive.is_empty() else Compass.C_CLEARED, 7.0)
-		_text(font, at + Vector2(9, 4), "Den Lv %d" % int(d.level), 11, Color(0.8, 0.9, 1.0))
+		_text(font, at + Vector2(7, 4), str(int(d.level)), 10, Color(0.8, 0.9, 1.0))
 	for c in world.camps:
 		var at := _to_map(r, c.pos)
 		Compass.draw_shape(self, at, "tri", Compass.C_CLEARED if c.alive.is_empty() else Compass.C_CAMP, 7.0)
-		_text(font, at + Vector2(9, 4), "Lv %d" % int(c.level), 11, Color(1, 0.85, 0.8))
+		_text(font, at + Vector2(7, 4), str(int(c.level)), 10, Color(1, 0.85, 0.8))
 	var kettle := _to_map(r, Compass.OUTPOST)
 	Compass.draw_shape(self, kettle, "house", Compass.C_OUTPOST, 9.0)
 	_text(font, kettle + Vector2(11, 4), "Kettle Outpost", 13, Compass.C_OUTPOST)
@@ -114,16 +136,37 @@ func _draw() -> void:
 	var outline := arrow.duplicate()
 	outline.append(arrow[0])
 	draw_polyline(outline, Color(0, 0, 0, 0.9), 1.5, true)
-	# Legend
-	var y := r.end.y + 22.0
-	var x := r.position.x
-	for item in [["house", Compass.C_OUTPOST, "Outpost"], ["tri", Compass.C_CAMP, "Raider camp"], ["tri", Compass.C_CLEARED, "Cleared camp"],
-			["dot", C_DEN, "Wolf den"], ["diamond", Compass.C_VENT, "Heat vent"], ["star", Color(1, 0.85, 0.3), "Event"], ["dot", Compass.C_PLAYER, "Rimrunner"]]:
-		Compass.draw_shape(self, Vector2(x + 7, y - 5), item[0], item[1], 6.0)
-		_text(font, Vector2(x + 18, y), item[2], 13, Color.WHITE)
-		x += 20.0 + font.get_string_size(item[2], HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x + 18.0
+	# Legend: a column right of the map.
+	var lx := r.end.x + 22.0
+	var ly := r.position.y + 14.0
+	_text(font, Vector2(lx, ly), "LEGEND", 14, Color(0.55, 0.85, 1.0))
+	ly += 26.0
+	for item in [["house", Compass.C_OUTPOST, "Kettle Outpost"], ["house", Color(1.0, 0.85, 0.55), "Settlement (* capital)"],
+			["tri", Compass.C_CAMP, "Raider camp (level)"], ["tri", Compass.C_CLEARED, "Cleared camp"],
+			["dot", C_DEN, "Wolf den (level)"], ["diamond", Compass.C_VENT, "Heat vent"], ["star", Color(1, 0.85, 0.3), "World event"],
+			["dot", Compass.C_PLAYER, "Rimrunner"]]:
+		Compass.draw_shape(self, Vector2(lx + 7, ly - 5), item[0], item[1], 6.0)
+		_text(font, Vector2(lx + 20, ly), item[2], 13, Color.WHITE)
+		ly += 22.0
+	ly += 14.0
+	_text(font, Vector2(lx, ly), "REGIONS", 14, Color(0.55, 0.85, 1.0))
+	ly += 24.0
+	for zd in Zones.LIST:
+		draw_rect(Rect2(lx + 2, ly - 10, 10, 10), zd.color)
+		_text(font, Vector2(lx + 20, ly), "%s  %d-%d" % [zd.name, int(zd.min), int(zd.max)], 12, Color(1, 1, 1, 0.85))
+		ly += 20.0
+	if player:
+		var here := Zones.at(player.global_position.x, player.global_position.z)
+		ly += 12.0
+		_text(font, Vector2(lx, ly), "You are in", 12, Color(1, 1, 1, 0.6))
+		_text(font, Vector2(lx, ly + 18), here.name, 15, here.color)
 
 
 func _text(font: Font, at: Vector2, s: String, fs: int, c: Color) -> void:
 	draw_string_outline(font, at, s, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, 4, Color(0, 0, 0, 0.85))
 	draw_string(font, at, s, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, c)
+
+
+func _text_c(font: Font, at: Vector2, s: String, fs: int, c: Color) -> void:
+	var w := font.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	_text(font, at - Vector2(w * 0.5, 0), s, fs, c)

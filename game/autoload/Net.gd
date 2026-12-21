@@ -30,7 +30,7 @@ const MAX_SHARDS := 9
 const PLAYERS_PER_SHARD := 32
 const DEFAULT_SERVER := "54.39.105.5"
 const DEFAULT_PORT := 7777
-const PROTOCOL := 8  # 2: ice-wolves (enemy kind in spawn/snapshot, grant_xp kind, _net_bite)
+const PROTOCOL := 9  # 9: 3 km world, settlements and zones (new colliders)
                       # 3: rig specializations (new rig ids in _net_rig, Rig._net_surge)
                       # 4: damage types (Player.take_damage gets a third arg, the damage type)
                       # 5: drill rigs + new events (EventDirector._rpc_start extra, _rpc_progress hp,

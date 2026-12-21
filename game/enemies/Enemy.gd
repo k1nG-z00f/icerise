@@ -9,6 +9,11 @@ const AGGRO_RANGE := 34.0
 const ALERT_RANGE := 75.0
 const LEASH_RANGE := 90.0
 const SLEEP_RANGE := 170.0
+## Beyond this from the camera the model is hidden and its animation paused (CPU: the
+## expanded world has ~200 enemies, each with a skeleton).
+const DRAW_RANGE := 220.0
+var _cull_check := randf() * 0.5
+var _culled := false
 const PREFERRED_RANGE := 13.0
 const NET_RATE := 1.0 / 10.0
 const SPEED := 4.2
@@ -201,8 +206,25 @@ func _update_bar() -> void:
 	bar_bg.visible = show
 
 
+func _update_cull() -> void:
+	if model == null or not (model is Node3D):
+		return
+	var cam := get_viewport().get_camera_3d()
+	if cam == null:
+		return
+	var far := cam.global_position.distance_to(global_position) > DRAW_RANGE
+	if far != _culled:
+		_culled = far
+		model.visible = not far
+		model.process_mode = Node.PROCESS_MODE_DISABLED if far else Node.PROCESS_MODE_INHERIT
+
+
 # ---------------------------------------------------------------- simulation
 func _physics_process(delta: float) -> void:
+	_cull_check -= delta
+	if _cull_check <= 0.0:
+		_cull_check = 0.5
+		_update_cull()
 	if dead:
 		return
 	if is_structure():

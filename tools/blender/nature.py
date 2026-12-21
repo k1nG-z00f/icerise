@@ -14,14 +14,14 @@ from mathutils import Matrix, Vector, noise
 from common import _obj, _place, cyl, finish, mat
 
 
-def bark():    return mat("Bark", (0.27, 0.18, 0.12), 0.0, 0.9)
+def bark():    return mat("Bark", (0.2, 0.13, 0.08), 0.0, 0.9)
 def dead():    return mat("Bark", (0.42, 0.38, 0.34), 0.0, 0.95)
 def needles(c=(0.1, 0.25, 0.08)): return mat("Needles", c, 0.0, 0.85)
 def snow():    return mat("Snow", (0.92, 0.95, 1.0), 0.0, 0.7)
 def rock():    return mat("Rock", (0.45, 0.44, 0.42), 0.0, 0.95)
 
 
-def _jitter_cone(r_bottom, height, base_y, material, rng, segments=9, droop=0.25, jitter=0.18, name="tier"):
+def _jitter_cone(r_bottom, height, base_y, material, rng, segments=11, droop=0.25, jitter=0.18, name="tier"):
     """A cone whose rim is ragged and drooping, so stacked tiers read as branches."""
     bm = bmesh.new()
     bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=True, segments=segments,
@@ -41,7 +41,8 @@ def _jitter_cone(r_bottom, height, base_y, material, rng, segments=9, droop=0.25
 
 def _pine(seed, height=11.0, width=2.8, tiers=5, snowy=False, colour=(0.1, 0.25, 0.08)):
     rng = random.Random(seed)
-    parts = [cyl(0.34, height * 0.92, (0, height * 0.46, 0), bark(), radius2=0.08, segments=7, name="trunk")]
+    parts = [cyl(0.34, height * 0.92, (0, height * 0.46, 0), bark(), radius2=0.08, segments=8, name="trunk"),
+             cyl(0.58, 0.7, (0, 0.2, 0), bark(), radius2=0.3, segments=8, name="flare")]
     for i in range(tiers):
         t = i / max(1, tiers - 1)               # 0 = lowest tier
         r = width * (1.0 - 0.68 * t) * rng.uniform(0.92, 1.08)
@@ -87,7 +88,7 @@ def dead_tree():
     finish("dead_tree", parts)
 
 
-def _rock(name, seed, scale, flat_bottom=-0.35, roughness=0.35, subdiv=2):
+def _rock(name, seed, scale, flat_bottom=-0.35, roughness=0.35, subdiv=3):
     bm = bmesh.new()
     bmesh.ops.create_icosphere(bm, subdivisions=subdiv, radius=1.0)
     off = Vector((seed * 7.1, seed * 3.3, seed * 5.7))
@@ -102,7 +103,10 @@ def _rock(name, seed, scale, flat_bottom=-0.35, roughness=0.35, subdiv=2):
     low = min(v.co.z for v in bm.verts)
     bm.transform(Matrix.Translation((0, 0, -low)))
     ob = _obj(name, bm, rock(), Matrix.Identity(4))
-    finish(name, [ob])
+    ob = finish(name, [ob])
+    # Collapse back to a faceted ~450-triangle rock that keeps the finer silhouette.
+    dec = ob.modifiers.new("Decimate", "DECIMATE")
+    dec.ratio = 0.35
 
 
 def rock_boulder():  _rock("rock_boulder", 1, (1.2, 0.9, 1.1))

@@ -119,7 +119,7 @@ func _flat_spot(rng: RandomNumberGenerator, center: Vector3, rmin: float, rmax: 
 		var x := center.x + cos(a) * d
 		var z := center.z + sin(a) * d
 		var h := b.ground(x, z)
-		if h < TerrainBuilder.WATER_LEVEL + 3.0 or b.slope_at(x, z) > 0.22 or Vector2(x, z).length() > 900.0:
+		if h < TerrainBuilder.WATER_LEVEL + 3.0 or b.slope_at(x, z) > 0.22 or Vector2(x, z).length() > Zones.PLAY_RADIUS - 100.0 or not b.site_at(x, z, 30.0).is_empty():
 			continue
 		if Vector2(x - Compass.OUTPOST.x, z - Compass.OUTPOST.z).length() < 28.0:
 			continue

@@ -18,6 +18,12 @@ func _process(_d: float) -> void:
 		p.shield = p.max_shield
 
 
+func _ui_shot(n: String) -> void:
+	var path := "user://envtest_%s.png" % n
+	get_viewport().get_texture().get_image().save_png(path)
+	print("[ENV] ui %s -> %s" % [n, ProjectSettings.globalize_path(path)])
+
+
 func _wait(s: float) -> void:
 	await get_tree().create_timer(s).timeout
 
@@ -53,6 +59,10 @@ func _visit(n: String, pos: Vector3, look: Vector3) -> void:
 	get_viewport().get_texture().get_image().save_png(path)
 	print("[ENV] %s at (%d, %d, %d) snow=%.2f fps=%d -> %s" % [n, int(pos.x), int(pos.y), int(pos.z),
 		world.builder.snow_amount(pos.x, pos.z), fps, ProjectSettings.globalize_path(path)])
+	print("[ENV]   process %.1f ms, physics %.1f ms, draws %d, prims %dk, nodes %d, bodies %d" % [
+		Performance.get_monitor(Performance.TIME_PROCESS) * 1000.0, Performance.get_monitor(Performance.TIME_PHYSICS_PROCESS) * 1000.0,
+		Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME), Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME) / 1000,
+		Performance.get_monitor(Performance.OBJECT_NODE_COUNT), Performance.get_monitor(Performance.PHYSICS_3D_ACTIVE_OBJECTS)])
 
 
 func _run() -> void:
@@ -71,5 +81,35 @@ func _run() -> void:
 	var edge := Vector3(TerrainBuilder.EDGE_START - 120.0, 0, 120.0)
 	await _visit("border", edge, Vector3(TerrainBuilder.WORLD_SIZE * 0.5, 0, 160.0))
 	await _visit("spawn", Vector3(12, 0, 12), Vector3(200, 0, 260))
+	var b: TerrainBuilder = world.builder
+	var counts := {}
+	for st in b.sites:
+		counts[st.kind] = int(counts.get(st.kind, 0)) + 1
+		print("[ENV] site %s %s in %s at (%d, %d, %d)" % [st.kind, st.name, Zones.LIST[st.zone].name, int(st.pos.x), int(st.pos.y), int(st.pos.z)])
+	print("[ENV] sites %s" % counts)
+	for kind in ["capital", "city", "town", "village"]:
+		for st in b.sites:
+			if st.kind == kind:
+				var off := Vector3(float(st.radius) + 25.0, 0, 18.0)
+				await _visit(kind, st.pos + off, st.pos)
+				break
+	var lv := []
+	for c in world.camps:
+		lv.append(int(c.level))
+	lv.sort()
+	print("[ENV] camps %d levels %s, dens %d" % [world.camps.size(), lv, world.dens.size()])
+	# UI screens
+	var hud: HUD = world.hud
+	hud.toggle_pause()
+	await _wait(0.8)
+	_ui_shot("pause")
+	hud._pause_settings()
+	await _wait(0.8)
+	_ui_shot("pause_settings")
+	hud.toggle_pause()
+	hud._map.toggle()
+	await _wait(0.8)
+	_ui_shot("map")
+	hud._map.toggle()
 	print("[ENV] done")
 	get_tree().quit()

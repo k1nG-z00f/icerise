@@ -12,6 +12,7 @@ uniform float snow_low = 80.0;
 uniform float snow_high = 115.0;
 uniform float edge_start = 819.0;
 uniform float edge_end = 963.0;
+uniform float cold_drop = 45.0;
 
 varying vec3 wpos;
 varying vec3 wnrm;
@@ -30,7 +31,8 @@ void fragment() {
 	c *= tint;
 	float top = smoothstep(0.5, 0.8, wnrm.y);
 	float edge = smoothstep(edge_start, edge_end, max(abs(wpos.x), abs(wpos.z)));
-	float sn = clamp(max(smoothstep(snow_low, snow_high, wpos.y), edge), 0.0, 1.0);
+	float low = snow_low - cold_drop * smoothstep(300.0, 1100.0, -wpos.z);
+	float sn = clamp(max(smoothstep(low, low + snow_high - snow_low, wpos.y), edge), 0.0, 1.0);
 	c = mix(c, moss, top * 0.7 * (1.0 - sn));
 	c = mix(c, snow, clamp(top * sn * 1.2 + sn * 0.2, 0.0, 1.0));
 	ALBEDO = c;

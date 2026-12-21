@@ -3,8 +3,12 @@ extends RefCounted
 ## Builds the open world deterministically from a seed, so every client generates
 ## the same terrain, trees, rocks and camp sites without sending any of it over the network.
 
-const WORLD_SIZE := 2048.0          # metres, centred on the origin
-const HEIGHT_RES := 1024            # noise samples per side (upscaled to 2048 for Terrain3D)
+const WORLD_SIZE := 3072.0          # metres, centred on the origin
+const HEIGHT_RES := 1536            # noise samples per side (upscaled to 1 m for Terrain3D)
+## Terrain3D regions are 1024 m and grid-aligned, so the heightmap is padded out to this
+## with border mountains (and snow) around the 3072 m world.
+const TERRAIN_SIZE := 4096
+const BORDER_HEIGHT := 190.0
 const WATER_LEVEL := 6.0
 const SPAWN_FLAT_RADIUS := 60.0
 const SPAWN_HEIGHT := 22.0
@@ -15,6 +19,10 @@ var _ridge := FastNoiseLite.new()
 var _detail := FastNoiseLite.new()
 var _forest := FastNoiseLite.new()
 var terrain: Terrain3D
+## Planned settlements (Settlements.plan): the ground is flattened under each.
+var sites: Array = []
+var _site_grid := {}
+const SITE_CELL := 256.0
 
 
 func _init(p_seed: int) -> void:
@@ -29,10 +37,45 @@ func _init(p_seed: int) -> void:
 	_detail.frequency = 0.012
 	_forest.seed = p_seed + 3
 	_forest.frequency = 0.004
+	sites = Settlements.plan(p_seed, _raw_height, slope_at)
+	for i in sites.size():
+		var s: Dictionary = sites[i]
+		var reach := float(s.radius) * 1.8
+		for cx in range(floori((s.pos.x - reach) / SITE_CELL), floori((s.pos.x + reach) / SITE_CELL) + 1):
+			for cz in range(floori((s.pos.z - reach) / SITE_CELL), floori((s.pos.z + reach) / SITE_CELL) + 1):
+				var key := Vector2i(cx, cz)
+				if not _site_grid.has(key):
+					_site_grid[key] = []
+				_site_grid[key].append(i)
 
 
 ## Analytic height in metres. Matches the generated terrain closely (before upscaling).
+## Settlements sit on plateaus blended into the surrounding ground.
 func height_at(x: float, z: float) -> float:
+	var h := _raw_height(x, z)
+	var cell: Variant = _site_grid.get(Vector2i(floori(x / SITE_CELL), floori(z / SITE_CELL)))
+	if cell != null:
+		for i in cell:
+			var s: Dictionary = sites[i]
+			var d := Vector2(x - s.pos.x, z - s.pos.z).length()
+			var r := float(s.radius)
+			if d < r * 1.8:
+				h = lerpf(s.pos.y, h, smoothstep(r * 1.05, r * 1.8, d))
+	return h
+
+
+## The settlement (if any) covering this point, with `margin` metres of slack.
+func site_at(x: float, z: float, margin := 0.0) -> Dictionary:
+	var cell: Variant = _site_grid.get(Vector2i(floori(x / SITE_CELL), floori(z / SITE_CELL)))
+	if cell != null:
+		for i in cell:
+			var s: Dictionary = sites[i]
+			if Vector2(x - s.pos.x, z - s.pos.z).length() < float(s.radius) + margin:
+				return s
+	return {}
+
+
+func _raw_height(x: float, z: float) -> float:
 	var base := _base.get_noise_2d(x, z)
 	var r := 1.0 - absf(_ridge.get_noise_2d(x, z))
 	r *= r
@@ -40,7 +83,7 @@ func height_at(x: float, z: float) -> float:
 	var h := 20.0 + base * 34.0 + r * mountains * 115.0 + _detail.get_noise_2d(x, z) * 2.5
 	# Raise the world border into mountains so players stay inside.
 	var edge := smoothstep(WORLD_SIZE * 0.40, WORLD_SIZE * 0.49, maxf(absf(x), absf(z)))
-	h = lerpf(h, 190.0, edge)
+	h = lerpf(h, BORDER_HEIGHT, edge)
 	# Flat-ish starting plateau around the origin.
 	var flat := smoothstep(SPAWN_FLAT_RADIUS, SPAWN_FLAT_RADIUS * 2.6, Vector2(x, z).length())
 	h = lerpf(SPAWN_HEIGHT, h, flat)
@@ -101,14 +144,24 @@ func snow_amount(x: float, z: float) -> float:
 func _snow_from(x: float, z: float, h: float) -> float:
 	var n := _detail.get_noise_2d(x * 0.3, z * 0.3) * 10.0
 	var edge := smoothstep(EDGE_START, EDGE_END, maxf(absf(x), absf(z)) + n * 2.0)
-	return clampf(maxf(smoothstep(SNOW_LOW, SNOW_HIGH, h + n), edge), 0.0, 1.0)
+	var low := SNOW_LOW - cold_at(z)
+	return clampf(maxf(smoothstep(low, low + SNOW_HIGH - SNOW_LOW, h + n), edge), 0.0, 1.0)
+
+
+## The north (-Z) is colder: its snow line sits up to COLD_DROP metres lower.
+## rock.gdshader repeats this.
+const COLD_DROP := 45.0
+func cold_at(z: float) -> float:
+	return COLD_DROP * smoothstep(300.0, 1100.0, -z)
 
 
 # ---------------------------------------------------------------- build
 func build(parent: Node3D) -> void:
 	visuals = DisplayServer.get_name() != "headless"
 	detail = _read_detail()
+	_step(parent, "Shaping the land", 0.05)
 	var maps := await _generate_maps(parent)
+	_step(parent, "Laying snow and stone", 0.45)
 	terrain = Terrain3D.new()
 	terrain.name = "Terrain3D"
 	terrain.free_editor_textures = false
@@ -129,16 +182,25 @@ func build(parent: Node3D) -> void:
 	terrain.assets.set_mesh_asset(0, _card_asset("Grass", _grass_blades_texture(), Color(0.55, 0.75, 0.35), 0.25, 70.0, 0.12))
 	terrain.assets.set_mesh_asset(1, _card_asset("Flowers", _flowers_texture(), Color(1, 1, 1), 0.2, 55.0, 0.09))
 	terrain.region_size = Terrain3D.SIZE_1024
-	terrain.data.import_images([maps[0], maps[1], null], Vector3(-WORLD_SIZE * 0.5, 0, -WORLD_SIZE * 0.5), 0.0, 1.0)
+	terrain.data.import_images([maps[0], maps[1], null], Vector3(-TERRAIN_SIZE * 0.5, 0, -TERRAIN_SIZE * 0.5), 0.0, 1.0)
 	# Full collision so enemies anywhere in the world stand on solid ground.
 	terrain.collision.mode = Terrain3DCollision.FULL_GAME
 	await parent.get_tree().process_frame
 	if visuals:
 		_add_water(parent)
+		_step(parent, "Growing grass", 0.55)
 		await _scatter_grass(parent)
+	_step(parent, "Planting forests", 0.7)
+	await parent.get_tree().process_frame
 	_scatter_trees(parent)
 	_scatter_rocks(parent)
 	_scatter_ice(parent)
+
+
+## Loading-screen progress, if the parent shows one.
+func _step(parent: Node, text: String, frac: float) -> void:
+	if parent.has_method("loading_step"):
+		parent.loading_step(text, frac)
 
 
 func _read_detail() -> float:
@@ -152,67 +214,94 @@ func _read_detail() -> float:
 
 
 var _heights := PackedFloat32Array()
-var _control := PackedInt32Array()
+var _rows: Array = []
+var _ctrl_rows: Array = []
 
 
-func _fill_heights() -> void:
+## One heightmap row (worker threads run many at once).
+func _height_row(py: int) -> void:
 	var step := WORLD_SIZE / HEIGHT_RES
 	var half := WORLD_SIZE * 0.5
-	var out := PackedFloat32Array()
-	out.resize(HEIGHT_RES * HEIGHT_RES)
-	for py in HEIGHT_RES:
-		var z := py * step - half
-		for px in HEIGHT_RES:
-			out[py * HEIGHT_RES + px] = height_at(px * step - half, z)
-	_heights = out
-	if visuals:
-		_fill_control()
+	var z := py * step - half
+	var row := PackedFloat32Array()
+	row.resize(HEIGHT_RES)
+	for px in HEIGHT_RES:
+		row[px] = height_at(px * step - half, z)
+	_rows[py] = row
 
 
 ## Terrain3D control map (one uint per pixel, stored in a float image): auto-shaded grass
 ## and rock where there is no snow; elsewhere snow over grass (or over rock on steep ground).
 ## Bits: base texture << 27, overlay << 22, blend << 14, autoshader = bit 0.
-func _fill_control() -> void:
+func _control_row(py: int) -> void:
 	var step := WORLD_SIZE / HEIGHT_RES
 	var half := WORLD_SIZE * 0.5
 	var n := HEIGHT_RES
+	var z := py * step - half
+	var y0 := maxi(py - 1, 0) * n
+	var y1 := mini(py + 1, n - 1) * n
 	var out := PackedInt32Array()
-	out.resize(n * n)
-	for py in n:
-		var z := py * step - half
-		var y0 := maxi(py - 1, 0) * n
-		var y1 := mini(py + 1, n - 1) * n
-		for px in n:
-			var i := py * n + px
-			var h := _heights[i]
-			var s := _snow_from(px * step - half, z, h)
-			if s < 0.05:
-				out[i] = 1
-				continue
-			var dx := _heights[py * n + mini(px + 1, n - 1)] - _heights[py * n + maxi(px - 1, 0)]
-			var dz := _heights[y1 + px] - _heights[y0 + px]
-			var slope := Vector2(dx, dz).length() / (4.0 * step)
-			var base := 1 if slope > 0.85 else 0
-			var blend := s * (0.7 if base == 1 else 1.0)
-			out[i] = (base << 27) | (2 << 22) | (int(blend * 255.0) << 14)
-	_control = out
+	out.resize(n)
+	for px in n:
+		var i := py * n + px
+		var h := _heights[i]
+		var s := _snow_from(px * step - half, z, h)
+		if s < 0.05:
+			out[px] = 1
+			continue
+		var dx := _heights[py * n + mini(px + 1, n - 1)] - _heights[py * n + maxi(px - 1, 0)]
+		var dz := _heights[y1 + px] - _heights[y0 + px]
+		var slope := Vector2(dx, dz).length() / (4.0 * step)
+		var base := 1 if slope > 0.85 else 0
+		var blend := s * (0.7 if base == 1 else 1.0)
+		out[px] = (base << 27) | (2 << 22) | (int(blend * 255.0) << 14)
+	_ctrl_rows[py] = out
+
+
+func _await_group(node: Node, fn: Callable, count: int, label: String) -> void:
+	var id := WorkerThreadPool.add_group_task(fn, count, -1, true, label)
+	while not WorkerThreadPool.is_group_task_completed(id):
+		await node.get_tree().process_frame
+	WorkerThreadPool.wait_for_group_task_completion(id)
 
 
 func _generate_maps(node: Node) -> Array:
-	var id := WorkerThreadPool.add_task(_fill_heights, true, "Heightmap")
-	while not WorkerThreadPool.is_task_completed(id):
-		await node.get_tree().process_frame
-	WorkerThreadPool.wait_for_task_completion(id)
-	var img := Image.create_from_data(HEIGHT_RES, HEIGHT_RES, false, Image.FORMAT_RF, _heights.to_byte_array())
-	img.resize(int(WORLD_SIZE), int(WORLD_SIZE), Image.INTERPOLATE_CUBIC)
+	var t0 := Time.get_ticks_msec()
+	_rows.resize(HEIGHT_RES)
+	await _await_group(node, _height_row, HEIGHT_RES, "Heightmap")
+	var hb := PackedByteArray()
+	for r in _rows:
+		hb.append_array((r as PackedFloat32Array).to_byte_array())
+	_rows = []
+	_heights = hb.to_float32_array()
+	var core := Image.create_from_data(HEIGHT_RES, HEIGHT_RES, false, Image.FORMAT_RF, hb)
+	core.resize(int(WORLD_SIZE), int(WORLD_SIZE), Image.INTERPOLATE_CUBIC)
+	var img := _padded(core, Color(BORDER_HEIGHT, 0, 0, 0))
 	var ctrl: Image = null
-	if not _control.is_empty():
-		ctrl = Image.create_from_data(HEIGHT_RES, HEIGHT_RES, false, Image.FORMAT_RF, _control.to_byte_array())
+	if visuals:
+		_ctrl_rows.resize(HEIGHT_RES)
+		await _await_group(node, _control_row, HEIGHT_RES, "Control map")
+		var cb := PackedByteArray()
+		for r in _ctrl_rows:
+			cb.append_array((r as PackedInt32Array).to_byte_array())
+		_ctrl_rows = []
+		var cimg := Image.create_from_data(HEIGHT_RES, HEIGHT_RES, false, Image.FORMAT_RF, cb)
 		# Nearest keeps the packed bits intact.
-		ctrl.resize(int(WORLD_SIZE), int(WORLD_SIZE), Image.INTERPOLATE_NEAREST)
-		_control = PackedInt32Array()
+		cimg.resize(int(WORLD_SIZE), int(WORLD_SIZE), Image.INTERPOLATE_NEAREST)
+		var snow_bits := PackedInt32Array([(0 << 27) | (2 << 22) | (255 << 14)]).to_byte_array().to_float32_array()[0]
+		ctrl = _padded(cimg, Color(snow_bits, 0, 0, 0))
+	print("[World] heightmap %d m (%d samples/side) in %.1f s, %d settlements" % [int(WORLD_SIZE), HEIGHT_RES,
+		(Time.get_ticks_msec() - t0) / 1000.0, sites.size()])
 	return [img, ctrl]
 
+
+## Centres the world image in a TERRAIN_SIZE square filled with `fill`.
+func _padded(core: Image, fill: Color) -> Image:
+	var img := Image.create_empty(TERRAIN_SIZE, TERRAIN_SIZE, false, Image.FORMAT_RF)
+	img.fill(fill)
+	var off := (TERRAIN_SIZE - int(WORLD_SIZE)) / 2
+	img.blit_rect(core, Rect2i(0, 0, int(WORLD_SIZE), int(WORLD_SIZE)), Vector2i(off, off))
+	return img
 
 ## Height from the generated samples (thread-safe, bilinear).
 func _sample_height(x: float, z: float) -> float:
@@ -375,7 +464,7 @@ func _fill_grass() -> void:
 	var rng := _rng(100)
 	var lim := EDGE_END
 	var grass: Array[Transform3D] = []
-	for i in int(380000 * detail):
+	for i in int(780000 * detail):
 		var x := rng.randf_range(-lim, lim)
 		var z := rng.randf_range(-lim, lim)
 		var h := _sample_height(x, z)
@@ -383,11 +472,13 @@ func _fill_grass() -> void:
 			continue
 		if _snow_from(x, z, h) > 0.3 + rng.randf() * 0.3:
 			continue
+		if not site_at(x, z).is_empty() and rng.randf() < 0.75:
+			continue
 		var s := rng.randf_range(0.45, 0.85)
 		var b := Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(s, s, s))
 		grass.append(Transform3D(b, Vector3(x, h, z)))
 	var flowers: Array[Transform3D] = []
-	for i in int(90000 * detail):
+	for i in int(200000 * detail):
 		var x := rng.randf_range(-lim, lim)
 		var z := rng.randf_range(-lim, lim)
 		var h := _sample_height(x, z)
@@ -454,13 +545,15 @@ func _scatter_trees(parent: Node3D) -> void:
 	shape.height = 6.0
 	var placed := 0
 	var tries := 0
-	while placed < 2200 and tries < 30000:
+	while placed < 5000 and tries < 70000:
 		tries += 1
 		var x := rng.randf_range(-WORLD_SIZE * 0.45, WORLD_SIZE * 0.45)
 		var z := rng.randf_range(-WORLD_SIZE * 0.45, WORLD_SIZE * 0.45)
 		if Vector2(x, z).length() < SPAWN_FLAT_RADIUS * 0.8:
 			continue
 		if forest_density(x, z) < 0.12 and rng.randf() > 0.04:
+			continue
+		if not site_at(x, z, 10.0).is_empty():
 			continue
 		var h := ground(x, z)
 		if h < WATER_LEVEL + 1.0 or h > 120.0 or slope_at(x, z) > 0.7:
@@ -516,10 +609,10 @@ func _scatter_rocks(parent: Node3D) -> void:
 	holder.name = "Rocks"
 	parent.add_child(holder)
 	var placed := 0
-	while placed < 420:
+	while placed < 950:
 		var x := rng.randf_range(-WORLD_SIZE * 0.46, WORLD_SIZE * 0.46)
 		var z := rng.randf_range(-WORLD_SIZE * 0.46, WORLD_SIZE * 0.46)
-		if Vector2(x, z).length() < 25.0:
+		if Vector2(x, z).length() < 25.0 or not site_at(x, z, 8.0).is_empty():
 			continue
 		var k := rng.randi() % ROCK_KINDS.size()
 		var s := rng.randf_range(0.6, 2.6)
@@ -561,11 +654,11 @@ func _scatter_ice(parent: Node3D) -> void:
 	parent.add_child(holder)
 	var placed := 0
 	var tries := 0
-	while placed < 70 and tries < 6000:
+	while placed < 160 and tries < 14000:
 		tries += 1
 		var x := rng.randf_range(-EDGE_END, EDGE_END)
 		var z := rng.randf_range(-EDGE_END, EDGE_END)
-		if snow_amount(x, z) < 0.6 or slope_at(x, z) > 0.6:
+		if snow_amount(x, z) < 0.6 or slope_at(x, z) > 0.6 or not site_at(x, z, 5.0).is_empty():
 			continue
 		var tall := rng.randf_range(1.6, 4.2)
 		var root := Node3D.new()

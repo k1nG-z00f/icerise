@@ -26,6 +26,29 @@ water and the thing everyone wants most: **heatcore**.
 core can warm a settlement for a winter, power a jet rig, or be broken down into parts
 for weapons and armour. Salvaging it is dangerous and very profitable.
 
+### Regions
+
+The Greenmelt is about 3 km across, ringed by frozen mountains. Danger rises the further
+you go from the basin (code: `game/world/Zones.gd`):
+
+| Region | Where | Recommended level |
+|---|---|---|
+| Greenmelt Basin | the warm centre, around Kettle Outpost | 1-6 |
+| Thornridge Wilds | east | 5-12 |
+| Saltmere Fens | south, wet lowlands | 8-15 |
+| Hollow Pine Weald | west, deep forest | 11-18 |
+| Frostfang Reach | north, where the snow line drops | 14-21 |
+| Emberfall Barrens | the far south-east, scorched by burst heat-pumps | 18-25 |
+| Rimeward Wastes | the frozen far north-west | 23-30 |
+
+### Settlements
+
+People came back with the heat. Each region has its villages and a town; the four wilds
+each have a walled city (**Thornwick**, **Saltmere**, **Pinehollow**, **Fangmoor**), and two
+capitals hold the Greenmelt together: **Kettlehold**, seat of the basin, and **Rimegate**,
+the fortress at the edge of the wastes. Raiders and wolves keep their distance from
+settlements (code: `game/world/Settlements.gd`, models in `tools/blender/buildings.py`).
+
 ## Rimrunners
 
 Players are **Rimrunners**: freelance salvagers who work the edge between ice and thaw.

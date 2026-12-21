@@ -6,13 +6,14 @@ extends Node3D
 ## Authority: the host (GD-Sync lobby host, or this client when offline) owns enemies,
 ## damage to enemies, loot rolls and loot claims. Each client owns its own player.
 
-const CAMP_COUNT := 16
+const CAMP_COUNT := 34
 const CAMP_RESPAWN := 90.0
 const LOOT_LIFETIME := 300.0
 const PICKUP_RANGE := 2.6
 const AUTO_PICKUP_RANGE := 1.8
 
 var builder: TerrainBuilder
+var settlements: Settlements
 var hud: HUD
 var players_root: Node3D
 var enemies_root: Node3D
@@ -31,6 +32,7 @@ var _pending_pickups := {}
 var _host_timer := 0.0
 var _loading: CanvasLayer
 var _loading_label: Label
+var _loading_bar: ProgressBar
 
 
 func _ready() -> void:
@@ -58,7 +60,13 @@ func _ready() -> void:
 	await get_tree().process_frame
 	builder = TerrainBuilder.new(Net.world_seed)
 	await builder.build(self)
-	_loading_label.text = "Setting up camps..."
+	if Net.instance == "":
+		loading_step("Raising villages and cities", 0.82)
+		await get_tree().process_frame
+		settlements = Settlements.new()
+		add_child(settlements)
+		settlements.build(self, builder.sites, Net.world_seed)
+	loading_step("Setting up raider camps", 0.92)
 	await get_tree().process_frame
 	if Net.instance == "":
 		_build_camps()
@@ -143,21 +151,64 @@ func _container(n: String) -> Node3D:
 	return c
 
 
+const TIPS := [
+	"Each zone has a recommended level: the map (M) shows them all.",
+	"Cities and capitals are safe ground: raiders keep well away from their walls.",
+	"The north is colder: the snow line sits lower beyond Frostfang Reach.",
+	"Tap heat vents for heatcore, then spend it on rig upgrades at the outpost.",
+	"Hold Space in the air to fire the jetpack; Shift in the air dashes.",
+	"Change rigs (B) at the outpost, your spawn or a cleared camp.",
+	"Shuttle stops connect the far reaches: watch for the boards along the roads.",
+	"Kettlehold is the capital of the Greenmelt Basin. Rimegate guards the far wastes.",
+]
+
+
 func _show_loading(text: String) -> void:
 	_loading = CanvasLayer.new()
 	_loading.layer = 50
 	var bg := ColorRect.new()
-	bg.color = Color(0.05, 0.06, 0.08)
+	var sm := ShaderMaterial.new()
+	sm.shader = load("res://game/ui/menu_bg.gdshader")
+	bg.material = sm
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_loading.add_child(bg)
+	var box := VBoxContainer.new()
+	box.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	box.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	box.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	box.custom_minimum_size = Vector2(620, 0)
+	box.position.y -= 90
+	box.add_theme_constant_override("separation", 10)
+	_loading.add_child(box)
+	var title := Label.new()
+	title.text = "ICERISE"
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	title.add_theme_font_size_override("font_size", 44)
+	title.add_theme_color_override("font_color", Color(0.82, 0.95, 1.0))
+	box.add_child(title)
 	_loading_label = Label.new()
 	_loading_label.text = text
-	_loading_label.add_theme_font_size_override("font_size", 28)
-	_loading_label.set_anchors_preset(Control.PRESET_CENTER)
+	_loading_label.add_theme_font_size_override("font_size", 20)
 	_loading_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_loading_label.grow_horizontal = Control.GROW_DIRECTION_BOTH
-	_loading.add_child(_loading_label)
+	box.add_child(_loading_label)
+	_loading_bar = ProgressBar.new()
+	_loading_bar.custom_minimum_size = Vector2(0, 8)
+	_loading_bar.show_percentage = false
+	_loading_bar.max_value = 1.0
+	_loading_bar.value = 0.02
+	box.add_child(_loading_bar)
+	var tip := UITheme.dim("Tip: " + TIPS[randi() % TIPS.size()], 15)
+	tip.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	box.add_child(tip)
 	add_child(_loading)
+
+
+## Called by TerrainBuilder and the build steps below.
+func loading_step(text: String, frac: float) -> void:
+	if _loading_label and is_instance_valid(_loading_label):
+		_loading_label.text = text + "..."
+		var t := _loading_bar.create_tween()
+		t.tween_property(_loading_bar, "value", frac, 0.25)
 
 
 func _setup_environment() -> void:
@@ -411,10 +462,12 @@ func _build_camps() -> void:
 	while camps.size() < CAMP_COUNT and tries < 4000:
 		tries += 1
 		var a := rng.randf() * TAU
-		var d := rng.randf_range(90.0, 860.0)
+		var d := rng.randf_range(90.0, Zones.PLAY_RADIUS - 40.0)
 		var pos := Vector3(cos(a) * d, 0, sin(a) * d)
 		var h := builder.ground(pos.x, pos.z)
 		if h < TerrainBuilder.WATER_LEVEL + 2.0 or builder.slope_at(pos.x, pos.z) > 0.35:
+			continue
+		if not builder.site_at(pos.x, pos.z, 70.0).is_empty():
 			continue
 		var ok := true
 		for c in camps:
@@ -424,7 +477,7 @@ func _build_camps() -> void:
 		if not ok:
 			continue
 		pos.y = h
-		var camp := {"id": camps.size(), "pos": pos, "level": 1 + int(d / 85.0), "size": 3 + rng.randi() % 3, "alive": [], "respawn_at": 0.0, "cleared": false}
+		var camp := {"id": camps.size(), "pos": pos, "level": Zones.level_at(pos), "size": 3 + rng.randi() % 3, "alive": [], "respawn_at": 0.0, "cleared": false}
 		camps.append(camp)
 		_build_camp_props(camp, rng)
 
@@ -586,7 +639,7 @@ const BOARD_RANGE := 2.8
 
 
 ## Heat vents: wrecked Veil pumps with heatcore, placed from the seed away from camps.
-const VENT_COUNT := 22
+const VENT_COUNT := 48
 var vents: Array[HeatVent] = []
 
 
@@ -597,11 +650,11 @@ func _build_vents() -> void:
 	while vents.size() < VENT_COUNT and tries < 4000:
 		tries += 1
 		var a := rng.randf() * TAU
-		var d := rng.randf_range(70.0, 900.0)
+		var d := rng.randf_range(70.0, Zones.PLAY_RADIUS)
 		var x := cos(a) * d
 		var z := sin(a) * d
 		var h := builder.ground(x, z)
-		if h < TerrainBuilder.WATER_LEVEL + 1.5 or builder.slope_at(x, z) > 0.4:
+		if h < TerrainBuilder.WATER_LEVEL + 1.5 or builder.slope_at(x, z) > 0.4 or not builder.site_at(x, z, 25.0).is_empty():
 			continue
 		var pos := Vector3(x, h, z)
 		var ok := true
@@ -675,7 +728,7 @@ func _static_box(parent: Node3D, pos: Vector3, size: Vector3, mat: Material, yaw
 ## Ice-wolf packs rest at dens. Their enemies use camp_id = WOLF_BASE + den id (event
 ## raiders use EventDirector.CAMP_BASE + event id, far below this).
 const WOLF_BASE := 100000
-const DEN_COUNT := 8
+const DEN_COUNT := 18
 const DEN_RESPAWN := 120.0
 var dens: Array[Dictionary] = []
 
@@ -687,11 +740,11 @@ func _build_dens() -> void:
 	while dens.size() < DEN_COUNT and tries < 4000:
 		tries += 1
 		var a := rng.randf() * TAU
-		var d := rng.randf_range(150.0, 880.0)
+		var d := rng.randf_range(150.0, Zones.PLAY_RADIUS - 30.0)
 		var x := cos(a) * d
 		var z := sin(a) * d
 		var h := builder.ground(x, z)
-		if h < TerrainBuilder.WATER_LEVEL + 2.0 or builder.slope_at(x, z) > 0.35:
+		if h < TerrainBuilder.WATER_LEVEL + 2.0 or builder.slope_at(x, z) > 0.35 or not builder.site_at(x, z, 80.0).is_empty():
 			continue
 		var pos := Vector3(x, h, z)
 		var ok := true
@@ -705,7 +758,7 @@ func _build_dens() -> void:
 				break
 		if not ok:
 			continue
-		var den := {"id": dens.size(), "pos": pos, "level": 1 + int(d / 110.0), "size": 3 + rng.randi() % 2,
+		var den := {"id": dens.size(), "pos": pos, "level": Zones.level_at(pos), "size": 3 + rng.randi() % 2,
 			"alpha": rng.randf() < 0.5, "alive": [], "respawn_at": 0.0, "cleared": false, "wolves": true}
 		dens.append(den)
 		_build_den_props(den, rng)

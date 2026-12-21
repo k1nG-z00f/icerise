@@ -51,8 +51,8 @@ func _ready() -> void:
 	_fuel_bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_fuel_style = StyleBoxFlat.new()
 	_fuel_style.bg_color = Color(0.45, 0.8, 1.0)
-	var bg := StyleBoxFlat.new()
-	bg.bg_color = Color(0, 0, 0, 0.5)
+	_fuel_style.set_corner_radius_all(3)
+	var bg := UITheme.box(Color(0.02, 0.03, 0.05, 0.6), Color(1, 1, 1, 0.12), 1, 3, 0.0)
 	_fuel_bar.add_theme_stylebox_override("fill", _fuel_style)
 	_fuel_bar.add_theme_stylebox_override("background", bg)
 	v.add_child(_fuel_bar)
@@ -63,10 +63,12 @@ func _make_tile(parent: Control, key: String) -> Dictionary:
 	panel.custom_minimum_size = TILE
 	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var style := StyleBoxFlat.new()
-	style.bg_color = Color(0.06, 0.07, 0.09, 0.75)
+	style.bg_color = Color(0.05, 0.08, 0.11, 0.82)
 	style.set_border_width_all(2)
 	style.border_color = Color(0.4, 0.4, 0.4)
-	style.set_corner_radius_all(4)
+	style.set_corner_radius_all(8)
+	style.shadow_color = Color(0, 0, 0, 0.35)
+	style.shadow_size = 6
 	panel.add_theme_stylebox_override("panel", style)
 	parent.add_child(panel)
 	var overlay := ColorRect.new()

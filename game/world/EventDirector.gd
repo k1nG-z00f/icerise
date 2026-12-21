@@ -305,7 +305,7 @@ func start_random(kind := "", near := Vector3.INF, dist_min := 120.0, dist_max :
 
 
 func _level_at(pos: Vector3) -> int:
-	return 1 + int(Vector2(pos.x, pos.z).length() / 85.0)
+	return Zones.level_at(pos)
 
 
 func _find_spot(anchor: Vector3, dmin: float, dmax: float) -> Vector3:
@@ -314,7 +314,7 @@ func _find_spot(anchor: Vector3, dmin: float, dmax: float) -> Vector3:
 		var a := _rng.randf() * TAU
 		var d := _rng.randf_range(dmin, dmax)
 		var p := anchor + Vector3(cos(a), 0, sin(a)) * d
-		if Vector2(p.x, p.z).length() > 880.0:
+		if Vector2(p.x, p.z).length() > Zones.PLAY_RADIUS or not world.builder.site_at(p.x, p.z, 40.0).is_empty():
 			continue
 		var h := b.ground(p.x, p.z)
 		if h < TerrainBuilder.WATER_LEVEL + 2.0 or b.slope_at(p.x, p.z) > 0.3:

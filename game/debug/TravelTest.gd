@@ -114,7 +114,9 @@ func _run() -> void:
 	# Dive: nose down picks up speed.
 	p.cam_pitch.rotation.x = -0.6
 	var s0 := p.glider.speed
-	await _wait(1.5)
+	for i in 15:
+		await _wait(0.1)
+		p.cam_pitch.rotation.x = -0.6
 	print("[TT] dive speed %.1f -> %.1f" % [s0, p.glider.speed])
 	_check(p.glider.speed > s0 + 5.0, "diving gains speed")
 	# Climb hard until the wings stall.
@@ -122,6 +124,7 @@ func _run() -> void:
 	var stalled := false
 	for i in 80:
 		await _wait(0.1)
+		p.cam_pitch.rotation.x = 0.9   # stray mouse motion on the test window must not steer
 		if not p.glider.gliding:
 			stalled = true
 			break
