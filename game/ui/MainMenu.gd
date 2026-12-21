@@ -166,8 +166,9 @@ func _ready() -> void:
 	# Fade in.
 	modulate.a = 0.0
 	create_tween().tween_property(self, "modulate:a", 1.0, 0.5)
-	if _buttons.size() > 0:
-		_buttons[0].grab_focus.call_deferred()
+	if _buttons.size() > 0 and not Net.is_server:
+		var first := _buttons[0]
+		(func(): if first.is_inside_tree(): first.grab_focus()).call_deferred()
 	if not Net.session_ready.is_connected(_on_ready):
 		Net.session_ready.connect(_on_ready)
 		Net.session_failed.connect(_on_failed)
