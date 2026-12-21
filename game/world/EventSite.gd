@@ -18,6 +18,8 @@ var _done := false
 var _bit: Node3D            # drill: spinning bit
 var _hit_mat: StandardMaterial3D   # drill/heater: flashes when hit
 var _hit_flash := 0.0
+var _heater_hit_overlay := false
+var _heater_hit_materials: Array[StandardMaterial3D] = []
 var _snow: GPUParticles3D
 
 
@@ -255,6 +257,11 @@ func _build_drill() -> void:
 func _build_sled() -> void:
 	var wood := _mat(Color(0.42, 0.3, 0.2))
 	var metal := _mat(Color(0.35, 0.36, 0.4))
+	var model := Models.meshy_fit("world", "cargo_sled", Vector3(2.6, 2.3, 4.8))
+	if model:
+		# The generated sled is already tipped; only apply the site's yaw.
+		model.rotation.y = 0.6
+		add_child(model)
 	var root := Node3D.new()
 	add_child(root)
 	root.rotation = Vector3(0.0, 0.6, 0.35)
@@ -262,6 +269,12 @@ func _build_sled() -> void:
 	for x in [-0.8, 0.8]:
 		_solid(root, Vector3(0.12, 0.12, 4.8), Vector3(x, 0.2, 0.2), metal)
 	_solid(root, Vector3(1.6, 1.2, 1.4), Vector3(0, 1.2, -1.2), wood)
+	if model:
+		# Keep the original separate colliders, but not their primitive visuals.
+		for part in root.get_children():
+			for mesh in part.get_children():
+				if mesh is MeshInstance3D:
+					mesh.visible = false
 	var snow := _mat(Color(0.93, 0.95, 1.0))
 	var drift := MeshInstance3D.new()
 	var sm := SphereMesh.new()
@@ -276,22 +289,57 @@ func _build_sled() -> void:
 
 ## Camp siege: a settlers' heater (the structure raiders go for) with tents around it.
 func _build_heater() -> void:
-	_hit_mat = _mat(Color(0.45, 0.4, 0.35))
+	var model := Models.meshy_fit("world", "camp_heater", Vector3(2.0, 4.0, 2.0))
+	_heater_hit_overlay = model != null
+	_hit_mat = _mat(Color(0.45, 0.4, 0.35), 0.0, 0.0 if model else 1.0)
 	var body := _solid(self, Vector3(1.6, 1.8, 1.6), Vector3(0, 0.9, 0), _hit_mat)
 	body.name = "Heater"
-	_cyl_mesh(self, 0.25, 0.3, 2.2, Vector3(0, 2.9, 0), _mat(Color(0.3, 0.3, 0.3)))
-	_cyl_mesh(self, 0.6, 0.6, 0.3, Vector3(0, 1.4, 0.82), _mat(Color(1.0, 0.55, 0.2), 3.0)).rotation.x = PI * 0.5
+	if model:
+		add_child(model)
+		# Flash the actual textured heater instead of a box surrounding its narrow body.
+		for mesh: MeshInstance3D in model.find_children("*", "MeshInstance3D", true, false):
+			if mesh.mesh == null:
+				continue
+			for i in mesh.mesh.get_surface_count():
+				var original := mesh.get_active_material(i) as StandardMaterial3D
+				if original == null:
+					continue
+				var flash := original.duplicate() as StandardMaterial3D
+				flash.emission_enabled = false
+				flash.emission = Color(1.0, 0.25, 0.1)
+				flash.emission_texture = original.albedo_texture
+				flash.emission_energy_multiplier = 3.0
+				mesh.set_surface_override_material(i, flash)
+				_heater_hit_materials.append(flash)
+		for child in body.get_children():
+			if child is MeshInstance3D:
+				if not _heater_hit_materials.is_empty():
+					child.visible = false
+					_heater_hit_overlay = false
+				else:
+					# Fallback for unsupported materials, with the collider still unchanged.
+					child.scale = Vector3(1.3, 1.0, 1.3)
+	else:
+		_cyl_mesh(self, 0.25, 0.3, 2.2, Vector3(0, 2.9, 0), _mat(Color(0.3, 0.3, 0.3)))
+		_cyl_mesh(self, 0.6, 0.6, 0.3, Vector3(0, 1.4, 0.82), _mat(Color(1.0, 0.55, 0.2), 3.0)).rotation.x = PI * 0.5
 	var canvas := _mat(Color(0.55, 0.5, 0.4))
 	for i in 3:
 		var a := i * TAU / 3.0 + 0.5
-		var tent := MeshInstance3D.new()
-		var pm := PrismMesh.new()
-		pm.size = Vector3(2.4, 1.8, 3.0)
-		tent.mesh = pm
-		tent.material_override = canvas
-		tent.position = Vector3(cos(a) * 7.0, 0.9, sin(a) * 7.0)
-		tent.rotation.y = -a
-		add_child(tent)
+		var tent_model := Models.instance("props", "tent")
+		if tent_model:
+			Models.fit_height(tent_model, 1.8)
+			tent_model.position = Vector3(cos(a) * 7.0, 0, sin(a) * 7.0)
+			tent_model.rotation.y = -a
+			add_child(tent_model)
+		else:
+			var tent := MeshInstance3D.new()
+			var pm := PrismMesh.new()
+			pm.size = Vector3(2.4, 1.8, 3.0)
+			tent.mesh = pm
+			tent.material_override = canvas
+			tent.position = Vector3(cos(a) * 7.0, 0.9, sin(a) * 7.0)
+			tent.rotation.y = -a
+			add_child(tent)
 	var hl := OmniLight3D.new()
 	hl.light_color = Color(1.0, 0.6, 0.3)
 	hl.light_energy = 2.5
@@ -371,6 +419,10 @@ func _process(delta: float) -> void:
 		_hit_mat.emission_enabled = _hit_flash > 0.0
 		_hit_mat.emission = Color(1.0, 0.25, 0.1)
 		_hit_mat.emission_energy_multiplier = 3.0
+		if _heater_hit_overlay:
+			_hit_mat.albedo_color.a = 0.65 if _hit_flash > 0.0 else 0.0
+		for material in _heater_hit_materials:
+			material.emission_enabled = _hit_flash > 0.0
 	var lp: Player = get_tree().current_scene.local_player
 	if lp:
 		var t := title

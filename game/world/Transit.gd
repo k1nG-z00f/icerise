@@ -149,15 +149,30 @@ func _build_stop_props(s: Dictionary) -> void:
 	ring.position.y = 0.2
 	ring.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	root.add_child(ring)
-	var post_mat := StandardMaterial3D.new()
-	post_mat.albedo_color = Color(0.35, 0.3, 0.25)
-	var post := MeshInstance3D.new()
-	var pm := BoxMesh.new()
-	pm.size = Vector3(0.2, 4.0, 0.2)
-	post.mesh = pm
-	post.material_override = post_mat
-	post.position = Vector3(-7.0, 2.0, 0)
-	root.add_child(post)
+	# The board's lamp-side screen faces +Z in the GLB. Turn it toward the landing
+	# ring (+X), and fit by height so its width and depth retain their proportions.
+	var board := Models.meshy_fit("world", "stop_board", Vector3(0.0, 4.0, 0.0),
+		Basis(Vector3.UP, PI * 0.5))
+	if board:
+		board.position = Vector3(-8.0, world.builder.ground(s.pos.x - 8.0, s.pos.z) - s.pos.y, 0)
+		root.add_child(board)
+	else:
+		var post_mat := StandardMaterial3D.new()
+		post_mat.albedo_color = Color(0.35, 0.3, 0.25)
+		var post := MeshInstance3D.new()
+		var pm := BoxMesh.new()
+		pm.size = Vector3(0.2, 4.0, 0.2)
+		post.mesh = pm
+		post.material_override = post_mat
+		post.position = Vector3(-7.0, 2.0, 0)
+		root.add_child(post)
+	# The open bench side faces -X in the GLB; turn it toward the landing area.
+	# This remains an additional visual, with no replacement collision.
+	var shelter := Models.meshy_fit("world", "stop_shelter", Vector3(4.0, 3.0, 2.5),
+		Basis(Vector3.UP, PI))
+	if shelter:
+		shelter.position = Vector3(-12.0, world.builder.ground(s.pos.x - 12.0, s.pos.z - 5.0) - s.pos.y, -5.0)
+		root.add_child(shelter)
 	var lamp := OmniLight3D.new()
 	lamp.light_color = Color(0.5, 0.85, 1.0)
 	lamp.light_energy = 1.5
@@ -171,6 +186,14 @@ func _build_stop_props(s: Dictionary) -> void:
 	l.pixel_size = 0.005
 	l.modulate = Color(0.6, 0.9, 1.0)
 	l.position = Vector3(-7.0, 5.0, 0)
+	if board:
+		# On the fitted 4 m board the screen is centred 2.70 m above its base;
+		# its front plane is about 0.128 m along +X. Float text just in front.
+		l.billboard = BaseMaterial3D.BILLBOARD_DISABLED
+		l.position = board.position + Vector3(0.15, 2.70, 0.0)
+		l.rotation.y = PI * 0.5
+		l.pixel_size = 0.0026
+		l.outline_size = 4
 	l.visibility_range_end = 90.0
 	root.add_child(l)
 	_stop_labels.append(l)
@@ -343,17 +366,23 @@ func _add_pad(id: int, pos: Vector3, owner: int, expires: float) -> void:
 	root.name = "Pad_%d" % id
 	world.add_child(root)
 	root.global_position = pos
-	var base := MeshInstance3D.new()
-	var cm := CylinderMesh.new()
-	cm.top_radius = 1.3
-	cm.bottom_radius = 1.5
-	cm.height = 0.25
-	base.mesh = cm
-	var bm := StandardMaterial3D.new()
-	bm.albedo_color = Color(0.3, 0.3, 0.33)
-	base.material_override = bm
-	base.position.y = 0.12
-	root.add_child(base)
+	# Match the old 3 m footprint, without squashing the model's height. The
+	# original base and marker height remain the missing-model fallback.
+	var model := Models.meshy_fit("world", "glider_pad", Vector3(3.0, 0.0, 3.0))
+	if model:
+		root.add_child(model)
+	else:
+		var base := MeshInstance3D.new()
+		var cm := CylinderMesh.new()
+		cm.top_radius = 1.3
+		cm.bottom_radius = 1.5
+		cm.height = 0.25
+		base.mesh = cm
+		var bm := StandardMaterial3D.new()
+		bm.albedo_color = Color(0.3, 0.3, 0.33)
+		base.material_override = bm
+		base.position.y = 0.12
+		root.add_child(base)
 	var ring := MeshInstance3D.new()
 	var rm := CylinderMesh.new()
 	rm.top_radius = 1.0
@@ -367,6 +396,10 @@ func _add_pad(id: int, pos: Vector3, owner: int, expires: float) -> void:
 	gm.emission_energy_multiplier = 2.5
 	ring.material_override = gm
 	ring.position.y = 0.27
+	if model:
+		# Keep the bottom of the 0.05 m marker slightly above the fitted model.
+		var model_bounds := Models.bounds(model)
+		ring.position.y = model_bounds.end.y + rm.height * 0.5 + 0.01
 	root.add_child(ring)
 	var l := Label3D.new()
 	l.text = "Glider pad\n(step on)"

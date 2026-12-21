@@ -60,30 +60,34 @@ func _ready() -> void:
 			gl.visibility_range_end = 40.0
 			add_child(gl)
 		"ammo":
-			_box(Vector3(0.35, 0.22, 0.25), Color(0.35, 0.4, 0.22))
-			_box(Vector3(0.36, 0.05, 0.26), c, Vector3(0, 0.08, 0))
+			if not _meshy_loot("ammo", 0.36):
+				_box(Vector3(0.35, 0.22, 0.25), Color(0.35, 0.4, 0.22))
+				_box(Vector3(0.36, 0.05, 0.26), c, Vector3(0, 0.08, 0))
 		"cash":
-			var mi := MeshInstance3D.new()
-			var cm := CylinderMesh.new()
-			cm.top_radius = 0.16
-			cm.bottom_radius = 0.16
-			cm.height = 0.05
-			mi.mesh = cm
-			mi.material_override = _mat(c, true)
-			mi.rotation.x = PI * 0.5
-			_visual.add_child(mi)
+			if not _meshy_loot("cash", 0.32):
+				var mi := MeshInstance3D.new()
+				var cm := CylinderMesh.new()
+				cm.top_radius = 0.16
+				cm.bottom_radius = 0.16
+				cm.height = 0.05
+				mi.mesh = cm
+				mi.material_override = _mat(c, true)
+				mi.rotation.x = PI * 0.5
+				_visual.add_child(mi)
 		"health":
-			_box(Vector3(0.3, 0.3, 0.12), Color(0.9, 0.9, 0.9))
-			_box(Vector3(0.22, 0.06, 0.13), c)
-			_box(Vector3(0.06, 0.22, 0.13), c)
+			if not _meshy_loot("health", 0.3):
+				_box(Vector3(0.3, 0.3, 0.12), Color(0.9, 0.9, 0.9))
+				_box(Vector3(0.22, 0.06, 0.13), c)
+				_box(Vector3(0.06, 0.22, 0.13), c)
 		"heatcore":
-			var core := MeshInstance3D.new()
-			var sm := SphereMesh.new()
-			sm.radius = 0.18
-			sm.height = 0.36
-			core.mesh = sm
-			core.material_override = _mat(c, true)
-			_visual.add_child(core)
+			if not _meshy_loot("heatcore", 0.36, c):
+				var core := MeshInstance3D.new()
+				var sm := SphereMesh.new()
+				sm.radius = 0.18
+				sm.height = 0.36
+				core.mesh = sm
+				core.material_override = _mat(c, true)
+				_visual.add_child(core)
 			_add_beam(c, 2.5)
 			var hl := OmniLight3D.new()
 			hl.light_color = c
@@ -92,19 +96,22 @@ func _ready() -> void:
 			hl.position.y = 0.5
 			add_child(hl)
 		"parts":
-			_box(Vector3(0.3, 0.12, 0.3), Color(0.45, 0.45, 0.42))
-			_box(Vector3(0.12, 0.2, 0.12), c, Vector3(0.05, 0.12, -0.04))
-			_box(Vector3(0.22, 0.05, 0.08), c, Vector3(-0.04, 0.09, 0.08))
+			if not _meshy_loot("parts", 0.3):
+				_box(Vector3(0.3, 0.12, 0.3), Color(0.45, 0.45, 0.42))
+				_box(Vector3(0.12, 0.2, 0.12), c, Vector3(0.05, 0.12, -0.04))
+				_box(Vector3(0.22, 0.05, 0.08), c, Vector3(-0.04, 0.09, 0.08))
 		"shard":
-			var sh := MeshInstance3D.new()
-			var cm := CylinderMesh.new()
-			cm.top_radius = 0.0
-			cm.bottom_radius = 0.12
-			cm.height = 0.42
-			cm.radial_segments = 5
-			sh.mesh = cm
-			sh.material_override = _mat(c, true)
-			_visual.add_child(sh)
+			# Prefer the neutral texture so frost, ember and gale can all tint it.
+			if not _meshy_loot("shard-v2", 0.42, c) and not _meshy_loot("shard", 0.42, c):
+				var sh := MeshInstance3D.new()
+				var cm := CylinderMesh.new()
+				cm.top_radius = 0.0
+				cm.bottom_radius = 0.12
+				cm.height = 0.42
+				cm.radial_segments = 5
+				sh.mesh = cm
+				sh.material_override = _mat(c, true)
+				_visual.add_child(sh)
 			_add_beam(c, 2.0)
 		"drill":
 			if not _model("props", "crate", c, 0.5):
@@ -245,6 +252,19 @@ func _build_gear_visual(c: Color) -> void:
 		_:
 			_box(Vector3(0.3, 0.2, 0.3), dark)
 			_box(Vector3(0.18, 0.06, 0.31), c, Vector3(0, 0.05, 0))
+
+
+## Fit a Meshy-only loot model to the old pickup's approximate largest dimension.
+## meshy_fit stands models on y = 0; recenter them for the bobbing visual instead.
+func _meshy_loot(model: String, size: float, tint: Variant = null) -> bool:
+	var n := Models.meshy_fit("loot", model, Vector3.ONE * size)
+	if n == null:
+		return false
+	if tint is Color:
+		Models.tint_whole(n, tint, 0.65)
+	n.position = -Models.bounds(n).get_center()
+	_visual.add_child(n)
+	return true
 
 
 ## Add a model to the bobbing visual, centred on it, `size` across its largest side.

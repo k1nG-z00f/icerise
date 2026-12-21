@@ -13,6 +13,9 @@ var _spin: Node3D
 var _glow: StandardMaterial3D
 var _light: OmniLight3D
 var _busy_until := 0.0
+var _siphon_hit_glow := 0.0
+var _siphon_meshy := false
+var _shard_hit_materials: Array[StandardMaterial3D] = []
 
 
 func _init(p_kind := "beacon") -> void:
@@ -38,32 +41,46 @@ func _ready() -> void:
 ## Siphon: a squat pump on splayed legs with a pulsing amber bulb, drawing heat off the
 ## reactor through a hose that trails toward the middle.
 func _build_siphon() -> void:
-	var metal := _mat(Color(0.28, 0.27, 0.26))
-	var body := CylinderMesh.new()
-	body.top_radius = 0.7
-	body.bottom_radius = 0.85
-	body.height = 2.0
-	_add(self, body, metal, Vector3(0, 1.4, 0))
-	for a in [0.0, 2.1, 4.2]:
-		var leg := BoxMesh.new()
-		leg.size = Vector3(0.18, 1.0, 0.18)
-		var l := _add(self, leg, metal, Vector3(cos(a) * 0.85, 0.45, sin(a) * 0.85))
-		l.rotation = Vector3(sin(a) * 0.4, 0, -cos(a) * 0.4)
+	# Fit height only: the hose extends far beyond the pump in X.
+	var model := Models.meshy_fit("world", "siphon", Vector3(0, 3.45, 0))
+	if model:
+		_siphon_meshy = true
+		var h := Models.bounds(model).size.y
+		# In the delivered GLB the lamp/body axis is offset from the overall AABB
+		# centre by (-0.191, +0.0435) / 0.770 of its height in X/Z.
+		model.position = Vector3(0.191 / 0.770 * h, 0, -0.0435 / 0.770 * h)
+		add_child(model)
+	else:
+		var metal := _mat(Color(0.28, 0.27, 0.26))
+		var body := CylinderMesh.new()
+		body.top_radius = 0.7
+		body.bottom_radius = 0.85
+		body.height = 2.0
+		_add(self, body, metal, Vector3(0, 1.4, 0))
+		for a in [0.0, 2.1, 4.2]:
+			var leg := BoxMesh.new()
+			leg.size = Vector3(0.18, 1.0, 0.18)
+			var l := _add(self, leg, metal, Vector3(cos(a) * 0.85, 0.45, sin(a) * 0.85))
+			l.rotation = Vector3(sin(a) * 0.4, 0, -cos(a) * 0.4)
+		var hose := CylinderMesh.new()
+		hose.top_radius = 0.14
+		hose.bottom_radius = 0.14
+		hose.height = 3.0
+		_add(self, hose, _mat(Color(0.15, 0.15, 0.15)), Vector3(0, 0.6, 1.6)).rotation.x = PI * 0.5 - 0.25
 	_glow = _mat(Color(1.0, 0.6, 0.2), 3.0, 0.9)
 	var bulb := SphereMesh.new()
 	bulb.radius = 0.55
 	bulb.height = 1.1
-	_add(_spin, bulb, _glow, Vector3(0, 2.9, 0))
-	var hose := CylinderMesh.new()
-	hose.top_radius = 0.14
-	hose.bottom_radius = 0.14
-	hose.height = 3.0
-	_add(self, hose, _mat(Color(0.15, 0.15, 0.15)), Vector3(0, 0.6, 1.6)).rotation.x = PI * 0.5 - 0.25
+	var bulb_visual := _add(_spin, bulb, _glow, Vector3(0, 2.9, 0))
+	if model:
+		# The original glow mesh sits inside the textured caged lamp, not above it.
+		bulb_visual.scale = Vector3.ONE * 0.45
+		bulb_visual.position.y = Models.bounds(model).size.y * 0.86
 	_light = OmniLight3D.new()
 	_light.light_color = Color(1.0, 0.6, 0.25)
 	_light.light_energy = 2.0
 	_light.omni_range = 9.0
-	_light.position.y = 3.0
+	_light.position.y = bulb_visual.position.y if model else 3.0
 	add_child(_light)
 
 
@@ -146,6 +163,40 @@ func _build_beacon() -> void:
 
 ## Orbiting ice shard: a tall pale crystal.
 func _build_shard() -> void:
+	var model := Models.meshy_fit("world", "ice_shard", Vector3(0.84, 2.0, 0.84))
+	if model:
+		# The old shard is centred about y = 0.6 in _spin's local space.
+		model.position.y = -0.4
+		_spin.add_child(model)
+		# Flash duplicated original materials, retaining their textures and surface detail.
+		# No primitive crystals are placed over the opaque imported shard.
+		for mesh: MeshInstance3D in model.find_children("*", "MeshInstance3D", true, false):
+			if mesh.mesh == null:
+				continue
+			for i in mesh.mesh.get_surface_count():
+				var original := mesh.get_active_material(i) as StandardMaterial3D
+				if original == null:
+					continue
+				var flash := original.duplicate() as StandardMaterial3D
+				flash.emission_enabled = true
+				flash.emission = Color(0.65, 0.9, 1.0)
+				flash.emission_texture = original.albedo_texture
+				flash.emission_energy_multiplier = 0.0
+				mesh.set_surface_override_material(i, flash)
+				_shard_hit_materials.append(flash)
+		if not _shard_hit_materials.is_empty():
+			_glow = _shard_hit_materials[0]
+		else:
+			# An unsupported material can still give a brief light on hit.
+			_glow = _mat(Color(0.65, 0.9, 1.0), 1.4, 0.85)
+			_light = OmniLight3D.new()
+			_light.light_color = Color(0.65, 0.9, 1.0)
+			_light.light_energy = 0.0
+			_light.omni_range = 5.0
+			_light.position.y = 0.6
+			_spin.add_child(_light)
+		_spin.position.y = 0.3
+		return
 	_glow = _mat(Color(0.65, 0.9, 1.0), 1.4, 0.85)
 	var c := CylinderMesh.new()
 	c.top_radius = 0.0
@@ -304,7 +355,11 @@ func _process(delta: float) -> void:
 			_spin.rotate_y(delta * 0.6)
 			_spin.rotate_x(delta * 0.2)
 		"siphon":
-			_glow.emission_energy_multiplier = 1.5 + 2.5 * absf(sin(t * 1.7))
+			_siphon_hit_glow = move_toward(_siphon_hit_glow, 0.0, delta * (4.0 / 0.15))
+			_glow.emission_energy_multiplier = 1.5 + 2.5 * absf(sin(t * 1.7)) + _siphon_hit_glow
+			if _siphon_meshy:
+				# The caged lamp is opaque; let its light carry the pulse and hit flash.
+				_light.light_energy = _glow.emission_energy_multiplier
 
 
 # ---------------------------------------------------------------- Enemy model API
@@ -326,6 +381,16 @@ func one_shot(_name: String, _speed := 1.0) -> void:
 		_light.light_energy = 9.0
 		_flinch = 1.0
 		create_tween().tween_property(_light, "light_energy", 4.0, 0.15)
+	if kind == "siphon":
+		_siphon_hit_glow = 4.0
+	if kind == "ice_shard" and not _shard_hit_materials.is_empty():
+		for material in _shard_hit_materials:
+			material.emission_energy_multiplier = 4.0
+			create_tween().tween_property(material, "emission_energy_multiplier", 0.0, 0.15)
+		return
+	if kind == "ice_shard" and _light:
+		_light.light_energy = 4.0
+		create_tween().tween_property(_light, "light_energy", 0.0, 0.15)
 	if _glow:
 		var base := _glow.emission_energy_multiplier
 		_glow.emission_energy_multiplier = base + 4.0
