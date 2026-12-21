@@ -850,6 +850,7 @@ func grant_xp(amount: int, cash: int, from_kill := true, elite := false, kind :=
 		health = max_health
 		if world.hud:
 			world.hud.message("LEVEL UP! You are now level %d" % inventory.level, Color(1, 0.85, 0.2))
+		SteamService.on_level(inventory.level)
 	_add_rig_xp(amount)
 	inventory.save()
 

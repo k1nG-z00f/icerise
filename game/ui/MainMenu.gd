@@ -41,6 +41,9 @@ func _ready() -> void:
 	_name_edit.placeholder_text = "Your name"
 	_name_edit.max_length = 16
 	_name_edit.text = _load_name()
+	if _name_edit.text.is_empty() and SteamService.active:
+		_name_edit.text = SteamService.persona.left(16)
+	SteamService.set_presence("In the main menu")
 	v.add_child(_name_edit)
 	_add_button(v, "Play Solo", Net.Mode.OFFLINE)
 	_add_button(v, "Play LAN (GD-Sync local)", Net.Mode.LOCAL)

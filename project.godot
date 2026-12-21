@@ -29,6 +29,7 @@ GameData="*res://game/autoload/GameData.gd"
 Net="*res://game/autoload/Net.gd"
 DialogueManager="*uid://c3rodes2l3gxb"
 CloudSave="*res://game/autoload/CloudSave.gd"
+SteamService="*res://game/autoload/SteamService.gd"
 
 [display]
 

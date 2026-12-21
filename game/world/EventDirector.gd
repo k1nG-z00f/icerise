@@ -967,6 +967,8 @@ func _rpc_end(id: int, success: bool) -> void:
 		return   # Instance._rpc_phase tells the party and counts the bounty
 	if world.hud and (ev.kind != "drill" or here or int(ev.get("owner", 0)) == Net.my_id()):
 		var t := title_of(ev)
+		if success and here:
+			SteamService.unlock("RIMEWYRM" if ev.kind == "boss" else "FIRST_EVENT")
 		if success:
 			world.hud.message("%s: %s. Rewards dropped at the site." % ["DRILL FULL" if ev.kind == "drill" else "EVENT COMPLETE", t], Color(0.5, 1.0, 0.5))
 		elif ev.kind in ["drill", "siege"] and float(ev.get("hp", 1.0)) <= 0.0:

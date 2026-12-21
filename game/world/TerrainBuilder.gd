@@ -70,9 +70,45 @@ func slope_at(x: float, z: float) -> float:
 	return Vector2(dx, dz).length() / (2.0 * e)
 
 
+
+# ---------------------------------------------------------------- snow and the ice edge
+## The Greenmelt is a thawed pocket: snow covers high ground and the mountains at the
+## world border. rock.gdshader uses the same numbers (without the noise).
+const SNOW_LOW := 80.0
+const SNOW_HIGH := 115.0
+const EDGE_START := WORLD_SIZE * 0.40
+const EDGE_END := WORLD_SIZE * 0.47
+
+const NATURE := "res://assets/models/nature/%s.glb"
+const TREE_KINDS := ["pine_a", "pine_b", "pine_snow", "dead_tree"]
+const ROCK_KINDS := ["rock_boulder", "rock_slab", "rock_spire", "rock_round", "rock_jagged"]
+## Scattered trees and rocks are drawn in square chunks so off-screen ones are culled.
+const CHUNK := 256.0
+const FAR := 1100.0
+
+## Grass and flower density, 0.25..1: `--low-detail` on the command line, or
+## `[graphics] detail=0.5` in user://settings.cfg, turns it down for slower PCs.
+var detail := 1.0
+## False on the headless dedicated server: it only needs heights and colliders.
+var visuals := true
+
+
+## 0 = green, 1 = deep snow.
+func snow_amount(x: float, z: float) -> float:
+	return _snow_from(x, z, height_at(x, z))
+
+
+func _snow_from(x: float, z: float, h: float) -> float:
+	var n := _detail.get_noise_2d(x * 0.3, z * 0.3) * 10.0
+	var edge := smoothstep(EDGE_START, EDGE_END, maxf(absf(x), absf(z)) + n * 2.0)
+	return clampf(maxf(smoothstep(SNOW_LOW, SNOW_HIGH, h + n), edge), 0.0, 1.0)
+
+
 # ---------------------------------------------------------------- build
 func build(parent: Node3D) -> void:
-	var img := await _generate_heightmap(parent)
+	visuals = DisplayServer.get_name() != "headless"
+	detail = _read_detail()
+	var maps := await _generate_maps(parent)
 	terrain = Terrain3D.new()
 	terrain.name = "Terrain3D"
 	terrain.free_editor_textures = false
@@ -85,21 +121,38 @@ func build(parent: Node3D) -> void:
 	grass_tex.albedo_color = Color(0.48, 0.62, 0.32)
 	var rock_tex := _texture_asset("Rock", "res://demo/assets/textures/rock023_alb_ht.png", "res://demo/assets/textures/rock023_nrm_rgh.png", 0.06)
 	rock_tex.albedo_color = Color(0.62, 0.58, 0.54)
+	var snow_tex := _texture_asset("Snow", "res://assets/textures/terrain/snow02_alb_ht.png", "res://assets/textures/terrain/snow02_nrm_rgh.png", 0.1)
+	snow_tex.albedo_color = Color(0.93, 0.96, 1.0)
 	terrain.assets.set_texture_asset(0, grass_tex)
 	terrain.assets.set_texture_asset(1, rock_tex)
-	terrain.assets.set_mesh_asset(0, _grass_asset())
+	terrain.assets.set_texture_asset(2, snow_tex)
+	terrain.assets.set_mesh_asset(0, _card_asset("Grass", _grass_blades_texture(), Color(0.55, 0.75, 0.35), 0.25, 70.0, 0.12))
+	terrain.assets.set_mesh_asset(1, _card_asset("Flowers", _flowers_texture(), Color(1, 1, 1), 0.2, 55.0, 0.09))
 	terrain.region_size = Terrain3D.SIZE_1024
-	terrain.data.import_images([img, null, null], Vector3(-WORLD_SIZE * 0.5, 0, -WORLD_SIZE * 0.5), 0.0, 1.0)
+	terrain.data.import_images([maps[0], maps[1], null], Vector3(-WORLD_SIZE * 0.5, 0, -WORLD_SIZE * 0.5), 0.0, 1.0)
 	# Full collision so enemies anywhere in the world stand on solid ground.
 	terrain.collision.mode = Terrain3DCollision.FULL_GAME
 	await parent.get_tree().process_frame
-	_add_water(parent)
-	_scatter_grass()
+	if visuals:
+		_add_water(parent)
+		await _scatter_grass(parent)
 	_scatter_trees(parent)
 	_scatter_rocks(parent)
+	_scatter_ice(parent)
+
+
+func _read_detail() -> float:
+	var d := 1.0
+	var cfg := ConfigFile.new()
+	if cfg.load("user://settings.cfg") == OK:
+		d = float(cfg.get_value("graphics", "detail", 1.0))
+	if "--low-detail" in OS.get_cmdline_user_args() or "--low-detail" in OS.get_cmdline_args():
+		d = 0.4
+	return clampf(d, 0.25, 1.0)
 
 
 var _heights := PackedFloat32Array()
+var _control := PackedInt32Array()
 
 
 func _fill_heights() -> void:
@@ -112,16 +165,75 @@ func _fill_heights() -> void:
 		for px in HEIGHT_RES:
 			out[py * HEIGHT_RES + px] = height_at(px * step - half, z)
 	_heights = out
+	if visuals:
+		_fill_control()
 
 
-func _generate_heightmap(node: Node) -> Image:
+## Terrain3D control map (one uint per pixel, stored in a float image): auto-shaded grass
+## and rock where there is no snow; elsewhere snow over grass (or over rock on steep ground).
+## Bits: base texture << 27, overlay << 22, blend << 14, autoshader = bit 0.
+func _fill_control() -> void:
+	var step := WORLD_SIZE / HEIGHT_RES
+	var half := WORLD_SIZE * 0.5
+	var n := HEIGHT_RES
+	var out := PackedInt32Array()
+	out.resize(n * n)
+	for py in n:
+		var z := py * step - half
+		var y0 := maxi(py - 1, 0) * n
+		var y1 := mini(py + 1, n - 1) * n
+		for px in n:
+			var i := py * n + px
+			var h := _heights[i]
+			var s := _snow_from(px * step - half, z, h)
+			if s < 0.05:
+				out[i] = 1
+				continue
+			var dx := _heights[py * n + mini(px + 1, n - 1)] - _heights[py * n + maxi(px - 1, 0)]
+			var dz := _heights[y1 + px] - _heights[y0 + px]
+			var slope := Vector2(dx, dz).length() / (4.0 * step)
+			var base := 1 if slope > 0.85 else 0
+			var blend := s * (0.7 if base == 1 else 1.0)
+			out[i] = (base << 27) | (2 << 22) | (int(blend * 255.0) << 14)
+	_control = out
+
+
+func _generate_maps(node: Node) -> Array:
 	var id := WorkerThreadPool.add_task(_fill_heights, true, "Heightmap")
 	while not WorkerThreadPool.is_task_completed(id):
 		await node.get_tree().process_frame
 	WorkerThreadPool.wait_for_task_completion(id)
 	var img := Image.create_from_data(HEIGHT_RES, HEIGHT_RES, false, Image.FORMAT_RF, _heights.to_byte_array())
 	img.resize(int(WORLD_SIZE), int(WORLD_SIZE), Image.INTERPOLATE_CUBIC)
-	return img
+	var ctrl: Image = null
+	if not _control.is_empty():
+		ctrl = Image.create_from_data(HEIGHT_RES, HEIGHT_RES, false, Image.FORMAT_RF, _control.to_byte_array())
+		# Nearest keeps the packed bits intact.
+		ctrl.resize(int(WORLD_SIZE), int(WORLD_SIZE), Image.INTERPOLATE_NEAREST)
+		_control = PackedInt32Array()
+	return [img, ctrl]
+
+
+## Height from the generated samples (thread-safe, bilinear).
+func _sample_height(x: float, z: float) -> float:
+	var step := WORLD_SIZE / HEIGHT_RES
+	var fx := clampf((x + WORLD_SIZE * 0.5) / step, 0.0, HEIGHT_RES - 1.001)
+	var fz := clampf((z + WORLD_SIZE * 0.5) / step, 0.0, HEIGHT_RES - 1.001)
+	var ix := int(fx)
+	var iz := int(fz)
+	var tx := fx - ix
+	var tz := fz - iz
+	var i := iz * HEIGHT_RES + ix
+	var a := lerpf(_heights[i], _heights[i + 1], tx)
+	var b := lerpf(_heights[i + HEIGHT_RES], _heights[i + HEIGHT_RES + 1], tx)
+	return lerpf(a, b, tz)
+
+
+func _sample_slope(x: float, z: float) -> float:
+	var e := 2.0
+	var dx := _sample_height(x + e, z) - _sample_height(x - e, z)
+	var dz := _sample_height(x, z + e) - _sample_height(x, z - e)
+	return Vector2(dx, dz).length() / (2.0 * e)
 
 
 func _texture_asset(n: String, albedo: String, normal: String, uv: float) -> Terrain3DTextureAsset:
@@ -133,18 +245,19 @@ func _texture_asset(n: String, albedo: String, normal: String, uv: float) -> Ter
 	return ta
 
 
-func _grass_asset() -> Terrain3DMeshAsset:
+## An alpha-cut card instanced by Terrain3D, swaying in the wind (grass.gdshader).
+func _card_asset(n: String, tex: Texture2D, tint: Color, height: float, lod_range: float, wind: float) -> Terrain3DMeshAsset:
 	var ma := Terrain3DMeshAsset.new()
-	ma.name = "Grass"
+	ma.name = n
 	ma.set_generated_type(Terrain3DMeshAsset.TYPE_TEXTURE_CARD)
-	ma.height_offset = 0.25
-	ma.lod0_range = 70.0
-	var mat: StandardMaterial3D = ma.material_override
-	mat.albedo_texture = _grass_blades_texture()
-	mat.albedo_color = Color(0.55, 0.75, 0.35)
-	mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
-	mat.alpha_scissor_threshold = 0.5
-	mat.cull_mode = BaseMaterial3D.CULL_DISABLED
+	ma.height_offset = height
+	ma.lod0_range = lod_range
+	var mat := ShaderMaterial.new()
+	mat.shader = load("res://game/world/shaders/grass.gdshader")
+	mat.set_shader_parameter("albedo_tex", tex)
+	mat.set_shader_parameter("tint", tint)
+	mat.set_shader_parameter("wind_strength", wind)
+	ma.material_override = mat
 	return ma
 
 
@@ -172,21 +285,65 @@ func _grass_blades_texture() -> ImageTexture:
 	return ImageTexture.create_from_image(img)
 
 
+## Procedural wildflowers: green stems with small white, yellow and violet heads.
+func _flowers_texture() -> ImageTexture:
+	var w := 64
+	var h := 64
+	var img := Image.create_empty(w, h, false, Image.FORMAT_RGBA8)
+	img.fill(Color(0, 0, 0, 0))
+	var rng := _rng(901)
+	var heads := [Color(0.95, 0.95, 0.9), Color(1.0, 0.85, 0.25), Color(0.7, 0.55, 0.95), Color(0.95, 0.5, 0.6)]
+	for f in 7:
+		var x0 := rng.randf_range(8, w - 8)
+		var top := rng.randf_range(10, 34)
+		var lean := rng.randf_range(-5, 5)
+		for y in range(int(top), h):
+			var t := (y - top) / (h - top)
+			var x := int(x0 + lean * (1.0 - t))
+			for dx in [0, 1]:
+				if x + dx >= 0 and x + dx < w:
+					img.set_pixel(x + dx, y, Color(0.3, 0.55, 0.22, 1.0))
+		var c: Color = heads[rng.randi() % heads.size()]
+		var cx := x0 + lean
+		var r := rng.randf_range(2.5, 4.0)
+		for y in range(int(top - r), int(top + r) + 1):
+			for x in range(int(cx - r), int(cx + r) + 1):
+				if x >= 0 and x < w and y >= 0 and y < h and Vector2(x - cx, y - top).length() <= r:
+					var centre := Vector2(x - cx, y - top).length() < r * 0.35
+					img.set_pixel(x, y, Color(1.0, 0.8, 0.2, 1.0) if centre else c)
+	img.generate_mipmaps()
+	return ImageTexture.create_from_image(img)
+
+
 func _add_water(parent: Node3D) -> void:
 	var water := MeshInstance3D.new()
 	water.name = "Water"
 	var pm := PlaneMesh.new()
 	pm.size = Vector2(WORLD_SIZE, WORLD_SIZE)
 	water.mesh = pm
-	var mat := StandardMaterial3D.new()
-	mat.albedo_color = Color(0.12, 0.32, 0.42, 0.72)
-	mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	mat.roughness = 0.05
-	mat.metallic = 0.3
+	var mat := ShaderMaterial.new()
+	mat.shader = load("res://game/world/shaders/water.gdshader")
+	mat.set_shader_parameter("wave_a", _wave_texture(seed_value + 40, 0.012))
+	mat.set_shader_parameter("wave_b", _wave_texture(seed_value + 41, 0.02))
 	water.material_override = mat
 	water.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	water.position.y = WATER_LEVEL
 	parent.add_child(water)
+
+
+func _wave_texture(s: int, freq: float) -> NoiseTexture2D:
+	var n := FastNoiseLite.new()
+	n.seed = s
+	n.frequency = freq
+	n.fractal_octaves = 3
+	var t := NoiseTexture2D.new()
+	t.width = 512
+	t.height = 512
+	t.seamless = true
+	t.as_normal_map = true
+	t.bump_strength = 6.0
+	t.noise = n
+	return t
 
 
 func _rng(offset: int) -> RandomNumberGenerator:
@@ -195,35 +352,109 @@ func _rng(offset: int) -> RandomNumberGenerator:
 	return rng
 
 
-func _scatter_grass() -> void:
+# ---------------------------------------------------------------- grass and flowers
+var _grass_xf: Array[Transform3D] = []
+var _flower_xf: Array[Transform3D] = []
+
+
+## Grass over the whole playable basin (not in water, on cliffs or in snow), and
+## wildflowers in meadows and along lake shores. Placed on a worker thread.
+func _scatter_grass(node: Node) -> void:
+	var id := WorkerThreadPool.add_task(_fill_grass, true, "Grass")
+	while not WorkerThreadPool.is_task_completed(id):
+		await node.get_tree().process_frame
+	WorkerThreadPool.wait_for_task_completion(id)
+	terrain.instancer.add_transforms(0, _grass_xf)
+	terrain.instancer.add_transforms(1, _flower_xf)
+	print("[World] grass %d, flowers %d (detail %.2f)" % [_grass_xf.size(), _flower_xf.size(), detail])
+	_grass_xf = []
+	_flower_xf = []
+
+
+func _fill_grass() -> void:
 	var rng := _rng(100)
-	var xforms: Array[Transform3D] = []
-	for i in 70000:
-		var a := rng.randf() * TAU
-		var d := sqrt(rng.randf()) * 420.0
-		var x := cos(a) * d
-		var z := sin(a) * d
-		var h := ground(x, z)
-		if h < WATER_LEVEL + 0.5 or slope_at(x, z) > 0.55:
+	var lim := EDGE_END
+	var grass: Array[Transform3D] = []
+	for i in int(380000 * detail):
+		var x := rng.randf_range(-lim, lim)
+		var z := rng.randf_range(-lim, lim)
+		var h := _sample_height(x, z)
+		if h < WATER_LEVEL + 0.5 or _sample_slope(x, z) > 0.55:
+			continue
+		if _snow_from(x, z, h) > 0.3 + rng.randf() * 0.3:
 			continue
 		var s := rng.randf_range(0.45, 0.85)
 		var b := Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(s, s, s))
-		xforms.append(Transform3D(b, Vector3(x, h, z)))
-	terrain.instancer.add_transforms(0, xforms)
+		grass.append(Transform3D(b, Vector3(x, h, z)))
+	var flowers: Array[Transform3D] = []
+	for i in int(90000 * detail):
+		var x := rng.randf_range(-lim, lim)
+		var z := rng.randf_range(-lim, lim)
+		var h := _sample_height(x, z)
+		if h < WATER_LEVEL + 0.4 or h > 70.0 or _sample_slope(x, z) > 0.4:
+			continue
+		# Thickest along shores and in open meadows, sparse under the forest.
+		var shore := 1.0 - smoothstep(WATER_LEVEL + 1.0, WATER_LEVEL + 7.0, h)
+		var meadow := 1.0 - smoothstep(0.0, 0.25, forest_density(x, z))
+		if rng.randf() > maxf(shore, meadow * 0.5):
+			continue
+		var s := rng.randf_range(0.5, 0.9)
+		var b := Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(s, s, s))
+		flowers.append(Transform3D(b, Vector3(x, h, z)))
+	_grass_xf = grass
+	_flower_xf = flowers
 
 
+# ---------------------------------------------------------------- trees, rocks, ice
+func _mesh_of(path: String) -> Mesh:
+	var ps := load(path) as PackedScene
+	if ps == null:
+		return null
+	var n := ps.instantiate()
+	var mi := n.find_children("*", "MeshInstance3D", true, false)
+	var mesh: Mesh = (mi[0] as MeshInstance3D).mesh if not mi.is_empty() else null
+	n.free()
+	return mesh
+
+
+## Adds MultiMeshes for `xforms`, one per CHUNK x CHUNK square, so the GPU can skip
+## the squares out of view.
+func _chunked(parent: Node3D, n: String, mesh: Mesh, xforms: Array[Transform3D], mat: Material = null) -> void:
+	var cells := {}
+	for t in xforms:
+		var key := Vector2i(floori(t.origin.x / CHUNK), floori(t.origin.z / CHUNK))
+		if not cells.has(key):
+			var arr: Array[Transform3D] = []
+			cells[key] = arr
+		cells[key].append(t)
+	for key: Vector2i in cells:
+		var mmi := _multimesh("%s_%d_%d" % [n, key.x, key.y], mesh, cells[key])
+		mmi.visibility_range_end = FAR
+		mmi.visibility_range_end_margin = 60.0
+		mmi.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_SELF
+		if mat:
+			mmi.material_override = mat
+		parent.add_child(mmi)
+
+
+## Conifers in the forests, snow-laden pines up toward the snow line, and dead trees
+## scattered through the thaw (more of them near the ice).
 func _scatter_trees(parent: Node3D) -> void:
 	var rng := _rng(200)
-	var trunks: Array[Transform3D] = []
-	var crowns: Array[Transform3D] = []
+	var pick := _rng(250)
+	var by_kind := {}
+	for k in TREE_KINDS:
+		var arr: Array[Transform3D] = []
+		by_kind[k] = arr
 	var bodies := Node3D.new()
 	bodies.name = "TreeColliders"
 	parent.add_child(bodies)
 	var shape := CylinderShape3D.new()
 	shape.radius = 0.45
 	shape.height = 6.0
+	var placed := 0
 	var tries := 0
-	while trunks.size() < 2200 and tries < 30000:
+	while placed < 2200 and tries < 30000:
 		tries += 1
 		var x := rng.randf_range(-WORLD_SIZE * 0.45, WORLD_SIZE * 0.45)
 		var z := rng.randf_range(-WORLD_SIZE * 0.45, WORLD_SIZE * 0.45)
@@ -237,36 +468,49 @@ func _scatter_trees(parent: Node3D) -> void:
 		var s := rng.randf_range(0.8, 1.6)
 		var rot := Basis(Vector3.UP, rng.randf() * TAU)
 		var pos := Vector3(x, h, z)
-		trunks.append(Transform3D(rot.scaled(Vector3(s, s, s)), pos + Vector3.UP * 3.0 * s))
-		crowns.append(Transform3D(rot.scaled(Vector3(s, s * rng.randf_range(0.9, 1.3), s)), pos + Vector3.UP * 7.5 * s))
+		var sn := snow_amount(x, z)
+		var r := pick.randf()
+		var kind := "pine_a" if pick.randf() < 0.5 else "pine_b"
+		if sn > 0.35:
+			kind = "dead_tree" if r < 0.1 else "pine_snow"
+		elif sn > 0.1:
+			kind = "dead_tree" if r < 0.3 else ("pine_snow" if r < 0.6 else kind)
+		elif r < 0.06:
+			kind = "dead_tree"
+		by_kind[kind].append(Transform3D(rot.scaled(Vector3(s, s, s)), pos - Vector3.UP * 0.15))
+		placed += 1
 		var body := StaticBody3D.new()
 		var cs := CollisionShape3D.new()
 		cs.shape = shape
 		body.add_child(cs)
 		body.position = pos + Vector3.UP * 3.0
 		bodies.add_child(body)
-	var trunk_mesh := CylinderMesh.new()
-	trunk_mesh.top_radius = 0.28
-	trunk_mesh.bottom_radius = 0.42
-	trunk_mesh.height = 6.0
-	trunk_mesh.radial_segments = 7
-	trunk_mesh.material = _mat(Color(0.33, 0.22, 0.14))
-	var crown_mesh := CylinderMesh.new()
-	crown_mesh.top_radius = 0.0
-	crown_mesh.bottom_radius = 2.8
-	crown_mesh.height = 7.5
-	crown_mesh.radial_segments = 8
-	crown_mesh.material = _mat(Color(0.16, 0.34, 0.17))
-	parent.add_child(_multimesh("Trunks", trunk_mesh, trunks))
-	parent.add_child(_multimesh("Crowns", crown_mesh, crowns))
+	if not visuals:
+		return
+	var holder := Node3D.new()
+	holder.name = "Trees"
+	parent.add_child(holder)
+	for k in TREE_KINDS:
+		var mesh := _mesh_of(NATURE % k)
+		if mesh and not by_kind[k].is_empty():
+			_chunked(holder, k, mesh, by_kind[k])
 
 
+## Boulders and slabs across the basin: mossy on top in the green, snowy up high.
 func _scatter_rocks(parent: Node3D) -> void:
-	var scenes := [
-		load("res://demo/assets/models/RockA.tscn"),
-		load("res://demo/assets/models/RockB.tscn"),
-		load("res://demo/assets/models/RockC.tscn"),
-	]
+	var meshes: Array[Mesh] = []
+	var hulls: Array[PackedVector3Array] = []
+	for k in ROCK_KINDS:
+		var m := _mesh_of(NATURE % k)
+		meshes.append(m)
+		var pts := PackedVector3Array()
+		if m:
+			pts = (m.create_convex_shape() as ConvexPolygonShape3D).points
+		hulls.append(pts)
+	var by_kind: Array = []
+	for k in ROCK_KINDS:
+		var arr: Array[Transform3D] = []
+		by_kind.append(arr)
 	var rng := _rng(300)
 	var holder := Node3D.new()
 	holder.name = "Rocks"
@@ -277,13 +521,71 @@ func _scatter_rocks(parent: Node3D) -> void:
 		var z := rng.randf_range(-WORLD_SIZE * 0.46, WORLD_SIZE * 0.46)
 		if Vector2(x, z).length() < 25.0:
 			continue
-		var rock: Node3D = scenes[rng.randi() % scenes.size()].instantiate()
-		var s := rng.randf_range(0.5, 2.6)
-		rock.scale = Vector3(s, s * rng.randf_range(0.6, 1.2), s)
-		rock.rotation = Vector3(rng.randf_range(-0.3, 0.3), rng.randf() * TAU, rng.randf_range(-0.3, 0.3))
-		holder.add_child(rock)
-		rock.position = Vector3(x, ground(x, z) - 0.6 * s, z)
+		var k := rng.randi() % ROCK_KINDS.size()
+		var s := rng.randf_range(0.6, 2.6)
+		var sy := s * rng.randf_range(0.75, 1.2)
+		var basis := Basis.from_euler(Vector3(rng.randf_range(-0.15, 0.15), rng.randf() * TAU, rng.randf_range(-0.15, 0.15)))
+		var pos := Vector3(x, ground(x, z) - 0.3 * sy, z)
 		placed += 1
+		var body := StaticBody3D.new()
+		body.transform = Transform3D(basis, pos)
+		var cs := CollisionShape3D.new()
+		var shape := ConvexPolygonShape3D.new()
+		var pts := PackedVector3Array()
+		for p in hulls[k]:
+			pts.append(Vector3(p.x * s, p.y * sy, p.z * s))
+		shape.points = pts
+		cs.shape = shape
+		body.add_child(cs)
+		holder.add_child(body)
+		by_kind[k].append(Transform3D(basis.scaled_local(Vector3(s, sy, s)), pos))
+	if not visuals:
+		return
+	var mat := ShaderMaterial.new()
+	mat.shader = load("res://game/world/shaders/rock.gdshader")
+	mat.set_shader_parameter("rock_alb", load("res://demo/assets/textures/rock023_alb_ht.png"))
+	mat.set_shader_parameter("snow_low", SNOW_LOW)
+	mat.set_shader_parameter("snow_high", SNOW_HIGH)
+	mat.set_shader_parameter("edge_start", EDGE_START)
+	mat.set_shader_parameter("edge_end", EDGE_END)
+	for k in ROCK_KINDS.size():
+		if meshes[k] and not by_kind[k].is_empty():
+			_chunked(holder, ROCK_KINDS[k], meshes[k], by_kind[k], mat)
+
+
+## Ice crystals jutting from the snow at the frozen edge of the basin.
+func _scatter_ice(parent: Node3D) -> void:
+	var rng := _rng(400)
+	var holder := Node3D.new()
+	holder.name = "IceShards"
+	parent.add_child(holder)
+	var placed := 0
+	var tries := 0
+	while placed < 70 and tries < 6000:
+		tries += 1
+		var x := rng.randf_range(-EDGE_END, EDGE_END)
+		var z := rng.randf_range(-EDGE_END, EDGE_END)
+		if snow_amount(x, z) < 0.6 or slope_at(x, z) > 0.6:
+			continue
+		var tall := rng.randf_range(1.6, 4.2)
+		var root := Node3D.new()
+		root.position = Vector3(x, ground(x, z) - 0.3, z)
+		root.rotation = Vector3(rng.randf_range(-0.3, 0.3), rng.randf() * TAU, rng.randf_range(-0.3, 0.3))
+		holder.add_child(root)
+		placed += 1
+		var body := StaticBody3D.new()
+		var cs := CollisionShape3D.new()
+		var shape := CylinderShape3D.new()
+		shape.radius = 0.18 * tall
+		shape.height = tall
+		cs.shape = shape
+		cs.position.y = tall * 0.5
+		body.add_child(cs)
+		root.add_child(body)
+		if visuals:
+			var model := Models.meshy_fit("world", "ice_shard", Vector3(0.0, tall, 0.0))
+			if model:
+				root.add_child(model)
 
 
 func _mat(c: Color) -> StandardMaterial3D:

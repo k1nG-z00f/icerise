@@ -20,10 +20,11 @@ if HERE not in sys.path:
 
 import common  # noqa: E402
 import gear  # noqa: E402
+import nature  # noqa: E402
 import props  # noqa: E402
 import weapons  # noqa: E402
 
-CATEGORIES = {"weapons": weapons.BUILDERS, "gear": gear.BUILDERS, "props": props.BUILDERS}
+CATEGORIES = {"weapons": weapons.BUILDERS, "gear": gear.BUILDERS, "props": props.BUILDERS, "nature": nature.BUILDERS}
 
 
 def parse_args():

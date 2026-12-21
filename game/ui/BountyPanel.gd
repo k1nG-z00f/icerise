@@ -113,5 +113,6 @@ func _claim(b: Dictionary) -> void:
 			(", %d heatcore" % int(r.heatcore)) if int(r.heatcore) > 0 else ""], Color(0.95, 0.85, 0.4))
 		if r.leveled:
 			player.world.hud.message("LEVEL UP! You are now level %d" % player.inventory.level, Color(1, 0.85, 0.2))
+			SteamService.on_level(player.inventory.level)
 	print("[BOUNTY] claimed %s %s" % [b.tier, b.kind])
 	_rebuild()

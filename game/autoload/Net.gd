@@ -30,7 +30,7 @@ const MAX_SHARDS := 9
 const PLAYERS_PER_SHARD := 32
 const DEFAULT_SERVER := "54.39.105.5"
 const DEFAULT_PORT := 7777
-const PROTOCOL := 7  # 2: ice-wolves (enemy kind in spawn/snapshot, grant_xp kind, _net_bite)
+const PROTOCOL := 8  # 2: ice-wolves (enemy kind in spawn/snapshot, grant_xp kind, _net_bite)
                       # 3: rig specializations (new rig ids in _net_rig, Rig._net_surge)
                       # 4: damage types (Player.take_damage gets a third arg, the damage type)
                       # 5: drill rigs + new events (EventDirector._rpc_start extra, _rpc_progress hp,
@@ -38,6 +38,8 @@ const PROTOCOL := 7  # 2: ice-wolves (enemy kind in spawn/snapshot, grant_xp kin
                       # 6: travel (Transit seats/pads/snapshot, Vehicle._net_state, Glider._net_glide)
                       # 7: bounties clock + instance in _cl_welcome, Rimewyrm boss, Sunk Reactor
                       #    (World._rpc_request_instance/_rpc_go_instance, Instance._rpc_phase)
+                      # 8: new world colliders (Blender trees/rocks, ice shards) and the higher
+                      #    Meshy shuttle dock; server and clients must build the same world
 
 var mode: Mode = Mode.OFFLINE
 ## Server clock minus ours (dedicated server only); bounty resets use server_time().

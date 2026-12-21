@@ -1,0 +1,2 @@
+snow02_*: Poly Haven "Snow 02" by Rob Tuytel, CC0 (https://polyhaven.com/a/snow_02).
+Packed for Terrain3D: albedo RGB + height A; OpenGL normal RGB + roughness A.

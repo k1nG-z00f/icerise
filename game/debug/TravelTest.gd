@@ -58,6 +58,12 @@ func _run() -> void:
 		names.append("%s@(%d,%d)" % [s.name, int(s.pos.x), int(s.pos.z)])
 	print("[TT] stops=%s period=%.0f vehicles=%d pads=%d" % [names, tn.period, tn.vehicles.size(), tn.pads.size()])
 	_check(tn.stops.size() >= 3 and tn.period > 0.0, "at least 3 stops and a shuttle loop")
+	# Visual check: stand on the landing ring and face the stop board (x-8) and shelter (x-12, z-5).
+	var st = tn.stops[0]
+	_put(st.pos + Vector3(4, 0, 3))
+	p.cam_yaw.rotation.y = atan2(14.0, 6.0)
+	await _wait(0.5)
+	_shot("stop")
 	var max_step := 0.0
 	var docked := {}
 	var prev: Vector3 = tn.shuttle_at(0.0)[0]

@@ -203,6 +203,11 @@ func _run() -> void:
 	if not sl.is_empty():
 		_put(sl.pos + Vector3(3, 0, 0))
 		await _wait(0.3)
+		# Look back at the wreck for a visual check of the sled model's orientation.
+		_put(sl.pos + Vector3(7, 0, 7))
+		p.cam_yaw.rotation.y = atan2(7.0, 7.0)
+		await _wait(0.5)
+		_shot("sled")
 		var crates := dir._crates(sl)
 		print("[ET] sled started crates=%d slow=%.2f" % [crates.size(), p.env_speed_mult])
 		for c in crates:

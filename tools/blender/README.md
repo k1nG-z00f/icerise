@@ -1,6 +1,6 @@
 # Blender asset scripts
 
-Procedural, original low-poly models for the game, written with `bpy` (Blender 3.6 or 4.x).
+Procedural, original low-poly models for the game, written with `bpy` (Blender 3.6 to 5.3).
 `tools/.gdignore` keeps Godot from scanning this folder; the output goes to `assets/models/`,
 which Godot imports automatically.
 
@@ -21,6 +21,7 @@ or directly: `blender -b --factory-startup -P tools/blender/build_all.py -- --on
 | `weapons.py` | pistol, smg, rifle, shotgun (same proportions as `WeaponMeshBuilder.gd`) |
 | `gear.py` | core, plating, thrusters, module (one per gear slot) |
 | `props.py` | crate, supply_crate, workbench, campfire, tent, barricade, cargo_pod, relay_mast, turret, mend_beacon, barrier_emitter, lamp_post |
+| `nature.py` | pine_a, pine_b, pine_snow, dead_tree, rock_boulder, rock_slab, rock_spire, rock_round, rock_jagged (scattered by `TerrainBuilder.gd`) |
 | `common.py` | coordinate conversion, materials, primitives, join/bevel/export |
 
 ## Conventions (the game relies on these)

@@ -2,28 +2,29 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckw0ppk78wvvo"
-path="res://.godot/imported/UnrealEngine_Setup.png-378f364cc29986d3882e4e94fc59b1f4.ctex"
+uid="uid://dkuunf5jkfbar"
+path.bptc="res://.godot/imported/snow02_alb_ht.png-56e0826432e11c7d1a7eff285e90d7c2.bptc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 
 [deps]
 
-source_file="res://UnrealEngine_Setup.png"
-dest_files=["res://.godot/imported/UnrealEngine_Setup.png-378f364cc29986d3882e4e94fc59b1f4.ctex"]
+source_file="res://assets/textures/terrain/snow02_alb_ht.png"
+dest_files=["res://.godot/imported/snow02_alb_ht.png-56e0826432e11c7d1a7eff285e90d7c2.bptc.ctex"]
 
 [params]
 
-compress/mode=0
-compress/high_quality=false
+compress/mode=2
+compress/high_quality=true
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=2
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

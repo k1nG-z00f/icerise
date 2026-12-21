@@ -99,6 +99,8 @@ func _ready() -> void:
 	add_child(transit)
 	_start_ambient()
 	world_ready = true
+	SteamService.set_presence({Net.Mode.OFFLINE: "Playing solo in the Greenmelt",
+		Net.Mode.LOCAL: "Playing co-op in the Greenmelt"}.get(Net.mode, "Exploring the Greenmelt online"))
 	_loading.queue_free()
 	if OS.is_debug_build() and "--bot" in OS.get_cmdline_user_args():
 		add_child(NetBot.new())
@@ -118,6 +120,8 @@ func _ready() -> void:
 		add_child(load("res://game/debug/InstanceTest.gd").new())
 	if OS.is_debug_build() and "--traveltest" in OS.get_cmdline_user_args():
 		add_child(load("res://game/debug/TravelTest.gd").new())
+	if OS.is_debug_build() and "--envtest" in OS.get_cmdline_user_args():
+		add_child(load("res://game/debug/EnvTest.gd").new())
 	if Net.is_host():
 		_host_populate_all()
 	else:

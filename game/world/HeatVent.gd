@@ -169,6 +169,7 @@ func _finish(p: Player) -> void:
 	p.inventory.vent_ready[_key()] = Time.get_unix_time_from_system() + COOLDOWN
 	p.inventory.add_heatcore(amount)
 	p.contract_progress("vent")
+	SteamService.unlock("FIRST_HEATCORE")
 	FX.flash(world, global_position + Vector3(0, 1.7, 0), Color(1.0, 0.5, 0.2), 4.0)
 	GameData.play_ui("legendary", -6.0)
 	if world.hud:

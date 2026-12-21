@@ -2,28 +2,29 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://i50mecphkjsp"
-path="res://.godot/imported/Unity_Setup.png-837a1d0f048589525767ee9f25bb8e8d.ctex"
+uid="uid://dbgy02pp482ps"
+path.bptc="res://.godot/imported/snow02_nrm_rgh.png-2944a8bc78149886e1b4200dc672d22f.bptc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 
 [deps]
 
-source_file="res://Unity_Setup.png"
-dest_files=["res://.godot/imported/Unity_Setup.png-837a1d0f048589525767ee9f25bb8e8d.ctex"]
+source_file="res://assets/textures/terrain/snow02_nrm_rgh.png"
+dest_files=["res://.godot/imported/snow02_nrm_rgh.png-2944a8bc78149886e1b4200dc672d22f.bptc.ctex"]
 
 [params]
 
-compress/mode=0
-compress/high_quality=false
+compress/mode=2
+compress/high_quality=true
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=2
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
